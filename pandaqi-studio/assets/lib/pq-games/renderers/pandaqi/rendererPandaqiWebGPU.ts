@@ -2,6 +2,7 @@ import { Vector2 } from "../../geometry/vector2";
 import { createCanvas } from "../../layout/canvas/creators";
 import { LayoutOperation } from "../../layout/layoutOperation";
 import { orderCombosForDrawing } from "../../layout/resources/drawOrder";
+import { prepareCombosForOrdering } from "../../layout/resources/resourceGroup";
 import type { LayoutCombo, ResourceGroup } from "../../layout/resources/resourceGroup";
 import type { Resource } from "../../layout/resources/resource";
 import type { ResourceImage } from "../../layout/resources/resourceImage";
@@ -125,6 +126,13 @@ export class RendererPandaqiWebGPU extends RendererPandaqi
     private uniformBuffer:any = null;
     private uniformCapacity = 0;
 
+    // Anything the quad pipeline cannot express (strokes, effects, masks, clips, a group that composites
+    // as a unit) is rasterized by the canvas renderer. That used to be one full-page texture PER element,
+    // which is where a fill-heavy page went: hundreds of page-sized uploads for something that is, together,
+    // one background. Consecutive such elements now share one surface, which is uploaded and composited
+    // once; the plain images, text and fills around them stay per-element quads.
+    private layerCanvas:HTMLCanvasElement = null;
+
     constructor(params:WebGPURendererParams = {})
     {
         super();
@@ -205,6 +213,7 @@ export class RendererPandaqiWebGPU extends RendererPandaqi
         const items:WebGPUDrawItem[] = [];
         const rootOp = new LayoutOperation({ renderer: this });
         this.collectItems(params.group, rootOp, items, size);
+        this.flushLayer(items, size);
 
         const encoder = device.createCommandEncoder();
         const pass = encoder.beginRenderPass({
@@ -277,25 +286,60 @@ export class RendererPandaqiWebGPU extends RendererPandaqi
 
             // a group that composites as a unit (alpha, effects, mask, clip, tint) is drawn by the
             // canvas renderer in one go; its children cannot be separated without changing the output
-            if(this.groupNeedsCanvas(op))
-            {
-                items.push(this.rasterizeOperation(op, canvasSize));
-                return;
-            }
+            if(this.groupNeedsCanvas(op)) { this.pushCanvasElement(op, items, canvasSize); return; }
 
-            const combos = orderCombosForDrawing(group.combos, { order: group.order, batching: group.batch });
+            // style batching may only reorder children whose painted boxes provably do not overlap, so it
+            // needs every child laid out first - the same rule the canvas renderer applies
+            const laidOutUpFront = group.batch ? prepareCombosForOrdering(group.combos, op) : false;
+            const combos = orderCombosForDrawing(group.combos, { order: group.order, batching: group.batch && laidOutUpFront });
             for(const combo of combos) { this.collectCombo(combo, op, items, canvasSize); }
             return;
         }
 
-        if(this.operationNeedsCanvas(op))
+        if(this.operationNeedsCanvas(op)) { this.pushCanvasElement(op, items, canvasSize); return; }
+
+        const item = this.itemForOperation(op);
+        if(item)
         {
+            // a quad interrupts the rasterized run, so the run so far becomes a quad of its own first
+            this.flushLayer(items, canvasSize);
+            items.push(item);
+        }
+    }
+
+    // An element the GPU pipeline cannot draw is painted by the canvas renderer. Everything that blends
+    // with source-over can join the shared background layer; anything else blends with the BACKDROP (which
+    // inside the shared layer is empty), so it keeps a surface of its own and flushes the run first.
+    private pushCanvasElement(op:LayoutOperation, items:WebGPUDrawItem[], canvasSize:Vector2)
+    {
+        if(op.composite !== "source-over")
+        {
+            this.flushLayer(items, canvasSize);
             items.push(this.rasterizeOperation(op, canvasSize));
             return;
         }
 
-        const item = this.itemForOperation(op);
-        if(item) { items.push(item); }
+        if(!this.layerCanvas) { this.layerCanvas = createCanvas({ size: canvasSize }); }
+        super.applyOperationToCanvas(op, this.layerCanvas);
+    }
+
+    // Turns everything painted into the shared layer since the last flush into a single quad.
+    private flushLayer(items:WebGPUDrawItem[], canvasSize:Vector2)
+    {
+        if(!this.layerCanvas) { return; }
+
+        const layer = this.layerCanvas;
+        this.layerCanvas = null;
+
+        // The layer canvas is never reused: its pixels are uploaded as its own texture, and a second run
+        // into the same canvas would race that upload.
+        items.push({
+            matrix: [1, 0, 0, 1, 0, 0],
+            width: canvasSize.x,
+            height: canvasSize.y,
+            source: this.uploadTexture(layer),
+            alpha: 1,
+        });
     }
 
     private collectCombo(combo:LayoutCombo, parentOp:LayoutOperation, items:WebGPUDrawItem[], canvasSize:Vector2)
@@ -422,6 +466,15 @@ export class RendererPandaqiWebGPU extends RendererPandaqi
         const cached = this.textures.get(source);
         if(cached) { return cached; }
 
+        const texture = this.uploadTexture(source);
+        this.textures.set(source, texture);
+        return texture;
+    }
+
+    // Uploads a fresh texture for a source. Used directly by the background layer, whose canvas holds new
+    // pixels on every flush and therefore must never hit the cache.
+    private uploadTexture(source:any) : any
+    {
         const device = this.device;
         const width = Math.max(1, source.naturalWidth ?? source.width);
         const height = Math.max(1, source.naturalHeight ?? source.height);
@@ -440,7 +493,6 @@ export class RendererPandaqiWebGPU extends RendererPandaqi
             throw e;
         }
 
-        this.textures.set(source, texture);
         this.textureList.push(texture);
         return texture;
     }

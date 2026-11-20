@@ -92,6 +92,11 @@ export default class BoardDisplay
 
         const group = vis.prepareDraw();
 
+        // Cells, rivers, row/column labels and the sidebar are added as one flat list of shapes, images and
+        // text. The renderer reorders children by style only when it can prove their boxes do not overlap,
+        // so this flag cannot change the picture - it only lets the canvas keep its state.
+        group.setBatch(true);
+
         const colBG = vis.inkFriendly ? "#FFFFFF" : vis.get("board.backgroundColor");
         fillResourceGroup(vis.size, group, colBG);
 

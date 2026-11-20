@@ -17,6 +17,18 @@ class LayoutCombo
         this.operation = op;
     }
 
+    // Lays the operation out against its parent, so a renderer can inspect the result (transform, size,
+    // style) before it decides how to draw it. Used for batching decisions, which need to know where
+    // every child ends up before the drawing order is fixed.
+    prepare(parentOperation:LayoutOperation = new LayoutOperation())
+    {
+        this.operation.parentOperation = parentOperation;
+        this.operation.renderer = parentOperation.renderer;
+        this.operation.resource = this.resource;
+        this.operation.calculateResultProperties();
+        return this.operation;
+    }
+
     toCanvas(ctx:CanvasLike, parentOperation = new LayoutOperation())
     {
         this.operation.parentOperation = parentOperation;
@@ -33,6 +45,28 @@ class LayoutCombo
 }
 
 export { LayoutCombo };
+
+// Lays out every child of a group so an ordering decision can see where each one ends up. Returns false,
+// preparing nothing, when the group cannot be laid out up front: a single operation object shared by
+// several children (games do this for a repeated style) can only hold the result of ONE child.
+export const prepareCombosForOrdering = (combos:LayoutCombo[], parentOperation:LayoutOperation) : boolean =>
+{
+    const seen = new Set<LayoutOperation>();
+    for(const combo of combos)
+    {
+        const op = combo.operation;
+        if(!op) { continue; }
+        if(seen.has(op)) { return false; }
+        seen.add(op);
+    }
+
+    for(const combo of combos)
+    {
+        if(combo.operation) { combo.prepare(parentOperation); }
+    }
+    return true;
+}
+
 export class ResourceGroup extends Resource
 {
     combos: LayoutCombo[]

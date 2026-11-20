@@ -7,6 +7,37 @@ import type { Path } from "../../geometry/path";
 import { StrokeAlign, StrokeType } from "../values";
 import type { LayoutOperationParams } from "./types";
 
+// The part of a style a canvas needs before it can paint: what to fill, what to stroke and how. Kept
+// separate from the class so a renderer can snapshot it (batching merges many shapes under one style) and
+// write it back without allocating an operation.
+export interface PaintedStyle
+{
+    fill: ColorLike,
+    stroke: ColorLike,
+    strokeWidth: number,
+    strokeAlign: StrokeAlign,
+    strokeType: string,
+}
+
+export const setPaintedStyleOnContext = (ctx:CanvasRenderingContext2D, style:PaintedStyle) =>
+{
+    ctx.fillStyle = style.fill.toCanvasStyle(ctx);
+    ctx.strokeStyle = style.stroke.toCanvasStyle(ctx);
+
+    let lineWidth = Math.round(style.strokeWidth);
+    if(style.strokeAlign != StrokeAlign.MIDDLE) { lineWidth *= 2; }
+    ctx.lineWidth = lineWidth;
+
+    // Dashed strokes are part of StrokeType, but the canvas renderer used to ignore them
+    // completely. Always set the dash (also when empty), because the context is shared between
+    // operations and a previous dashed operation would otherwise leak into this one.
+    if(typeof (ctx as any).setLineDash == "function")
+    {
+        const dashSize = Math.max(lineWidth, 1) * 2;
+        ctx.setLineDash(style.strokeType === StrokeType.DASHED ? [dashSize, dashSize] : []);
+    }
+}
+
 // Everything that decides *how* an operation paints: fill, stroke, alpha, blending and tint.
 // Split from the transform half so an operation that only moves something does not need to
 // carry (or allocate) a fill/stroke/colour state it never uses.
@@ -64,21 +95,7 @@ export class StyleOperation
 
     setOnContext(ctx:CanvasRenderingContext2D)
     {
-        ctx.fillStyle = this.fill.toCanvasStyle(ctx);
-        ctx.strokeStyle = this.stroke.toCanvasStyle(ctx);
-
-        let lineWidth = Math.round(this.strokeWidth);
-        if(this.strokeAlign != StrokeAlign.MIDDLE) { lineWidth *= 2; }
-        ctx.lineWidth = lineWidth;
-
-        // Dashed strokes are part of StrokeType, but the canvas renderer used to ignore them
-        // completely. Always set the dash (also when empty), because the context is shared between
-        // operations and a previous dashed operation would otherwise leak into this one.
-        if(typeof (ctx as any).setLineDash == "function")
-        {
-            const dashSize = Math.max(lineWidth, 1) * 2;
-            ctx.setLineDash(this.strokeType === StrokeType.DASHED ? [dashSize, dashSize] : []);
-        }
+        setPaintedStyleOnContext(ctx, this);
     }
 
     applyToPath(ctx:CanvasRenderingContext2D, path:Path2D, callback:Function = null)

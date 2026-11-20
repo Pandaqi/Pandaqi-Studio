@@ -30,8 +30,17 @@ export const signRandom = () : number =>
     return Math.random() <= 0.5 ? -1 : 1;
 }
 
+// A random seed is the *absence* of a fixed seed, so this must never come back empty: `(0.25).toString(36)`
+// is "0.9", which contains no letters at all and used to be stripped down to "". An empty seed is exactly
+// the value that means "deterministic", so a generation would silently repeat the same material forever.
+// Digits are kept for that reason, and the loop keeps drawing until the requested length is reached.
 export const getRandomSeedString = (bounds:Bounds = new Bounds(3,6)) : string =>
 {
     const randomSeedLength = bounds.randomInteger();
-	return Math.random().toString(36).replace(/[^a-z]+/g, '').slice(0, randomSeedLength);
+    let seed = "";
+    while(seed.length < randomSeedLength)
+    {
+        seed += Math.random().toString(36).replace(/[^a-z0-9]+/g, '');
+    }
+	return seed.slice(0, randomSeedLength);
 }

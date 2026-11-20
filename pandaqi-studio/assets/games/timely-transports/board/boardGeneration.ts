@@ -912,6 +912,11 @@ export default class BoardGeneration
 	{
 		const group = vis.prepareDraw();
 
+		// This board is one flat list of thousands of primitives (one rect per terrain cell), which is the
+		// worst case for canvas state switching. The renderer only reorders such a group when it can prove
+		// no two children overlap, so asking for batching here cannot change the picture.
+		group.setBatch(true);
+
 		const oX = this.cfg.oX;
 		const oY = this.cfg.oY;
 

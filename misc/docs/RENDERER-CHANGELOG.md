@@ -376,7 +376,7 @@ Both are path- and fill-heavy boards: Kangaruse is 95.7% ink with long river lin
 Transports is 99.6% ink (nearly the whole page painted). Pixi rasterizes the same scene in one WebGL
 pass; the canvas renderer issues thousands of individual `fill`/`stroke` calls and state changes.
 
-These are the next optimization targets, in order:
+These were the next optimization targets, in order:
 
 1. **Batch strokes into one `Path2D`** for a group of same-style lines (timely transports draws its
    entire route network as separate strokes).
@@ -384,6 +384,9 @@ These are the next optimization targets, in order:
    on non-overlapping groups is a config change, not a renderer change.
 3. **Revisit the GPU for large fills only** — a texture of the background plus quads for the rest,
    rather than per-element textures.
+
+All three are implemented; §9.7 records the mechanism and the measurements, including the one that did
+not pay off and what that means.
 
 The full per-draw data is in `audit-artifacts/renderer-games-bench/results.json`; the generated table
 is `audit/renderer-games-benchmark.md`.
@@ -434,6 +437,88 @@ bun run renderer-compare                           # pixel diff + synthetic scen
 `--headed` passes the real GPU to the browser; headless Chrome still reports ANGLE/D3D11 on the
 actual adapter here, so the numbers are not software rasterization.
 
+### 9.7 The three targets from §9.3, implemented
+
+**1. One `Path2D` per run of same-style shapes, when that is provably invisible** —
+`layout/resources/shapeBatch.ts`
+
+Children of a group are walked in final draw order. A consecutive run of shapes that paint the same way is
+merged into one `Path2D` and painted with one `fill()`; anything that cannot be merged flushes the run
+first, so paint order is untouched where it matters. The whitelist is narrow: fill-only (see below), a
+plain `Color` (gradients are anchored to their own box), fully opaque (two translucent fills double-blend
+where they overlap, a merged path blends once), no effects/mask/clip/tint/debug, a **pure translation**
+transform (stroke width, dashes and antialiasing live in the transform's space, so a scaled or rotated shape
+cannot be flattened into canvas coordinates), and every member must be **clear of the run's existing
+bounds**.
+
+That last condition is where this target ended up, and the three measurements that put it there are worth
+more than the mechanism:
+
+- **A spatial bound is not the fix.** Ending a run once its bounds cover a share of the canvas (5% and 25%
+  measured) restarts the path, but Timely Transports stayed exactly as slow: paired A/B on one board, 15
+  alternating reps, median of `runs / no runs` was **1.075 at 5%** and **1.078 at 25%**. The cost is the
+  merged stroke itself, not how far it spreads.
+- **Merging strokes is a loss on this engine.** With stroke runs skipped and fill runs kept, the same
+  measurement gave **1.005**. So strokes are no longer merged (`MERGE_STROKES = false` in that module, with
+  the numbers next to it); flip it only after re-measuring.
+- **Shapes that share an edge cannot be merged at all.** Adjacent same-colour cells look interchangeable
+  with one merged path, but they are not: drawn separately, the shared edge is antialiased twice over the
+  colour behind it; merged, it is covered once. That changed **2.1% of the pixels of Timely Transports**
+  (up to 79 levels) and 2.4% with stroke runs in play — visually invisible, but not a bit-exact picture.
+  Hence `runAcceptsShape`: a run only grows while its members stay at least a pixel apart, and a shape whose
+  bounds cannot be determined is never accepted.
+
+Final numbers, paired A/B on one board (render step only, 15 alternating reps, `runs / no runs`), and pixel
+parity between the two arms of the same renderer:
+
+| game | median ratio | range | differing pixels |
+| --- | --- | --- | --- |
+| Kangaruse | 1.053 | 0.81 – 1.86 | **0** of 8.7 MP |
+| Timely Transports | 1.016 | 0.72 – 1.54 | **0** of 8.7 MP |
+
+The honest conclusion: on these two boards the win is now ~nothing, because their same-colour shapes touch
+each other (a checkerboard of terrain cells), so the separation rule declines almost every merge. What is
+left is a mechanism that is pixel-exact and costs a few property reads per shape, for pages whose
+same-colour shapes stand apart. Re-measure before claiming it pays.
+
+Two details that were learned rather than assumed, and kept either way: a run keeps a *snapshot* of its
+style and of its first shape's position (games share one operation object across hundreds of children and
+move it between `group.add()` calls, so by flush time it describes the *next* child), and the style
+comparison is numeric (`toHEXNumber()`) — a first version built a string like `"s|#000000|1.5|solid|1"` per
+child, which alone made Timely Transports ~6% slower than not batching.
+
+**2. Style batching, now safe by construction** — `layout/resources/drawOrder.ts`
+
+`ResourceGroup.setBatch(true)` groups children by draw style, which reorders them. Measured on the boards
+this was written for, unguarded, that changed **44% / 1.5% / 76% / 4%** of the pixels (Kangaruse, Timely
+Transports, Magnetmen, One Pizza) — a comment saying "only for non-overlapping groups" does not prevent
+that. The renderer now checks it: batching is applied **per depth layer** (it never crosses a depth
+boundary anyway), and only when every child's painted box is known and no two boxes overlap. A group that
+cannot prove separation keeps insertion order; a group whose background overlaps but whose front layer is
+a clean grid still gets batching for the front layer.
+
+A child's box is unknown — and therefore vetoes batching — for groups, inline operations, effects, masks,
+clips, and operations that have not been laid out yet. With the guard in place, batching on/off renders
+**0 differing pixels** on all four boards, and the two slow games opt in (`setBatch(true)` on the Timely
+Transports and Kangaruse board groups). No speed-up from this hook is claimed: any board where the guard
+cannot prove separation keeps insertion order, and the state-churn win measured below comes from (1), which
+needs no opt-in because it never reorders anything.
+
+**3. One background texture for rasterized content** — `renderers/pandaqi/rendererPandaqiWebGPU.ts`
+
+Anything the quad pipeline cannot express (strokes, effects, masks, clips, a group that composites as a
+unit) is rasterized by the canvas renderer. That used to be **one full-page texture per element**, which is
+where a fill-heavy page went. Consecutive such elements now paint into one shared surface, which is uploaded
+and composited as a single quad; the plain images, text and fills around them stay per-element quads, so the
+page is "one background texture plus quads for the rest". An element with a non-default `composite` blends
+with the *backdrop*, which inside the shared layer is empty, so it still gets a surface (and a quad) of its
+own; the run is flushed before it and after it.
+
+This is **not runtime-verified on this machine**: `requestAdapter()` returns `null` here (Intel HD 4600), so
+the GPU path cannot be measured or even rendered. The merge logic is plain TypeScript around
+`applyOperationToCanvas` and is covered by the ordinary canvas fallback, but treat the GPU numbers as
+unmeasured, exactly as §5 already says.
+
 ---
 
 ## 10. What to take away (and how to write this yourself next time)
@@ -466,7 +551,13 @@ actual adapter here, so the numbers are not software rasterization.
 ## 11. Verification status
 
 - `bun run typecheck` (assets) — exit 0.
-- `bun test tests` — 281 passing; `bun test tests/draw` — 13 passing.
+- `bun test tests` — 293 passing; `bun test tests/draw` — 13 passing. New: shape-run batching (merge/don't
+  merge/depth layers) and random seed strings.
+- Renderer parity for the work in §9.7: one generated board per game rendered twice in the same page, once
+  with shape runs off and once on (only the switch differs; each arm is re-rendered to prove it is stable)
+  — Kangaruse and Timely Transports 3507×2480, **0 differing pixels**, identical checksums. This is the
+  number that made the separation rule necessary: with adjacent fills merged it was 2.1%, with stroke runs
+  2.4%.
 - Benchmarks above were run on 2026-11-19 with the current tree.
 - The WebGPU renderer is **not runtime-verified on this machine**: no adapter is available. Its
   fallback path is what the harness exercises. Treat GPU numbers as unmeasured here.

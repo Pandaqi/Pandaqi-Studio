@@ -5,7 +5,6 @@ import { MaterialVisualizer } from "../renderers";
 import type { Renderer } from "../renderers/renderer";
 import { mergeObjects } from "../tools/collections/converters";
 import type { PageOrientation, PageSides, PageSize } from "../tools/pdf/tools";
-import { getRandomSeedString } from "../tools/random/values";
 import { setStrictWarnings } from "../tools/debug/warnings";
 import { debugEnabled } from "../tools/debug/flags";
 
@@ -124,9 +123,12 @@ export const ensureConfigProperties = (config:GameConfig) =>
     config._settings.defaults = config._settings.defaults ?? {};
     config._settings.meta = config._settings.meta ?? {};
 
-    // random seeding (if no fixed one set)
+    // The seed slot exists, but it is deliberately left empty when the user has not set one. Inventing a
+    // random seed here (which `loadSettings` does at page load, before any generation) looked harmless, but
+    // a config that never shows a seed input (`noSeed`, `noDefaultSettings`) then reused that one value for
+    // every generation of the session: the exact same document every time. The seed belongs to the run, so
+    // `generateMaterial` is the only place that decides it.
     config._settings.defaults.seed = config._settings.defaults.seed ?? { value: undefined };
-    if(!config._settings.defaults.seed.value) { config._settings.defaults.seed.value = getRandomSeedString(); }
 }
 
 export interface GameConfigResources

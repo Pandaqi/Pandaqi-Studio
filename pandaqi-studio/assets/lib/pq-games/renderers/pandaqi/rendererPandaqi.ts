@@ -6,9 +6,11 @@ import { createCanvas, createContext } from "../../layout/canvas/creators";
 import { EffectsOperation } from "../../layout/effects/effectsOperation";
 import { LayoutOperation } from "../../layout/layoutOperation";
 import { drawLayoutOperationDebug } from "../../layout/operation/operationDebug";
-import type { Resource} from "../../layout/resources/resource";
-import { LayoutCombo, ResourceGroup } from "../../layout/resources/resourceGroup";
+import { Resource } from "../../layout/resources/resource";
+import { LayoutCombo, ResourceGroup, prepareCombosForOrdering } from "../../layout/resources/resourceGroup";
 import { orderCombosForDrawing } from "../../layout/resources/drawOrder";
+import { ShapeRun, getShapeBatchMode, getShapeRunAreaLimit, newShapeRun, pushShapeToRun, runAcceptsShape, runMatchesShape, startShapeRun } from "../../layout/resources/shapeBatch";
+import { setPaintedStyleOnContext } from "../../layout/operation/styleOperation";
 import { ResourceImage, CanvasLike } from "../../layout/resources/resourceImage";
 import type { ResourceLoadParams } from "../../layout/resources/resourceLoader";
 import type { LayoutEffect } from "../../layout/effects/layoutEffect";
@@ -126,10 +128,7 @@ export class RendererPandaqi extends Renderer
         // direct group: no surface of its own, no stamp, children paint in place
         if(group && this.canDrawGroupDirectly(op))
         {
-            for(const combo of this.getDrawOrder(group))
-            {
-                combo.toCanvas(ctx, op);
-            }
+            this.drawCombos(ctx, group, op);
             return;
         }
 
@@ -208,10 +207,7 @@ export class RendererPandaqi extends Renderer
         // now prepare/draw the actual resource onto it
         if(group)
         {
-            for(const combo of this.getDrawOrder(group))
-            {
-                combo.toCanvas(ctxTemp, op);
-            }
+            this.drawCombos(ctxTemp, group, op);
         }
 
         else if(op.isShape())
@@ -284,6 +280,94 @@ export class RendererPandaqi extends Renderer
         // affected by this operation's own transform/effects/clip. Inline operations are skipped
         // (their context belongs to another operation).
         if(op.isDebugEnabled()) { drawLayoutOperationDebug(ctx, op); }
+    }
+
+    // Draws a group's children in their final order, merging runs of same-style shapes into one call.
+    //
+    // Ordering is decided once every child is laid out, because style batching may only reorder children
+    // whose painted boxes provably do not overlap (see drawOrder.ts). Groups that cannot be laid out up
+    // front (a shared operation object) fall back to calculating each child just before drawing it, which
+    // is what this renderer has always done.
+    private drawCombos(ctx:CanvasRenderingContext2D, group:ResourceGroup, parentOp:LayoutOperation)
+    {
+        const children = group.combos;
+        const laidOutUpFront = group.batch ? prepareCombosForOrdering(children, parentOp) : false;
+        const combos = orderCombosForDrawing(children, { order: group.order, batching: group.batch && laidOutUpFront });
+
+        let run = newShapeRun();
+        let runActive = false;
+        const runAreaLimit = getShapeRunAreaLimit(ctx.canvas.width, ctx.canvas.height);
+
+        for(const combo of combos)
+        {
+            const childOp = combo.operation;
+            const resource:any = combo.resource;
+            if(!childOp) { continue; }
+
+            if(!laidOutUpFront) { combo.prepare(parentOp); }
+
+            // duck-typed resources (tests, ad-hoc game objects) draw through their own toCanvas; only real
+            // Resource instances can be handed to this renderer's draw path
+            if(!(resource instanceof Resource))
+            {
+                if(runActive) { this.flushShapeRun(ctx, run); runActive = false; }
+                combo.toCanvas(ctx, parentOp);
+                continue;
+            }
+
+            const mode = getShapeBatchMode(childOp);
+            if(runActive && mode === run.mode && runMatchesShape(run, childOp, mode) && runAcceptsShape(run, childOp))
+            {
+                pushShapeToRun(run, childOp);
+                continue;
+            }
+
+            if(runActive) { this.flushShapeRun(ctx, run); runActive = false; }
+
+            if(mode == null) { this.drawOperation(childOp, ctx); continue; }
+
+            startShapeRun(run, childOp, mode, runAreaLimit);
+            runActive = true;
+        }
+
+        if(runActive) { this.flushShapeRun(ctx, run); }
+    }
+
+    // Paints a run with the state the individual shapes would each have set. A merged path is in absolute
+    // coordinates, so the call happens at identity; the writes below are not optional, because the previous
+    // sibling may have left an alpha, filter or shadow on the shared context.
+    private flushShapeRun(ctx:CanvasRenderingContext2D, run:ShapeRun)
+    {
+        if(!run || run.count <= 0) { return; }
+
+        const mode = run.mode;
+        const count = run.count;
+        run.count = 0;
+
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.globalAlpha = 1;
+        ctx.globalCompositeOperation = "source-over";
+        ctx.filter = "none";
+        ctx.shadowBlur = 0;
+        ctx.shadowColor = "#000000";
+        ctx.shadowOffsetX = 0;
+        ctx.shadowOffsetY = 0;
+
+        setPaintedStyleOnContext(ctx, run.style);
+
+        // a run of one never built a path: draw its own shape at its snapshotted position
+        if(count === 1)
+        {
+            if(run.offsetX !== 0 || run.offsetY !== 0) { ctx.translate(run.offsetX, run.offsetY); }
+            const path = run.shape.toPath2D();
+            if(mode === "fill") { ctx.fill(path); }
+            else { ctx.stroke(path); }
+            ctx.setTransform(1, 0, 0, 1, 0, 0);
+            return;
+        }
+
+        if(mode === "fill") { ctx.fill(run.path); }
+        else { ctx.stroke(run.path); }
     }
 
     async applyOperationToHTML(op:LayoutOperation, node:HTMLElement, res:Resource = null)

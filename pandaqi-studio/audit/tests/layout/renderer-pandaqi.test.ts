@@ -2,7 +2,7 @@ import "../text/setup";
 
 import { describe, expect, test } from "bun:test";
 import { captureConsole, FakeElement, newCanvas, shapeRect, spyAllContexts, spyAllContextsAsync } from "./helpers";
-import { Circle, Color, LayoutOperation, Path, RendererPandaqiWebGPU, ResourceGroup, ResourceShape, ResourceText, StrokeAlign, StrokeType, TextConfig, Vector2 } from "./lib";
+import { Circle, Color, DropShadowEffect, LayoutOperation, Path, RendererPandaqiWebGPU, ResourceGroup, ResourceShape, ResourceText, StrokeAlign, StrokeType, TextConfig, Vector2 } from "./lib";
 
 // The canvas renderer is the default one, so the properties it used to ignore (depth, dashed
 // strokes, several HTML-only properties) are pinned here next to the mask path.
@@ -170,15 +170,16 @@ describe("group draw order", () =>
     {
         const group = new ResourceGroup();
         const order:string[] = [];
-        const add = (label:string, fill:string) => group.add(
+        const add = (label:string, fill:string, x:number) => group.add(
             { toCanvas: () => { order.push(label); } } as any,
-            new LayoutOperation({ fill: fill, size: new Vector2(10, 10), pivot: Vector2.ZERO }),
+            new LayoutOperation({ fill: fill, size: new Vector2(10, 10), pos: new Vector2(x, 0), pivot: Vector2.ZERO }),
         );
 
-        add("red-1", "#ff0000");
-        add("blue-1", "#0000ff");
-        add("red-2", "#ff0000");
-        add("blue-2", "#0000ff");
+        // separated children: batching is only allowed to reorder boxes that cannot overlap
+        add("red-1", "#ff0000", 0);
+        add("blue-1", "#0000ff", 20);
+        add("red-2", "#ff0000", 40);
+        add("blue-2", "#0000ff", 60);
 
         group.setBatch(true);
 
@@ -189,18 +190,88 @@ describe("group draw order", () =>
         expect(order).toEqual(["red-1", "red-2", "blue-1", "blue-2"]);
     });
 
+    test("one overlapping layer does not switch batching off for a separated one", () =>
+    {
+        const group = new ResourceGroup();
+        const order:string[] = [];
+        const add = (label:string, fill:string, depth:number, x:number) => group.add(
+            { toCanvas: () => { order.push(label); } } as any,
+            new LayoutOperation({ fill: fill, size: new Vector2(10, 10), pos: new Vector2(x, 0), pivot: Vector2.ZERO, depth: depth }),
+        );
+
+        // depth 10: separated, so this layer may be grouped by style
+        add("front-red-1", "#ff0000", 10, 0);
+        add("front-blue-1", "#0000ff", 10, 20);
+        add("front-red-2", "#ff0000", 10, 40);
+        // depth 0: every child sits on the same spot, so this layer keeps its insertion order
+        add("back-red", "#ff0000", 0, 0);
+        add("back-blue", "#0000ff", 0, 0);
+
+        group.setBatch(true);
+
+        const op = new LayoutOperation({ resource: group, size: new Vector2(100, 100), pivot: Vector2.ZERO });
+        op.applyToCanvas(newCanvas());
+
+        expect(order.indexOf("back-blue")).toBe(order.indexOf("back-red") + 1);
+        expect(order.indexOf("front-red-2")).toBeLessThan(order.indexOf("front-blue-1"));
+    });
+
+    test("batching refuses to reorder children whose boxes overlap", () =>
+    {
+        const group = new ResourceGroup();
+        const order:string[] = [];
+        const add = (label:string, fill:string) => group.add(
+            { toCanvas: () => { order.push(label); } } as any,
+            new LayoutOperation({ fill: fill, size: new Vector2(10, 10), pivot: Vector2.ZERO }),
+        );
+
+        add("red-1", "#ff0000");
+        add("blue-1", "#0000ff");
+        add("red-2", "#ff0000");
+
+        group.setBatch(true);
+
+        const op = new LayoutOperation({ resource: group, size: new Vector2(100, 100), pivot: Vector2.ZERO });
+        op.applyToCanvas(newCanvas());
+
+        // the picture is only guaranteed to be identical when the children cannot cover each other
+        expect(order).toEqual(["red-1", "blue-1", "red-2"]);
+    });
+
+    test("batching never reorders a child whose extent cannot be stated", () =>
+    {
+        const group = new ResourceGroup();
+        const order:string[] = [];
+        const add = (label:string, fill:string, x:number, effects:any[] = []) => group.add(
+            { toCanvas: () => { order.push(label); } } as any,
+            new LayoutOperation({ fill: fill, size: new Vector2(10, 10), pos: new Vector2(x, 0), pivot: Vector2.ZERO, effects: effects }),
+        );
+
+        add("red-1", "#ff0000", 0);
+        add("blue-1", "#0000ff", 20, [new DropShadowEffect()]);
+        add("red-2", "#ff0000", 40);
+
+        group.setBatch(true);
+
+        const op = new LayoutOperation({ resource: group, size: new Vector2(100, 100), pivot: Vector2.ZERO });
+        op.applyToCanvas(newCanvas());
+
+        // an effect paints outside the element's own box, so "they do not overlap" cannot be proven
+        expect(order).toEqual(["red-1", "blue-1", "red-2"]);
+    });
+
     test("batching never crosses a depth boundary", () =>
     {
         const group = new ResourceGroup();
         const order:string[] = [];
-        const add = (label:string, fill:string, depth:number) => group.add(
+        const add = (label:string, fill:string, depth:number, x:number) => group.add(
             { toCanvas: () => { order.push(label); } } as any,
-            new LayoutOperation({ fill: fill, size: new Vector2(10, 10), pivot: Vector2.ZERO, depth: depth }),
+            new LayoutOperation({ fill: fill, size: new Vector2(10, 10), pos: new Vector2(x, 0), pivot: Vector2.ZERO, depth: depth }),
         );
 
-        add("back-red", "#ff0000", 0);
-        add("front-blue", "#0000ff", 5);
-        add("back-blue", "#0000ff", 0);
+        add("back-red", "#ff0000", 0, 0);
+        add("front-blue", "#0000ff", 5, 20);
+        add("back-blue", "#0000ff", 0, 40);
 
         group.setBatch(true);
 
@@ -228,6 +299,112 @@ describe("webgpu backend", () =>
 
         // the fallback drew the shape instead of returning an empty canvas
         expect(spy.fills.length).toBe(1);
+    });
+});
+
+describe("shape run batching", () =>
+{
+    const drawGroup = (group:ResourceGroup, canvasSize = 200) =>
+    {
+        const op = new LayoutOperation({ resource: group, size: new Vector2(100, 100), pivot: Vector2.ZERO });
+        return spyAllContexts(() => op.applyToCanvas(newCanvas(canvasSize, canvasSize)));
+    };
+
+    const addStrokeRect = (group:ResourceGroup, stroke:any = "#000000", width = 2) =>
+    {
+        group.add(shapeRect(100, 50), new LayoutOperation({ stroke: stroke, strokeWidth: width, pivot: Vector2.ZERO }));
+    };
+
+    const addFillRect = (group:ResourceGroup, fill:any = "#00ff00", x = 0) =>
+    {
+        group.add(shapeRect(100, 50), new LayoutOperation({ fill: fill, pos: new Vector2(x, 0), pivot: Vector2.ZERO }));
+    };
+
+    // Stroke runs are off on purpose: measured on a real board, one merged stroke of ~15 short lines was
+    // 7-8% slower than the same lines drawn one by one, and it cannot be pixel-identical where those lines
+    // cross. This test pins that policy down, so enabling it again is a deliberate act.
+    test("stroke-only shapes are never merged", () =>
+    {
+        const group = new ResourceGroup();
+        for(let i = 0; i < 5; i++) { addStrokeRect(group); }
+
+        const spy = drawGroup(group);
+        expect(spy.strokes.length).toBe(5);
+    });
+
+    test("a different fill colour starts a new run", () =>
+    {
+        const group = new ResourceGroup();
+        addFillRect(group, "#00ff00", 0);
+        addFillRect(group, "#ff0000", 150);
+        addFillRect(group, "#00ff00", 300);
+
+        const spy = drawGroup(group, 4000);
+        expect(spy.fills.length).toBe(3);
+    });
+
+    test("a run restarts once its bounds cover too much of the canvas", () =>
+    {
+        const group = new ResourceGroup();
+        for(let i = 0; i < 5; i++) { addFillRect(group, "#00ff00", i * 500); }
+
+        // spread over a 200x200 canvas, one merged fill would cover a page-sized area
+        const spy = drawGroup(group);
+        expect(spy.fills.length).toBeGreaterThan(1);
+    });
+
+    test("a scaled shape is never merged, because its geometry is not a pure translation", () =>
+    {
+        const group = new ResourceGroup();
+        for(let i = 0; i < 3; i++)
+        {
+            group.add(shapeRect(100, 50), new LayoutOperation({ fill: "#00ff00", pos: new Vector2(i * 150, 0), pivot: Vector2.ZERO, scale: new Vector2(2, 2) }));
+        }
+
+        const spy = drawGroup(group, 4000);
+        expect(spy.fills.length).toBe(3);
+    });
+
+    test("a translucent fill is never merged, because overlaps would blend twice", () =>
+    {
+        const group = new ResourceGroup();
+        for(let i = 0; i < 3; i++) { addFillRect(group, "#00ff0080"); }
+
+        const spy = drawGroup(group);
+        expect(spy.fills.length).toBe(3);
+    });
+
+    test("consecutive fill-only shapes of one colour become a single fill call", () =>
+    {
+        const group = new ResourceGroup();
+        for(let i = 0; i < 5; i++) { addFillRect(group, "#00ff00", i * 150); }
+
+        // a big canvas, so a handful of fills stays far below the run's area bound
+        const spy = drawGroup(group, 4000);
+        expect(spy.fills.length).toBe(1);
+    });
+
+    test("fills that touch each other are never merged", () =>
+    {
+        const group = new ResourceGroup();
+        for(let i = 0; i < 5; i++) { addFillRect(group, "#00ff00", i * 100); }
+
+        // sharing a pixel would be antialiased twice unmerged and once merged, so these stay separate
+        const spy = drawGroup(group, 4000);
+        expect(spy.fills.length).toBe(5);
+    });
+
+    test("a shape that both fills and strokes keeps its own calls", () =>
+    {
+        const group = new ResourceGroup();
+        for(let i = 0; i < 2; i++)
+        {
+            group.add(shapeRect(100, 50), new LayoutOperation({ fill: "#00ff00", stroke: "#000000", strokeWidth: 2, pivot: Vector2.ZERO }));
+        }
+
+        const spy = drawGroup(group);
+        expect(spy.fills.length).toBe(2);
+        expect(spy.strokes.length).toBe(2);
     });
 });
 

@@ -317,8 +317,10 @@ export const generateMaterial = async (config:GameConfig) =>
     addConfigFromLocalStorage(config);
     ensureConfigProperties(config);
 
-    // seeding: the same settings + seed must yield the same material (an empty seed means "new random one")
-    const seedSetting = config._settings.defaults.seed;
+    // seeding: the same settings + seed must yield the same material, and an empty seed means "pick a new
+    // random one for THIS run". The panel (or localStorage/a declared default) is the only thing that can
+    // supply a seed; nothing fills this in at load time any more, so two clicks on Generate never repeat.
+    const seedSetting = config._settings.defaults.seed ?? (config._settings.defaults.seed = { value: "" });
     if(!seedSetting.value) { seedSetting.value = getRandomSeedString(); }
     setSeed(String(seedSetting.value));
 
