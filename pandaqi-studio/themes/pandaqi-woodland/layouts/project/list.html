@@ -7,13 +7,14 @@
      thumb can reach them; CSS puts it on the right once both columns fit. */}}
 {{ define "main" }}
 
+{{- $T := partial "func/i18n.html" . -}}
 {{- $is_collection := or .Params.collection false -}}
 {{- $deprecated := or .Params.deprecated false -}}
 
 {{ if $deprecated }}
 <div class="maintenance-modal-container" onclick="this.remove();">
-	<div class="maintenance-modal-content">
-		This is one of my oldest projects and thus of a lower quality. You may still try it, of course, but I recommend checking out a newer game! (Click to remove this message.)
+	<div class="maintenance-modal-content" data-pq-t="deprecated_notice">
+		{{ $T.deprecated_notice }}
 	</div>
 </div>
 {{ end }}
@@ -41,7 +42,8 @@
 				{{- if gt (len $facts) 0 }}
 				<ul class="pq-identity__facts pq-facts">
 					{{- range $facts }}
-						<li>{{ partial "woodland/icon.html" (dict "name" .icon) }}<span>{{ .text }}</span></li>
+						{{- $fact := . -}}
+						<li>{{ partial "woodland/icon.html" (dict "name" $fact.icon) }}<span{{ with $fact.key }} data-pq-t="{{ . }}"{{ with $fact.vars }} data-pq-vars='{{ . }}'{{ end }}{{ end }}>{{ $fact.text }}</span></li>
 					{{- end }}
 				</ul>
 				{{- end }}
@@ -58,7 +60,7 @@
 						<p class="pq-actions-panel__title">{{ .Title }}</p>
 						<p class="pq-actions-panel__sub">
 							{{- $cats := .Params.categories | default slice -}}
-							{{- if $cats -}}{{ delimit (apply $cats "humanize" ".") " · " }}{{- else -}}Pandaqi game{{- end -}}
+							{{- if $cats -}}{{ delimit (apply $cats "humanize" ".") " · " }}{{- else -}}<span data-pq-t="pandaqi_game">{{ $T.pandaqi_game }}</span>{{- end -}}
 						</p>
 					</div>
 				</div>
@@ -82,7 +84,7 @@
 
 			<div class="pq-prose add-leafs-to-headings">
 				{{- if $is_collection }}
-				<p class="text-italic">This is the <strong>overview page</strong> of this game collection. Click any of the links to visit a specific game. They are usually sorted based on simplicity (easy → hard).</p>
+				<p class="text-italic" data-pq-t-html="collection_overview">{{ $T.collection_overview | safeHTML }}</p>
 				{{- end }}
 				{{ .Content }}
 			</div>

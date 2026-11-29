@@ -1,13 +1,16 @@
-{{- $src := .src -}}
+{{- $src := strings.TrimPrefix "/" .src -}}
 {{- range slice ".webp" ".jpg" ".jpeg" ".png" -}}
 	{{- $src = strings.TrimSuffix . $src -}}
 {{- end -}}
-{{- $page_url := .context.Page.RelPermalink -}}
+{{- $page := .context.Page -}}
+{{- $page_path := strings.TrimPrefix "/" $page.Path -}}
+{{- $page_path = strings.TrimSuffix "/" $page_path -}}
 {{- $final_url := "" -}}
 {{- range slice "webp" "jpg" "jpeg" "png" -}}
-	{{- $candidate := printf "content%s%s.%s" $page_url $src . -}}
+	{{- $relative := printf "%s.%s" $src . -}}
+	{{- $candidate := printf "content/%s/%s" $page_path $relative -}}
 	{{- if and (not $final_url) (fileExists $candidate) -}}
-		{{- $final_url = strings.TrimPrefix "content" $candidate -}}
+		{{- $final_url = printf "%s%s" $page.RelPermalink $relative -}}
 	{{- end -}}
 {{- end -}}
 {{- return $final_url -}}

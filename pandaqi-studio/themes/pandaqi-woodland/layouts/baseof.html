@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="{{ site.Language.LanguageCode | default "en" }}" class="no-js">
+{{- $ui_lang := partial "func/get-ui-lang.html" . -}}
+<html lang="{{ $ui_lang }}" class="no-js">
     {{ block "head" . }}{{- partial "head.html" . -}}{{ end }}
 
     {{ $class := printf "page-type-%s" .Type }}
@@ -14,7 +15,7 @@
             </main>
 
             {{ block "footer" . }}
-                {{- partialCached "navigation/footer.html" . -}}
+                {{- partialCached "navigation/footer.html" . (partial "func/get-ui-lang.html" .) -}}
             {{ end }}
         </div>
 

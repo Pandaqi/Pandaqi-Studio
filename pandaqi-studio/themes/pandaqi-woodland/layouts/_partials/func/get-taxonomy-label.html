@@ -1,7 +1,10 @@
-{{/* Title for a taxonomy overview or term page, in the words a player would use.
-     Examples: /categories/board-game/ => "Board Games", /playercount/2/ => "2 Player Games",
-     /difficulty/simple/ => "Simple Games", /playercount/ => "Player Count".
-     Used by the page title, the heading, and the meta description, so all three agree. */}}
+{{/* Title for a taxonomy overview or term page, in the words a player would use
+     and in the language the page is rendered in. Examples: /categories/board-game/
+     => "Board Games" / "Bordspellen", /playercount/2/ => "2 Player Games" /
+     "Spellen voor 2 spelers", /difficulty/simple/ => "Simple Games" /
+     "Simpel-spellen". Used by the page title, the heading and the meta
+     description, so all three agree. */}}
+{{- $T := partial "func/i18n.html" . -}}
 {{- $plural := .Data.Plural -}}
 {{- $term := .Data.Term -}}
 {{- $label := "" -}}
@@ -9,36 +12,21 @@
 {{- if eq .Kind "taxonomy" -}}
 	{{- $label = partial "func/get-taxonomy-name.html" . -}}
 {{- else -}}
-	{{/* "2" would become "2nd" if humanized, so the raw term is used for the numeric properties.
-	     For everything else the hyphens become spaces: "kids-can-play" => "Kids Can Play Games". */}}
-	{{- $label = printf "%s Games" (title (replace $term "-" " ")) -}}
-
+	{{- $name := partial "func/get-taxonomy-term-name.html" . -}}
 	{{- if eq $plural "categories" -}}
-		{{- if eq $term "board-game" -}}{{ $label = "Board Games" }}{{- end -}}
-		{{- if eq $term "video-game" -}}{{ $label = "Video Games" }}{{- end -}}
-	{{- end -}}
-
-	{{- if eq $plural "playercount" -}}
-		{{- $label = printf "%s Player Games" $term -}}
-	{{- end -}}
-
-	{{- if eq $plural "playtime" -}}
-		{{- $label = printf "%s Minute Games" $term -}}
-	{{- end -}}
-
-	{{- if eq $plural "price" -}}
-		{{- $label = "Free Games" -}}
-		{{- if ne $term "0" -}}{{ $label = printf "%s Euro Games" $term }}{{- end -}}
-	{{- end -}}
-
-	{{- if eq $plural "ages" -}}
-		{{- $label = printf "Games for %s" (humanize $term) -}}
-	{{- end -}}
-
-	{{- if eq $plural "language" -}}
-		{{- $languages := dict "en" "English" "nl" "Dutch" -}}
-		{{- $language := or (index $languages (lower $term)) (upper $term) -}}
-		{{- $label = printf "%s Games" $language -}}
+		{{- $label = $name -}}
+	{{- else if eq $plural "playercount" -}}
+		{{- $label = replace $T.tax_playercount "{n}" $term -}}
+	{{- else if eq $plural "playtime" -}}
+		{{- $label = replace $T.tax_playtime "{n}" $term -}}
+	{{- else if eq $plural "price" -}}
+		{{- $label = cond (eq $term "0") $T.tax_price_free (replace $T.tax_price "{n}" $term) -}}
+	{{- else if eq $plural "ages" -}}
+		{{- $label = replace $T.tax_ages "{age}" $name -}}
+	{{- else if eq $plural "language" -}}
+		{{- $label = replace $T.tax_language "{name}" $name -}}
+	{{- else -}}
+		{{- $label = replace $T.tax_generic "{term}" $name -}}
 	{{- end -}}
 {{- end -}}
 

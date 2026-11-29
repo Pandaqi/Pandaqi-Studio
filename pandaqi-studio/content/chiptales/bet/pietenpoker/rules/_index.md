@@ -2,179 +2,176 @@
 type: "rules"
 ---
 
-## Opzet
+## Setup
 
-Stop alle kaarten in één stapel en schud. Kies iemand om de eerste Sinterklaas te zijn: zij krijgen de _Small Sint_ kaart.
-
-
-## Doel
-
-Het spel eindigt zodra je niet meer genoeg kaarten kan uitdelen om een ronde te spelen. Spelers tellen de punten op alle kaarten die ze hebben _gewonnen_, en de **hoogste totale score wint**!
+Put all cards in one deck and shuffle. Choose someone to be the first Sinterklaas: they receive the _Small Sint_ card.
 
 
-## Spelverloop
+## Goal
 
-Het spel verloopt in rondes met twee stappen: BIEDEN en SCOREN.
+The game ends as soon as you can no longer deal enough cards to play a round. Players add up the points on all the cards they have _won_, and the **highest total score wins**!
+
+
+## How a round works
+
+The game is played in rounds with two steps: BIDDING and SCORING.
 
 {{< rules/rules-example id="turn" >}}
 
-## Bieden
+## Bidding
 
-Iedereen neemt **3 (willekeurige) kaarten** in de hand uit hun **eerder gescoorde kaarten** (als mogelijk).
+Everyone takes **3 (random) cards** into their hand from their **previously scored cards** (if possible).
 
-Daarna krijgt ieder **nieuwe kaarten** van de stapel totdat ze in **totaal 6 handkaarten** hebben. 
-
-{{% rules/rules-remark %}}
-Je mag nooit een ronde beginnen met meer of minder dan 6 handkaarten.
-{{% /rules/rules-remark %}}
-
-_Bijvoorbeeld: aan het begin van het spel heeft nog niemand iets gescoord natuurlijk. Dus slaat iedereen die eerste stap over en krijgt gewoon 6 handkaarten van de stapel._
-
-{{< rules/rules-image src="gameplay_round.webp" alt="Voorbeeld van hoe een ronde in het algemeen verloopt." >}}
-
-Herhaal dan onderstaande 3 keer.
-
-* De Sint onthult de volgende kaart van de stapel. (Deze rij kaarten heet de **Pakjeskamer**.)
-* Beginnend bij de Sint, met de klok mee, maakt iedereen een keuze.
-  * Ofwel je **gaat mee**. Je biedt _minstens_ hetzelfde als het huidige hoogste bod (of "inzet").
-  * Ofwel je **stopt**. Je behoudt je handkaarten, maar doet deze ronde niet meer mee.
-
-Zodra nog maar één iemand over is, stopt de ronde ook direct. 
+Then everyone receives **new cards** from the deck until they have **6 cards in hand** in total.
 
 {{% rules/rules-remark %}}
-Ja, in tegenstelling tot echt Poker, ga je hier gewoon één keer de tafel rond per onthulde kaart.
+You may never start a round with more or fewer than 6 cards in hand.
 {{% /rules/rules-remark %}}
 
-Bieden betekent simpelweg dat je handkaarten open voor je legt, zoals het naar voren schuiven van fiches bij echt poker.
+_For example: at the start of the game nobody has scored anything yet, of course. So everyone skips that first step and simply gets 6 cards from the deck._
 
-Als jij _al_ jouw handkaarten inzet, mag de rest jouw bod negeren. Je ligt effectief uit de ronde.
+{{< rules/rules-image src="gameplay_round.webp" alt="Example of how a round generally runs." >}}
 
+Then repeat the following 3 times.
 
-## Scoren
+* The Sint reveals the next card from the deck. (This row of cards is called the **Pakjeskamer**—the present room.)
+* Starting with the Sint, clockwise, everyone makes a choice.
+  * Either you **join in**. You bid _at least_ the same as the current highest bid (or "stake").
+  * Or you **stop**. You keep your hand cards, but no longer take part in this round.
 
-Elke speler die nog meedoet zoekt de **beste combinatie** wanneer ze hun eigen kaarten en de Pakjeskamer combineren.
+As soon as only one person is left, the round stops immediately too.
 
-Dit spel kent maar **twee mogelijke combinaties**.
+{{% rules/rules-remark %}}
+Yes, unlike real Poker, you simply go around the table once per revealed card.
+{{% /rules/rules-remark %}}
 
-* Zoveel mogelijk kaarten van dezelfde kleur.
-* Of zoveel mogelijk kaarten met hetzelfde getal.
+Bidding simply means laying your hand cards face-up in front of you, like pushing chips forward in real poker.
 
-{{< rules/rules-image src="gameplay_scoring.webp" alt="Voorbeeld van welke combinaties wel of niet scoren, en hoe je zo de ronde afhandelt." >}}
-
-Hierbij winnen _meer kaarten_ dus van _minder kaarten_. Bij gelijkspel winnen _getallen_ van _kleuren_, en _hoger getal_ van _lager getal_. 
-
-Merk op dat "hoger wint van lager" dus óók geldt voor kleurencombinaties. Bijvoorbeeld, twee Rood (1,2) verliest van twee Blauw (1,3), want het totale getal van de Blauwe combinatie was hoger.
-
-Als nog steeds gelijk, dan wint niemand.
-
-Degene met de beste combinatie wint alle _geboden kaarten_ en wordt de nieuwe Sint. Iedereen die tot het einde meeging verliest ook al diens handkaarten (want die zijn gebruikt voor combinaties scoren).
+If you stake _all_ your hand cards, the rest may ignore your bid. You are effectively out of the round.
 
 
+## Scoring
 
-## Uitbreidingen & Varianten
+Every player still in the round looks for the **best combination** when combining their own cards with the Pakjeskamer.
 
-Heb je het basisspel onder de knie en ben je op zoek naar meer? Probeer dan deze varianten (geen nieuw materiaal nodig) of uitbreidingen (extra materiaal nodig)!
+This game has only **two possible combinations**.
+
+* As many cards of the same colour as possible.
+* Or as many cards with the same number as possible.
+
+{{< rules/rules-image src="gameplay_scoring.webp" alt="Example of which combinations do and do not score, and how you resolve the round." >}}
+
+Here _more cards_ beat _fewer cards_. On a tie, _numbers_ beat _colours_, and _higher number_ beats _lower number_.
+
+Note that "higher beats lower" therefore also applies to colour combinations. For example, two Red (1,2) loses to two Blue (1,3), because the total number of the Blue combination was higher.
+
+If it is still a tie, nobody wins.
+
+The person with the best combination wins all the _staked cards_ and becomes the new Sint. Everyone who stayed in until the end also loses all their hand cards (because those were used to score combinations).
+
+
+
+## Expansions & Variants
+
+Have you mastered the base game and are you looking for more? Try these variants (no new material needed) or expansions (extra material needed)!
 
 ### Surprises!
 
-{{< rules/rules-image-sidebar src="variant_surprise.webp" alt="Voorbeeld van icoontje voor surprise op kaarten." >}}
+{{< rules/rules-image-sidebar src="variant_surprise.webp" alt="Example of the surprise icon on cards." >}}
 
-Er zijn eigenlijk drie manieren om dit spel te gebruiken voor een **volledige surpriseavond**.
+There are actually three ways to use this game for a **full surprise evening**.
 
-* De **winnaar** van elke **ronde** kiest de volgende surprise uit. (Veruit het snelst.)
-* Als een kaart met een _uitroepteken_ is ingezet (het **"surprisesymbool"**), kiest de winnaar van deze ronde de volgende surprise uit.
-* De **winnaar** van het **hele spel** kiest de volgende surprise uit. (Gehele potjes kunnen vrij vlot gaan in kleinere groepen.)
-
-
-Ook kan het spel simpelweg fungeren als een leidraad of leuke activiteit, maar niet de individuele surprises aanduiden. Bijvoorbeeld, met deze regel: "De winnaar van het _hele spel_ (dat de hele avond duurt) krijgt een extra beloning."
+* The **winner** of each **round** chooses the next surprise. (By far the fastest.)
+* If a card with an _exclamation mark_ has been staked (the **"surprise symbol"**), the winner of this round chooses the next surprise.
+* The **winner** of the **whole game** chooses the next surprise. (Whole games can go quite quickly in smaller groups.)
 
 
-### Meer Pakjes
-
-Het basisspel gebruikt **veelvouden van 3** voor alle getallen. (Je hebt 6 kaarten, pakt 3 uit eigen voorraad, speelt 3 open kaarten naar pakjeskamer, ...)
-
-Dit getal kan je simpelweg veranderen! Voor een langer en tactischer spel, met meer mogelijkheden en combinaties, kan je bijvoorbeeld opschuiven naar **veelvouden van 4**. (Ieder krijgt 8 kaarten, je pakt 4 uit eigen voorraad, je speelt 4 open kaarten, ...)
-
-Voor juist een veel korter spel, meer gebaseerd op geluk of voor de állerkleinsten, kan je zelfs naar veelvouden van 2.
+The game can also simply serve as a guide or a fun activity, without pointing to individual surprises. For example, with this rule: "The winner of the _whole game_ (which lasts the whole evening) receives an extra reward."
 
 
-### Variant: Speculaas van maken
+### More Packages
 
-Deze variant stelt vijf simpele regeltjes voor die het spel strategischer maken. Deze zijn weggehouden uit het basisspel om deze absoluut zo simpel mogelijk te houden.
+The base game uses **multiples of 3** for all numbers. (You have 6 cards, take 3 from your own supply, play 3 face-up cards to the Pakjeskamer, ...)
 
-Elke regel is optioneel en staat op zichzelf. Je hoeft ze zeker niet allemaal _tegelijk_ te introduceren.
+You can simply change this number! For a longer and more tactical game, with more options and combinations, you could move to **multiples of 4**. (Everyone gets 8 cards, you take 4 from your own supply, you play 4 face-up cards, ...)
 
-**Overschattingsregel:** Als het _onmogelijk_ is voor een speler om mee te gaan met een bod---ze hebben simpelweg de kaarten niet---dan zeggen ze dit. Waarom? Als jij een bod doet waardoor _iedereen_ zou moeten afhaken, lig je per direct uit de ronde.
-
-**Inwisselregel:** Je mag op elk moment tijdens je beurt handkaarten en inzetkaarten _wisselen_. (Zoals je geld/fiches zou wisselen met de bank als je net niet uitkomt.) Vanzelfsprekend mag je bod niet plots lager worden als je dit doet.
-
-**Handregel:**
-* Aan het begin van elke ronde, voordat iets is ingezet of onthuld, _mag_ de Small Sint een getal _lager dan 4_ noemen. Dit is het aantal kaarten dat mensen _minstens_ in hun hand moet houden deze ronde. 
-* Aan het eind van elke ronde mag men nu _kiezen_ of ze hun handkaarten willen behouden, of allemaal weggooien (voor nieuwe kaarten volgende ronde).
-* Als deze handlimiet is genoemd, dan hoef je _niet_ te stoppen als je bod te laag is maar je zit aan je maximale kaartlimiet.
-
-{{< rules/rules-image-sidebar src="variant_biedregel.webp" alt="Visualisatie van de Biedregel en Remiseregel." >}}
-
-**Biedregel:** als je een kaart inzet met geldicoontje, heb je een keuze: "meer inzet" of "meer handkaarten".
-
-* Bij **"meer inzet"**, moet je één willekeurige gescoorde kaart toevoegen aan je inzet. Alle andere spelers _mogen_ dit ook direct doen voor hun eigen inzet.
-* Bij **"meer handkaarten"**, trekken alle spelers direct één extra kaart van de stapel in hun hand.
-
-**Remiseregel:** bij gelijkspel in score, wint de persoon die _meer heeft ingezet_.
+For a much shorter game, more based on luck, or for the very youngest, you can even go to multiples of 2.
 
 
+### Variant: Make it Speculaas
 
-### Uitbreiding: Actiepiet
+This variant offers five simple rules that make the game more strategic. They were kept out of the base game to keep it absolutely as simple as possible.
 
-{{< rules/rules-image-sidebar src="uitbreiding_actiekaarten.webp" alt="Voorbeeld van een actiekaart en hoe je die gebruikt." >}}
+Every rule is optional and stands on its own. You certainly don't have to introduce them all _at once_.
 
-Deze uitbreiding voegt speciale kaarten toe met een _actie_ erop. Dit staat op de kaart zelf geschreven. 
+**Overbid rule:** If it is _impossible_ for a player to match a bid—they simply don't have the cards—they say so. Why? If you make a bid that would force _everyone_ to drop out, you are immediately out of the round.
 
-Actiekaarten gelden pas als je ze **toevoegt aan je bod**, tenzij anders aangegeven.
+**Exchange rule:** You may _swap_ hand cards and staked cards at any point during your turn. (Like exchanging money/chips with the bank when you're just short.) Naturally, your bid may not suddenly become lower when you do this.
 
-Je kan er zo veel of zo weinig toevoegen aan je spel als gewenst. Sommige zijn meer strategisch, sommige meer flauw, dus kies welke je leuk lijken.
+**Hand rule:**
+* At the start of each round, before anything has been staked or revealed, the Small Sint _may_ name a number _lower than 4_. This is the number of cards people must keep in their hand _at least_ this round.
+* At the end of each round, people may now _choose_ whether to keep their hand cards or discard them all (for new cards next round).
+* If this hand limit has been named, you do _not_ have to stop when your bid is too low but you are at your maximum card limit.
+
+{{< rules/rules-image-sidebar src="variant_biedregel.webp" alt="Visualisation of the Bid rule and the Tie rule." >}}
+
+**Bid rule:** if you stake a card with a money icon, you have a choice: "more stake" or "more hand cards".
+
+* With **"more stake"**, you must add one random scored card to your stake. All other players _may_ immediately do the same for their own stake.
+* With **"more hand cards"**, all players immediately draw one extra card from the deck into their hand.
+
+**Tie rule:** on a tie in score, the person who _staked more_ wins.
 
 
 
-### Uitbreiding: Pietje Precies
+### Expansion: Action Piet
 
-{{< rules/rules-image-sidebar src="uitbreiding_pietjeprecies.webp" alt="Voorbeeld van mogelijke combinaties en hoe Pietje Precies dit beïnvloedt." >}}
+{{< rules/rules-image-sidebar src="uitbreiding_actiekaarten.webp" alt="Example of an action card and how to use it." >}}
 
-Deze uitbreiding heeft één cruciale nieuwe regel: 
+This expansion adds special cards with an _action_ on them. This is written on the card itself.
 
-> Een combinatie telt alleen als het _alle kaarten omvat_.
+Action cards only apply once you **add them to your bid**, unless stated otherwise.
 
-Als jij bijvoorbeeld wilt scoren op "kaarten van dezelfde kleur", moeten dus _alle_ kaarten (van de Pakjeskamer en van jouzelf) die kleur zijn. Zo niet, dan is jouw combinatie altijd een dikke vette nul waard.
-
-Om hierbij te helpen, is een derde combinatie toegestaan: **straatje**. Dat betekent dat alle kaarten opeenvolgende getallen hebben (zonder dubbele).
+You can add as many or as few to your game as you like. Some are more strategic, some more cheeky, so choose the ones you like.
 
 
-Om óók hierbij te helpen voeg je de **Pietje Precies** actiekaart toe. 
+### Expansion: Pietje Precies
 
-> Streep bij het scoren één kaart naar keuze weg. (Onthoudt dat acties alleen werken als onderdeel van je bod.)
+{{< rules/rules-image-sidebar src="uitbreiding_pietjeprecies.webp" alt="Example of possible combinations and how Pietje Precies affects them." >}}
 
-_Bijvoorbeeld: Jij hebt 4 Rode kaarten en 1 Blauwe. Je hebt één Pietje Precies in je bod. Dan mag je die blauwe wegstrepen om een geldige combinatie (4 Rood) te scoren._
+This expansion has one crucial new rule:
 
-Als je speelt met de Actiepiet uitbreiding, mag je ook _elke andere actiekaart_ gebruiken als een Pietje Precies. Dat doe je door deze kaart _gedekt_ op te leggen, waardoor de normale inhoud (actie én waarde) dus _niet gelden_.
+> A combination only counts if it _includes all cards_.
+
+For example, if you want to score on "cards of the same colour", then _all_ cards (from the Pakjeskamer and from yourself) must be that colour. If not, your combination is always worth a big fat zero.
+
+To help with this, a third combination is allowed: **a run**. That means all cards have consecutive numbers (without duplicates).
 
 
-### Variant: Wie kent hem niet?
+To help with that too, add the **Pietje Precies** action card.
 
-Misschien is het opgevallen dat er twee Sintkaarten zijn: **Small Sint** en **Big Sint**. 
+> When scoring, cross out one card of your choice. (Remember that actions only work as part of your bid.)
+
+_For example: you have 4 Red cards and 1 Blue. You have one Pietje Precies in your bid. Then you may cross out the blue one to score a valid combination (4 Red)._
+
+If you play with the Action Piet expansion, you may also use _any other action card_ as a Pietje Precies. You do this by placing it _face-down_, so its normal contents (action and value) do _not apply_.
+
+
+### Variant: Who doesn't know him?
+
+You may have noticed that there are two Sint cards: **Small Sint** and **Big Sint**.
 
 {{% rules/rules-remark %}}
-Namen die natuurlijk verwijzen naar iets uit poker ... zeker als je het een beetje raar uitspreekt ...
+Names that of course refer to something from poker ... especially if you pronounce them a little strangely ...
 {{% /rules/rules-remark %}}
 
-In deze variant worden ze beide gebruikt.
+In this variant, both are used.
 
-De "echte" Sint krijgt altijd de Small Sint. Deze persoon _kiest_ welke andere speler de Big Sint krijgt.
+The "real" Sint always receives the Small Sint. This person _chooses_ which other player receives the Big Sint.
 
-* **Small Sint** moet, voordat de ronde begint, **één kaart bieden**.
-* **Big Sint** moet vervolgens dat bod minstens **verdubbelen**, als mogelijk. (Je mag niet opgeven voordat je dat hebt gedaan.)
+* **Small Sint** must **bid one card** before the round begins.
+* **Big Sint** must then at least **double** that bid, if possible. (You may not give up before you have done so.)
 
-Als je speelt met de _Stafpiet_ actiekaart, mag je bij uitvoering kiezen of je de Small Sint of de Big Sint wilt krijgen.
+If you are playing with the _Stafpiet_ action card, you may choose on execution whether you want to receive the Small Sint or the Big Sint.
 
-Ten slotte kan je deze (optionele) regelverandering toevoegen: "De eerste persoon die stopt in een ronde, wordt per direct de Sint."
-
-
+Finally, you can add this (optional) rule change: "The first person to stop in a round immediately becomes the Sint."

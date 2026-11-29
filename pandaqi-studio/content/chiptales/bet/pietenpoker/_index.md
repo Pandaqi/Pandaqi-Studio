@@ -3,7 +3,7 @@ type: "project"
 
 
 title: "Pietenpoker"
-blurb: "Een simpelere versie van Poker voor Sinterklaasavonden en Blufpieten."
+blurb: "A simpler version of Poker for Sinterklaas evenings and bluffing Pieten."
 gamebuddy: "/game-buddy/template/chiptales/"
 
 
@@ -30,30 +30,32 @@ media: [assets/screenshots/pietenpoker-page-001, assets/screenshots/pietenpoker-
 
 
 
-## Wat heb ik nodig?
+## What do I need?
 
-Dit is een professioneel bordspel dat je gratis kan printen! Het is gemaakt voor _Sinterklaasavond_ en _grote groepen_ (als nodig), en de regels passen op een half blaadje. Zoals de naam suggereert is het een variant op Poker die kleiner, simpeler en sneller is.
+This is a professional board game you can print for free! It was made for _Sinterklaas evening_ and _large groups_ (if needed), and the rules fit on half a sheet. As the name suggests, it is a variant of Poker that is smaller, simpler and faster.
 
-Hoe doe je dat?
+How do you do it?
 
-* Lees de [speelse regels](rules).
-* Klik Download > Files > 1 - Basis Set
-* Print de PDF, knip het uit, en heb plezier met je kinderen of familie!
+* Read the [playful rules](rules).
+* Click Download > Files > 1 - Basis Set
+* Print the PDF, cut it out, and have fun with your children or family!
 
-**Mijn groep heeft meer dan 5 spelers!** Het basismateriaal is gemaakt voor maximaal 5 spelers. Als je met meer bent, moet je deze simpelweg twee keer printen en knippen.
+**The printable cards use Dutch terms** such as _Small Sint_, _Pakjeskamer_ and _Piet_. The rules below explain every one of them, so you can play along even if you don't speak Dutch.
 
-**Kan ik het spel aanpassen?** Met de [generator](game) kan je precies instellen wat je wilt. Druk op de knop en hij maakt een PDF met jouw gewenste kaarten. Zo kan je een zwart-wit versie vragen (minder inkt nodig!) of eentje met veel grotere kaarten (voor de kleinste kinderen!) 
+**My group has more than 5 players!** The base material is made for up to 5 players. If there are more of you, simply print and cut it twice.
 
-## Achtergrond
+**Can I customise the game?** With the [generator](game) you can set up exactly what you want. Press the button and it creates a PDF with your preferred cards. For example, ask for a black-and-white version (needs less ink!) or one with much larger cards (for the smallest children!).
 
-Dit idee ontstond toen ik een **surprise** wilde maken voor een familielid die nogal bezig was met **poker** en proberen het op tafel te krijgen. Maar als je dan daadwerkelijk pokert, tja, dan loopt het vaak wat stroef. 
+## Background
 
-Mensen vergeten alle combinaties. Het grootste deel van de tijd hebben ze niks fatsoenlijks dat scoort. En de helft vergeet dat het een blufspel is, dus ze zetten alleen in als ze een belachelijk hoge combinatie hebben en verder nooit. Omdat je in familieverband natuurlijk niet om écht geld speelt, wordt het spel al snel statisch, traag en een herhaling van niks doen.
+This idea started when I wanted to make a **surprise** for a family member who was quite into **poker** and kept trying to get it on the table. But when you actually play poker, well, it often runs a bit rough.
 
-Hoe dan ook, het **idee** van poker spreekt veel mensen aan en is best sterk, maar officiële sets of varianten zijn gewoon niet geschikt voor veel speelgroepen. Dus ik besloot deze versie te maken. Simpeler, sneller, minder materiaal nodig, meer strategie dan puur bluf/geluk met je kaarten. 
+People forget all the combinations. Most of the time they have nothing decent that scores. And half of them forget it is a bluffing game, so they only bet when they have an absurdly high combination and never otherwise. Because you don't play for real money at a family gathering, the game quickly becomes static, slow and a repetition of doing nothing.
 
-En een kleurrijk **Sinterklaasthema**, natuurlijk, en een hoop subtiele knipogen naar dingen die dat familielid van mij leuk vindt.
+Anyway, the **idea** of poker appeals to many people and is quite strong, but official sets or variants just aren't suitable for many play groups. So I decided to make this version. Simpler, faster, less material needed, more strategy than pure bluffing/luck with your cards.
+
+And a colourful **Sinterklaas theme**, of course, and plenty of subtle nods to things that family member likes.
 
 ## Credits
 
-De gebruikte lettertypes zijn **Howdy Lemon** (kopteksten, lekker dikgedrukt en vrolijk) en **Kiwi Maru** (langere tekst, paragrafen, leesbaar). Alle andere onderdelen---plaatjes, code, idee, etcetera---zijn door mij gemaakt.
+The fonts used are **Howdy Lemon** (headings, nicely bold and cheerful) and **Kiwi Maru** (longer text, paragraphs, readable). Everything else—art, code, idea, et cetera—was made by me.

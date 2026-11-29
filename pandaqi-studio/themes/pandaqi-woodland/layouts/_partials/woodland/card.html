@@ -48,7 +48,8 @@
 			{{- if gt (len $facts) 0 -}}
 			<ul class="pq-card__facts pq-facts">
 				{{- range first 3 $facts -}}
-					<li>{{ partial "woodland/icon.html" (dict "name" .icon) }}<span>{{ .text }}</span></li>
+					{{- $fact := . -}}
+					<li>{{ partial "woodland/icon.html" (dict "name" $fact.icon) }}<span{{ with $fact.key }} data-pq-t="{{ . }}"{{ with $fact.vars }} data-pq-vars='{{ . }}'{{ end }}{{ end }}>{{ $fact.text }}</span></li>
 				{{- end -}}
 			</ul>
 			{{- end -}}

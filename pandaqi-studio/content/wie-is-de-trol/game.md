@@ -7,12 +7,12 @@ customWidget: true
     <h1 id="title">Title</h1>
     <div id="ruleReminder"></div>
     <p id="metadata">
-        Categorie: <span id="category">??</span> | Startinzet: <span id="money">??</span>
+        Category: <span id="category">??</span> | Starting bet: <span id="money">??</span>
         <span id="addertjeContainer">
-            Addertje: <span id="addertje">??</span>
+            Twist: <span id="addertje">??</span>
         </span>
         <span id="rolvoordeelContainer">
-            Rolvoordeel: <span id="rolvoordeel">??</span>
+            Role advantage: <span id="rolvoordeel">??</span>
         </span>
     </p>
     <div id="timer">
@@ -24,32 +24,32 @@ customWidget: true
     </div>
     <p id="story">Story</p>
     <div id="desc">Description</div>
-    <button id="continueButton">Ga door!</button>
+    <button id="continueButton">Continue!</button>
     <div id="options"></div>
     <div id="input">
-        <input type="text" id="inputText" placeholder="... typ een spelernaam ..." />
+        <input type="text" id="inputText" placeholder="... type a player name ..." />
         <div id="inputSettings">
             <div>
                 <label for="setting-jokerCount">Jokers? </label>
                 <input type="number" id="setting-jokerCount" name="setting-jokerCount" class="input-number" min="0" max="10" value="0" />
-                <label for="setting-redCards">Rode kaarten? </label>
+                <label for="setting-redCards">Red cards? </label>
                 <input type="number" id="setting-redCards" name="setting-redCards" class="input-number" min="0" max="10" value="0" />
-                <label for="setting-freePass">Vrijstelling? </label>
+                <label for="setting-freePass">Exemption? </label>
                 <input type="checkbox" name="setting-freePass" class="input-checkbox" id="setting-freePass">
-                <label for="setting-destroyFreePass">Zwarte Vrijstelling? </label>
+                <label for="setting-destroyFreePass">Black Exemption? </label>
                 <input type="checkbox" name="setting-destroyFreePass" class="input-checkbox" id="setting-destroyFreePass">
-                <label for="setting-specialeKracht" id="setting-specialeKracht-label">Speciale Kracht? </label>
+                <label for="setting-specialeKracht" id="setting-specialeKracht-label">Special Power? </label>
                 <select name="setting-specialeKracht" id="setting-specialeKracht">
-                    <option value="" selected>-- geen --</option>
-                    <option value="Helderziende">Helderziende</option>
-                    <option value="Afluisteraar">Afluisteraar</option>
-                    <option value="Fotofinish">Fotofinish</option>
-                    <option value="Gokker">Gokker</option>
-                    <option value="Handelaar">Handelaar</option>
+                    <option value="" selected>-- none --</option>
+                    <option value="Helderziende">Clairvoyant</option>
+                    <option value="Afluisteraar">Eavesdropper</option>
+                    <option value="Fotofinish">Photo Finish</option>
+                    <option value="Gokker">Gambler</option>
+                    <option value="Handelaar">Trader</option>
                 </select>
             </div>
         </div>
         <p id="inputResult"></p>
-        <button id="inputButton">Registreer speler</button>
+        <button id="inputButton">Register player</button>
     </div>
 </main>

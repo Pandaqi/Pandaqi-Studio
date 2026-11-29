@@ -2,7 +2,7 @@
 type: "project"
 
 title: "Amerigo's Dakenpad"
-blurb: "Stuur Amerigo samen over de daken om de juiste pakjes te bezorgen voordat het Sinterklaasfeest voorbij is!"
+blurb: "Guide Amerigo across the rooftops together and deliver the right presents before Sinterklaas evening is over!"
 gamebuddy: "/game-buddy/template/naivigation/"
 
 weightProject: 10
@@ -27,34 +27,34 @@ media: [assets/screenshots/amerigo-s-dakenpad-page-001, assets/screenshots/ameri
 
 ---
 
-## Wat heb ik nodig?
+## What do I need?
 
-Dit is een professioneel bordspel dat je gratis kan printen! Het is _tekstloos_, gemaakt voor _Sinterklaasavond_ en _grote groepen_ (als nodig), en de regels passen op een half blaadje.
+This is a professional board game you can print for free! It is _textless_, made for _Sinterklaas evening_ and _large groups_ (if needed), and the rules fit on half a sheet.
 
-Hoe doe je dat?
+How do you do it?
 
-* Lees de [speelse regels](rules).
-* Klik Download > Files > 1 - Basis Set
-* Print de PDF, knip het uit, en heb plezier met je kinderen of familie!
+* Read the [playful rules](rules).
+* Click Download > Files > 1 - Basis Set
+* Print the PDF, cut it out, and have fun with your children or family!
 
-**Kan ik het spel aanpassen?** Met de [generator](game) kan je precies instellen wat je wilt. Druk op de knop en hij maakt een PDF met jouw gewenste kaarten. Zo kan je een zwart-wit versie vragen (minder inkt nodig!) of eentje met veel grotere kaarten (voor de kleinste kinderen!) 
+**Can I customise the game?** With the [generator](game) you can set up exactly what you want. Press the button and it creates a PDF with your preferred cards. For example, ask for a black-and-white version (needs less ink!) or one with much larger cards (for the smallest children!).
 
-Eigen aanpassingen aan de regels, om beter in te spelen op jouw groep of het niveau van jouw kinderen, zijn natuurlijk altijd toegestaan. Mijn spellen zijn de best mogelijke opzet die ik kan bedenken. Een spel gaat pas echt stralen als _iedereen_ die meedoet probeert het beste ervan te maken---en dit betekent vaak een paar regels ombuigen, want niet iedereen denkt hetzelfde of heeft dezelfde vaardigheid.
+Changing the rules yourself, to better suit your group or the level of your children, is of course always allowed. My games are the best setup I can think of. A game only really shines when _everyone_ playing tries to make the best of it—and that often means bending a few rules, because not everyone thinks the same way or has the same skills.
 
-**Heb je iets langers met meer diepgang?** Jazeker. Probeer [Boot op Stoom](/naivigation/wind-up-at/boot-op-stoom/). Hetzelfde idee, maar dan met een tweedimensionale route en een extra soort kaart.
+**Do you have something longer with more depth?** Yes. Try [Boot op Stoom](/naivigation/wind-up-at/boot-op-stoom/). The same idea, but with a two-dimensional route and an extra kind of card.
 
-**Ik wil meer!** Dit spel is onderdeel van een groter project genaamd [Naivigation](/naivigation/). Dit zijn allemaal soortgelijke spellen waarbij je _samen_ (zonder communicatie!) een voertuig moet besturen. Of, zoals in dit geval, een paard over daken moet begeleiden. De meeste daarvan zijn, echter, alleen beschikbaar in het Engels.
+**I want more!** This game is part of a larger project called [Naivigation](/naivigation/). These are all similar games in which you steer a vehicle _together_ (without communicating!). Or, in this case, guide a horse across rooftops. Most of them are, however, only available in English.
 
-## Achtergrond
+## Background
 
-De oorsprong van dit spel is niet zo verrassend. Ik was bezig met mijn Naïvigatiespellen en dacht: "Ja maar wacht eens even, zou het niet leuk zijn als ik een Nederlandse Sinterklaasversie maak waarbij je de stoomboot of Amerigo samen bestuurt?" 
+The origin of this game is not very surprising. I was working on my Naivigation games and thought: "Hang on, wouldn't it be fun to make a Dutch Sinterklaas version where you steer the steamboat or Amerigo together?"
 
-Dat werden uiteindelijk twee losse spellen. Deze gaat over Amerigo en is duidelijk de simpelste van de twee.
+That eventually became two separate games. This one is about Amerigo and is clearly the simplest of the two.
 
-Ik maak regelmatig spellen rondom feestdagen. Het geeft een handige deadline, maar het is ook _het_ moment waarop mensen samen zijn en een spelletje proberen. Ik zou natuurlijk willen dat mensen het hele jaar door gezellig samenkwamen en bordspellen deden. Hopelijk geven mijn gratis professionele spellen een impuls om dit te doen.
+I regularly make games around holidays. It provides a handy deadline, but it is also _the_ moment when people come together and try a game. I would of course like people to gather and play board games all year round. Hopefully my free professional games give that a boost.
 
-Zoals altijd kan je met véél meer diepgang lezen over het hele proces in de [devlog](/blog/boardgames/naivigation/sint-spellen/) op mijn blog.
+As always, you can read about the whole process in much more depth in the [devlog](/blog/boardgames/naivigation/wind-up-at/sint-spellen/) on my blog.
 
 ## Credits
 
-De gebruikte lettertypes voor dit spel zijn **Freebie** (voor sierlijke kopjes) en **Crimson** (voor langere, leesbare tekst). Deze lettertypes had ik uitgezocht voor mijn [Sinterklaasbundel](https://tiamopastoor.com/books/de-laatste-piet-en-diens-veertig-versintsels/) en ik vond ze leuk genoeg om ze ook voor dit Sinterklaasspel te gebruiken. Alle andere onderdelen---plaatjes, spelontwerp, idee, code---zijn volledig door mij gemaakt.
+The fonts used for this game are **Freebie** (for decorative headings) and **Crimson** (for longer, readable text). I had picked these fonts for my [Sinterklaas bundle](https://tiamopastoor.com/books/de-laatste-piet-en-diens-veertig-versintsels/) and liked them enough to use them for this Sinterklaas game too. All other parts—art, game design, idea, code—were made entirely by me.

@@ -21,7 +21,7 @@
 	<div class="pq-section__head">
 		{{ partial "woodland/heading-leaf.html" (dict "level" 2 "class" "pq-section__sprig") }}
 		<h2 class="pq-section__title" id="pq-spotlight-{{ $kind }}-title">
-			{{ .title }}
+			<span{{ with .title_key }} data-pq-t="{{ . }}"{{ end }}>{{ .title }}</span>
 			{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "1.4s") }}
 		</h2>
 	</div>
@@ -29,9 +29,9 @@
 	<div class="pq-spotlight__band">
 		<p class="pq-spotlight__kicker" data-pq-hl="kicker">
 			{{ partial "woodland/icon.html" (dict "name" .icon "class" "pq-ico") }}
-			<span>{{ .kicker }}</span>
+			<span{{ with .kicker_key }} data-pq-t="{{ . }}"{{ end }}>{{ .kicker }}</span>
 		</p>
-		<span class="pq-spotlight__note" data-pq-hl="note">{{ .note }}</span>
+		<span class="pq-spotlight__note" data-pq-hl="note"{{ with .note_key }} data-pq-t="{{ . }}"{{ end }}>{{ .note }}</span>
 	</div>
 
 	<article class="pq-spotlight__card">
@@ -76,7 +76,7 @@
 					<li>{{ partial "woodland/icon.html" (dict "name" .icon) }}<span>{{ .text }}</span></li>
 					{{- end }}
 				</ul>
-				<span class="pq-spotlight__cta">
+				<span class="pq-spotlight__cta"{{ with .cta_key }} data-pq-t="{{ . }}"{{ end }}>
 					{{ .cta }}
 					{{ partial "woodland/icon.html" (dict "name" "i-arrow-right" "class" "pq-ico") }}
 				</span>

@@ -23,10 +23,10 @@
 	{{- $asset_name := partial "func/get-game-asset-name.html" $project -}}
 	{{- $header_src := printf "assets/%s-header" $asset_name -}}
 	{{- with partial "func/get-valid-image-url.html" (dict "context" $project "src" $header_src) -}}
-		{{- $url = . -}}
 		{{- $alt = printf "Cover artwork for %s" $project.Title -}}
 		{{- $rel := replace . $project.RelPermalink "" -}}
 		{{- with $project.Resources.Get $rel -}}
+			{{- $url = .RelPermalink -}}
 			{{- $width = .Width -}}
 			{{- $height = .Height -}}
 		{{- end -}}

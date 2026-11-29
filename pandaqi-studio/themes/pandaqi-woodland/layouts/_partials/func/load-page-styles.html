@@ -7,7 +7,9 @@
 
      Rulebooks get the library's own stylesheet too, instead of waiting for the rulebook script to
      inject it on window load, which was an even later—and much more visible—flash. */}}
-{{ $url_prefixed := printf "games%s" .RelPermalink }}
+{{/* Logical path, not the URL: both language versions share one bundle. */}}
+{{ $base := printf "games%s" (strings.TrimSuffix "/" .Path) }}
+{{ $url_prefixed := printf "%s/" $base }}
 
 {{ $url_css_direct := printf "%s.scss" (trim $url_prefixed "/") }}
 {{ $res_css := resources.Get $url_css_direct }}
@@ -18,7 +20,7 @@
 {{ end }}
 
 {{ if $res_css }}
-    {{ $output_url := printf "%s/bundle.css" $url_prefixed }}
+    {{ $output_url := printf "%s/bundle.css" $base }}
     {{ $options := (dict "targetPath" $output_url "outputStyle" "compressed" "transpiler" "dartsass") }}
     {{ $style := $res_css | css.Sass $options }}
     {{ if not hugo.IsDevelopment }}{{ $style = $style | fingerprint }}{{ end }}

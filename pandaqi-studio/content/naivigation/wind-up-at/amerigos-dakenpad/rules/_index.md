@@ -2,114 +2,112 @@
 type: "rules"
 ---
 
-## Opzet
+## Setup
 
-{{< rules/rules-image-sidebar src="setup.webp" alt="Voorbeeld van hoe je een nieuw spel opzet." >}}
+{{< rules/rules-image-sidebar src="setup.webp" alt="Example of how to set up a new game." >}}
 
-Plaats **11 Routekaarten** op een rij. Plaats **Amerigo** in het midden. (Vouw deze dubbel zodat je hem kunt neerzetten als een pion.)
+Place **11 Route cards** in a row. Place **Amerigo** in the middle. (Fold him double so you can stand him up like a pawn.)
 
-Des te meer huiskaarten (met pakjes) je toevoegt aan deze route, des te moeilijker het spel.
+The more house cards (with presents) you add to this route, the harder the game.
 
-Plaats alle andere kaarten in _open_ stapels per _soort_: één stapel voor alle **Paardkaarten** en één stapel voor alle **Pakjeskaarten**.
+Place all other cards in _open_ stacks by _type_: one stack for all **Horse cards** and one stack for all **Present cards**.
 
-Elke speler trekt 3 kaarten naar keuze van deze stapels. Neem deze in de hand.
+Each player draws 3 cards of their choice from these stacks. Take them into your hand.
 
 {{% rules/rules-remark %}}
-De tekst op de Paardkaart is slechts ter herinnering; het icoontje is genoeg om te weten wat de kaart doet.
+The text on the Horse card is only a reminder; the icon is enough to know what the card does.
 {{% /rules/rules-remark %}}
 
 
 
-## Doel
+## Goal
 
-Dit is een coöperatief spel: je speelt samen en wint samen.
+This is a cooperative game: you play together and win together.
 
-Je **wint** zodra je alle huizen (op de route) hun pakjes hebt gegeven. Je **verliest** als je voor die tijd van de daken valt.
+You **win** as soon as you have given all houses (on the route) their presents. You **lose** if you fall off the rooftops before then.
 
-Ondanks de insteek van samenwerking mag je **nooit je exacte handkaarten communiceren**! Natuurlijk mag je wel praten over andere dingen.
+Despite the cooperative setup, you may **never communicate your exact hand cards**! You may of course talk about other things.
 
 
-## Spelverloop
+## How a round works
 
-Iedereen speelt **tegelijkertijd één kaart**. Zodra iedereen een geheime kaart heeft gekozen, onthul je ze allemaal.
+Everyone plays **one card at the same time**. As soon as everyone has chosen a secret card, you reveal them all.
 
 {{% rules/rules-remark %}}
-Bij 2 of 3 spelers speelt iedereen **twee** kaarten.
+With 2 or 3 players, everyone plays **two** cards.
 {{% /rules/rules-remark %}}
 
-Sorteer de kaarten op basis van hun getal, op volgorde van **laag naar hoog**. 
+Sort the cards by their number, in **low to high** order.
 
-Voer vervolgens één voor één de kaarten uit.
+Then execute the cards one by one.
 
-* **Paardkaarten** bewegen Amerigo over de route.
-* **Pakjeskaarten** doen niks, maar zijn nodig om huizen te scoren.
+* **Horse cards** move Amerigo along the route.
+* **Present cards** do nothing, but are needed to score houses.
 
-Want hoe "bezorg" je pakjes aan een huis?
+Because how do you "deliver" presents to a house?
 
-> Als Amerigo op een **huiskaart** komt, en diens gewenste pakjes zijn **ook gespeeld deze ronde**, dan bezorg je die! Draai de huiskaart om.
+> If Amerigo lands on a **house card**, and its desired presents have **also been played this round**, then you deliver them! Flip the house card over.
 
-{{< rules/rules-image src="gameplay_round.webp" alt="Voorbeeld van een ronde: speel tegelijk kaarten, sorteer, voer uit." >}}
+{{< rules/rules-image src="gameplay_round.webp" alt="Example of a round: play cards simultaneously, sort, execute." >}}
 
-Aan het **einde van elke ronde** moet je een _uiterste routekaart_ (meest links óf rechts) **weghalen**. Als hierdoor een huis verdwijnt (dat je nog niet had gescoord), plaats je deze aan het andere uiteinde, en moet je nóg een kaart weghalen. 
+At the **end of every round** you must **remove** one _outermost route card_ (leftmost or rightmost). If this removes a house (that you haven't scored yet), place it at the other end, and you must remove another card.
 
-Je kunt niet dezelfde kaart meermaals "weghalen" (in een ronde). Het kan dus zijn dat je kaarten blijft verplaatsen totdat je ze bijna allemaal hebt gehad.
+You cannot "remove" the same card multiple times (in one round). So you may keep moving cards until you have gone through almost all of them.
 
-Als je ooit de kaart onder Amerigo moet weghalen, of je loopt zelf van de route af, dan **verlies je het spel**.
+If you ever have to remove the card under Amerigo, or you walk off the route yourself, you **lose the game**.
 
-Iedereen vult diens hand weer aan tot 3 kaarten. Als een trekstapel op is, schudt je de aflegstapel en wordt dat de nieuwe trekstapel. Volgende ronde!
+Everyone refills their hand to 3 cards. If a draw pile is empty, shuffle the discard pile and make it the new draw pile. Next round!
 
-{{< rules/rules-image src="gameplay_round_end.webp" alt="Voorbeeld van het einde van een ronde: kort de route in, verlies het spel als je daardoor van de daken valt." >}}
-
-
-## Uitbreidingen
-
-Wil je wat meer uitdaging? Or juist wat _minder_? Probeer deze varianten of uitbreidingen.
-
-### Varianten
-
-Voor een **makkelijker** spel, probeer een van deze regels.
-
-* Neem _meer kaarten_ in de hand, bijvoorbeeld 4 of 5. (Dit werkt het beste bij lagere spelersaantallen.)
-* Als je tijdens een ronde pakjes (succesvol) hebt bezorgd, hoef je _géén uiterste Routekaart weg te halen_!
-* Als jouw kaart de _hoogste_ of _laagste_ in jouw hand was (kies één van twee uitersten voordat het spel begint), zeg je dat na onthulling tegen de tafel.
-* Na onthulling van de kaarten, en voordat ze worden uitgevoerd, mag je één kaart snel terug in de hand nemen. Deze keuze wordt gemaakt door de speler die het hoogste getal speelde.
-
-Voor een **moeilijker** spel, probeer een van deze regels.
-
-* Pakjes tellen alleen als deze worden uitgevoerd **voordat** je het huis bezoekt dat deze wil. (Hierbij wordt omdraaien op de plek ook gezien als het huis opnieuw bezoeken.)
-* Sommige spelers vinden het juist intuïtiever als pakjes alleen tellen **nadat** je het huis hebt bezocht (dus als je al op het huis staat zodra het pakje wordt uitgevoerd).
-* Gebruik slechts één trekstapel (met alle soorten kaarten door elkaar). 
-* Behoudt de trekstapel per soort, maar maak hem _gesloten_. (Dus je trekt gedekt en weet niet wat de anderen trekken.)
-
-Voor een **ander** spel, probeer de volgende set regels.
-
-* Leg de Routekaarten in een **cirkel**!
-* Aan het einde van de ronde verwijder je een willekeurige niet-huiskaart. 
-* Je verliest het spel slechts als dit niet meer kan. (Omdat het een cirkel is, kan je niet meer zelf "van het dak lopen".)
+{{< rules/rules-image src="gameplay_round_end.webp" alt="Example of the end of a round: shorten the route, and lose the game if that makes you fall off the rooftops." >}}
 
 
-### Uitbreiding: Gladde Daken
+## Expansions
 
-Deze uitbreiding voegt nieuwe routekaarten toe met **speciale acties**. Voer de actie alleen uit als je de ronde **eindigt** op deze kaart.
+Want more of a challenge? Or just _less_? Try these variants or expansions.
 
-Als je met deze uitbreiding speelt, is het aan te raden om de Route wat langer te maken: minstens 13 kaarten, waarvan minstens 5 huizen en 3 speciaal.
+### Variants
 
-Sommige van deze kaarten vragen een keuze te maken. Je mag hierover discussiëren, natuurlijk, maar de definitieve keuze ligt bij de speler die het hoogste getal speelde.
+For an **easier** game, try one of these rules.
+
+* Take _more cards_ into your hand, for example 4 or 5. (This works best with lower player counts.)
+* If you successfully delivered presents during a round, you _don't have to remove an outermost Route card_!
+* If your card was the _highest_ or _lowest_ in your hand (choose one of the two extremes before the game begins), you say so to the table after the reveal.
+* After revealing the cards, and before they are executed, you may quickly take one card back into your hand. This choice is made by the player who played the highest number.
+
+For a **harder** game, try one of these rules.
+
+* Presents only count if they are executed **before** you visit the house that wants them. (Flipping over on the spot also counts as visiting the house again.)
+* Some players find it more intuitive if presents only count **after** you visit the house (so if you are already on the house when the present is executed).
+* Use only one draw pile (with all card types mixed together).
+* Keep the draw pile per type, but make it _closed_. (So you draw face-down and don't know what others draw.)
+
+For a **different** game, try the following set of rules.
+
+* Lay the Route cards in a **circle**!
+* At the end of the round, remove a random non-house card.
+* You only lose the game when this is no longer possible. (Because it is a circle, you can no longer "walk off the roof" yourself.)
 
 
-### Uitbreiding: Paardensprongen
+### Expansion: Slippery Roofs
 
-Deze uitbreiding voegt een paar nieuwe beweeg- en pakjekaarten toe. Schudt deze kaarten simpelweg mee in de stapels.
+This expansion adds new route cards with **special actions**. Only perform the action if you **end the round** on this card.
 
-Ook is de "moeilijkere variant" nu verplicht: 
+If you play with this expansion, it is recommended to make the Route a bit longer: at least 13 cards, including at least 5 houses and 3 special cards.
 
-> **Pakjes gelden alleen** als ze zijn uitgevoerd **voordat** Amerigo het huis bezoekt (dat om die pakjes vraagt).
+Some of these cards ask you to make a choice. You may discuss this, of course, but the final choice belongs to the player who played the highest number.
 
-Deze nieuwe kaarten hebben soms **geen getal** (een "X" op die plek). 
 
-* Dat betekent dat de speler die de kaart heeft gespeeld zelf mag **kiezen** waar deze terechtkomt in de volgorde! (Maar nog altijd zonder overleg met anderen.)
-* Als **meerdere** getalloze kaarten worden gespeeld, gaan ze juist allemaal weg (en worden niet uitgevoerd).
+### Expansion: Horse Leaps
 
-Als je de uiterste uitdaging aangaat---alle uitbreidingen, alle Routekaarten, moeilijkste regels---is slim gebruik van deze kaarten cruciaal voor de overwinning ...
+This expansion adds a few new movement and present cards. Simply shuffle these cards into the stacks.
 
- 
+The "harder variant" is also mandatory now:
+
+> **Presents only count** if they are executed **before** Amerigo visits the house (that asks for those presents).
+
+These new cards sometimes have **no number** (an "X" in that spot).
+
+* That means the player who played the card may **choose** where it ends up in the order! (But still without consulting others.)
+* If **multiple** numberless cards are played, they all go away (and are not executed).
+
+If you take on the ultimate challenge—all expansions, all Route cards, the hardest rules—smart use of these cards is crucial for victory ...

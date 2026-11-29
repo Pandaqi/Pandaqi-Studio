@@ -3,6 +3,22 @@ theme           = "pandaqi-woodland"
 title       	= "Pandaqi Games"
 languageCode    = "en-US"
 summaryLength 	= 18
+
+# Real Hugo multilingual sites: English lives at the root (no prefix, exactly
+# like before), Dutch under /nl/. Both languages share content/ and pick their
+# translation by filename (_index.nl.md, game.nl.md, ...).
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+
+[languages]
+  [languages.en]
+    languageName = "English"
+    languageCode = "en-US"
+    weight = 1
+  [languages.nl]
+    languageName = "Nederlands"
+    languageCode = "nl-NL"
+    weight = 2
 SectionPagesMenu = "main"
 enableRobotsTXT = true
 

@@ -9,53 +9,120 @@
      The lead button is chosen by a fixed rule instead of a random accent
      colour: the printable download (if any) leads, otherwise the first real
      external store link (Play/Buy/Download). Generators and the rulebook are
-     secondary, so the same game always looks the same. */}}
+     secondary, so the same game always looks the same.
+
+     `key`/`vars` let theme.ts rewrite a label when the visitor switches
+     language; a store's own label is content and is left alone. */}}
 {{- $page := . -}}
+{{- $T := partial "func/i18n.html" $page -}}
 {{- $actions := slice -}}
 
 {{- with $page.Params.driveLink -}}
-	{{- $actions = $actions | append (dict "href" . "label" "Download" "kind" "download" "note" "Google Drive<br>(Files = Material; Rules = Rulebook)") -}}
+	{{- $actions = $actions | append (dict
+		"href" .
+		"label" $T.download
+		"key" "download"
+		"vars" ""
+		"kind" "download"
+		"note" $T.note_drive
+		"note_key" "note_drive") -}}
 {{- end -}}
 
 {{- with $page.Params.externalLinks -}}
 	{{- range . -}}
 		{{- $price := or .price 0 -}}
-		{{- $label := or .label "Buy" -}}
-		{{- if eq $price 0 -}}
-			{{- $label = or .label "Download" -}}
-		{{- else -}}
-			{{- $label = printf "%s ($%s)" $label (string $price) -}}
+		{{- $label := or .label "" -}}
+		{{- $key := "" -}}
+		{{- $vars := "" -}}
+		{{- if not $label -}}
+			{{- if eq $price 0 -}}
+				{{- $label = $T.download -}}
+				{{- $key = "download" -}}
+			{{- else -}}
+				{{- $label = $T.buy -}}
+				{{- $key = "buy" -}}
+			{{- end -}}
 		{{- end -}}
-		{{- $actions = $actions | append (dict "href" (or .url "#") "label" $label "kind" "store" "platforms" (or .platforms slice) "store" (or .store "")) -}}
+		{{- if gt $price 0 -}}
+			{{- $label = printf "%s ($%s)" $label (string $price) -}}
+			{{- if eq $key "buy" -}}
+				{{- $label = replace $T.buy_price "{price}" (string $price) -}}
+				{{- $key = "buy_price" -}}
+				{{- $vars = printf `{"price":"%s"}` (string $price) -}}
+			{{- end -}}
+		{{- end -}}
+		{{- $actions = $actions | append (dict
+			"href" (or .url "#")
+			"label" $label
+			"key" $key
+			"vars" $vars
+			"kind" "store"
+			"platforms" (or .platforms slice)
+			"store" (or .store "")) -}}
 	{{- end -}}
 {{- end -}}
 
 {{- $game_page := $page.GetPage "./game/" -}}
 {{- if and (and $game_page $page.Site.Params.enableGameJS) (not $page.Params.hideGame) -}}
-	{{- $actions = $actions | append (dict "href" $game_page.RelPermalink "label" "Game Generator" "kind" "generator" "note" "Generate your own custom PDF") -}}
+	{{- $actions = $actions | append (dict
+		"href" $game_page.RelPermalink
+		"label" $T.game_generator
+		"key" "game_generator"
+		"vars" ""
+		"kind" "generator"
+		"note" $T.note_generator
+		"note_key" "note_generator") -}}
 {{- end -}}
 
 {{- $board_page := $page.GetPage "./board/" -}}
 {{- if and (and $board_page $page.Site.Params.enableBoardJS) (not $page.Params.hideBoard) -}}
-	{{- $actions = $actions | append (dict "href" $board_page.RelPermalink "label" "Board Generator" "kind" "generator" "note" "Generate your own custom PDF") -}}
+	{{- $actions = $actions | append (dict
+		"href" $board_page.RelPermalink
+		"label" $T.board_generator
+		"key" "board_generator"
+		"vars" ""
+		"kind" "generator"
+		"note" $T.note_generator
+		"note_key" "note_generator") -}}
 {{- end -}}
 
 {{- $rules_page := $page.GetPage "./rules/" -}}
 {{- if and (and $rules_page $page.Site.Params.enableRulesJS) (not $page.Params.hideRules) -}}
-	{{- $actions = $actions | append (dict "href" $rules_page.RelPermalink "label" "Rulebook" "kind" "rulebook" "note" "The interactive rulebook") -}}
+	{{- $actions = $actions | append (dict
+		"href" $rules_page.RelPermalink
+		"label" $T.rulebook
+		"key" "rulebook"
+		"vars" ""
+		"kind" "rulebook"
+		"note" $T.note_rulebook
+		"note_key" "note_rulebook") -}}
 {{- end -}}
 
 {{- /* Game Buddy is hosted on this same site (/game-buddy/), so the link in the front matter is a path. */ -}}
 {{- with $page.Params.gamebuddy -}}
-	{{- $actions = $actions | append (dict "href" . "label" "Open in Game Buddy" "kind" "buddy" "note" "Timers, scorepad and rules<br>(works offline on your phone)") -}}
+	{{- $actions = $actions | append (dict
+		"href" .
+		"label" $T.open_in_game_buddy
+		"key" "open_in_game_buddy"
+		"vars" ""
+		"kind" "buddy"
+		"note" $T.note_buddy
+		"note_key" "note_buddy") -}}
 {{- end -}}
 
 {{- with $page.Params.sneakpeek -}}
-	{{- $actions = $actions | append (dict "href" . "label" "Buy Source Files" "kind" "source" "note" "The Wayward Melody<br>(Editable files, raw assets, etc)") -}}
+	{{- $actions = $actions | append (dict
+		"href" .
+		"label" $T.buy_source_files
+		"key" "buy_source_files"
+		"vars" ""
+		"kind" "source"
+		"note" $T.note_source
+		"note_key" "note_source") -}}
 {{- end -}}
 
 {{- if gt (len $actions) 0 -}}
-<nav class="pq-actions" aria-label="Project actions">
+<nav class="pq-actions" aria-label="{{ $T.project_actions }}" data-pq-t-aria="project_actions">
 	<ul class="no-default-list-styles">
 		{{- range $i, $action := $actions -}}
 			{{- /* One accent per kind of action, so the same action always reads the
@@ -71,9 +138,9 @@
 				{{- $href = printf "%s%s" $page.RelPermalink $href -}}
 			{{- end -}}
 			<li>
-				<a class="{{ $class }}" href="{{ $href }}"{{ if hasPrefix $action.href "http" }} target="_blank" rel="noopener"{{ end }}>{{ $action.label }}</a>
+				<a class="{{ $class }}" href="{{ $href }}"{{ if hasPrefix $action.href "http" }} target="_blank" rel="noopener"{{ end }}{{ with $action.key }} data-pq-t="{{ . }}"{{ end }}{{ with $action.vars }} data-pq-vars='{{ . }}'{{ end }}>{{ $action.label }}</a>
 				{{- with $action.note -}}
-					<div class="pq-actions__note">{{ . | safeHTML }}</div>
+					<div class="pq-actions__note"{{ with $action.note_key }} data-pq-t-html="{{ . }}"{{ end }}>{{ . | safeHTML }}</div>
 				{{- end -}}
 				{{- with $action.platforms -}}
 					<div class="pq-actions__platforms">
@@ -83,7 +150,7 @@
 					</div>
 				{{- end -}}
 				{{- with $action.store -}}
-					<div class="pq-actions__note">Store: {{ . }}</div>
+					<div class="pq-actions__note" data-pq-t="store_label" data-pq-vars='{"store":"{{ . }}"}'>{{ replace $T.store_label "{store}" . }}</div>
 				{{- end -}}
 			</li>
 		{{- end -}}

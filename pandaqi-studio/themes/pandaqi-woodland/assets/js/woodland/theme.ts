@@ -6,8 +6,49 @@
    previous theme and stays set when they switch back. */
 
 const STORAGE_KEY = "pandaqi-games-display-mode";
+const LANG_STORAGE_KEY = "pandaqi-games-interface-language";
 
 type DisplayMode = "light" | "dark";
+
+/* ------------------------------------------------------------ interface language */
+
+/* The page is rendered in its own language (English at the root, Dutch under
+   /nl/). The dictionary is the same one Hugo used for it, inlined as JSON in
+   <head>; only the strings this script creates at runtime need it. A visitor's
+   choice is a real navigation to the other language, and the <head> script
+   applies a stored choice before the first paint. */
+
+const readDictionary = (): Record<string, string> =>
+{
+    const node = document.getElementById("pq-i18n");
+    if(!node || !node.textContent) { return {}; }
+    try
+    {
+        const parsed = JSON.parse(node.textContent) as Record<string, string>;
+        return (parsed && typeof parsed === "object") ? parsed : {};
+    }
+    catch (err)
+    {
+        return {};
+    }
+};
+
+const DICTIONARY = readDictionary();
+
+const storeLang = (lang:string) =>
+{
+    try { localStorage.setItem(LANG_STORAGE_KEY, lang); }
+    catch (err) { /* private mode or blocked storage: the link still navigates */ }
+};
+
+const t = (key:string):string => DICTIONARY[key] ?? key;
+
+/* {name} placeholders keep the translated sentence readable while its values
+   (a count, a store name, a term) stay in the markup. */
+const fill = (text:string, vars:Record<string, string>):string =>
+{
+    return text.replace(/\{(\w+)\}/g, (match, name:string) => vars[name] ?? match);
+};
 
 /* ---------------------------------------------------------------- colour mode */
 
@@ -62,8 +103,8 @@ const applyMode = (mode:DisplayMode) =>
     toggles.forEach((toggle) => {
         toggle.setAttribute("aria-pressed", dark ? "true" : "false");
         const label = toggle.querySelector<HTMLElement>(".pq-theme-toggle__label");
-        if(label) { label.textContent = dark ? "Light mode" : "Dark mode"; }
-        toggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+        if(label) { label.textContent = t(dark ? "light_mode" : "dark_mode"); }
+        toggle.setAttribute("aria-label", t(dark ? "switch_to_light" : "switch_to_dark"));
     });
 }
 
@@ -97,6 +138,49 @@ const loadColourMode = () =>
         else { applyMode(getSystemMode()); }
     });
 }
+
+const loadLanguageLinks = () =>
+{
+    document.querySelectorAll<HTMLAnchorElement>("[data-pq-lang-target]").forEach((link) => {
+        link.addEventListener("click", () => {
+            const lang = link.dataset.pqLangTarget;
+            if(lang) { storeLang(lang); }
+        });
+    });
+};
+
+const closeLanguagePickers = (except?: HTMLDetailsElement) =>
+{
+    document.querySelectorAll<HTMLDetailsElement>("[data-pq-lang-picker]").forEach((picker) => {
+        if(picker !== except && picker.open) { picker.open = false; }
+    });
+};
+
+const loadLanguagePickers = () =>
+{
+    const pickers = Array.from(document.querySelectorAll<HTMLDetailsElement>("[data-pq-lang-picker]"));
+    if(pickers.length === 0) { return; }
+
+    pickers.forEach((picker) => {
+        picker.addEventListener("toggle", () => {
+            if(picker.open) { closeLanguagePickers(picker); }
+        });
+    });
+
+    document.addEventListener("click", (event) => {
+        const target = event.target;
+        if(target instanceof Element && target.closest("[data-pq-lang-picker]")) { return; }
+        closeLanguagePickers();
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if(event.key !== "Escape") { return; }
+        const openPicker = pickers.find((picker) => picker.open);
+        if(!openPicker) { return; }
+        closeLanguagePickers();
+        openPicker.querySelector<HTMLElement>("summary")?.focus();
+    });
+};
 
 /* ---------------------------------------------------------------- mobile menu */
 
@@ -221,12 +305,12 @@ const loadMediaLightbox = () =>
 
     const dialog = document.createElement("dialog");
     dialog.className = "pq-lightbox";
-    dialog.setAttribute("aria-label", "Image preview");
+    dialog.setAttribute("aria-label", t("image_preview"));
     dialog.innerHTML = `
         <div class="pq-lightbox__frame">
             <img class="pq-lightbox__image" alt="" decoding="async">
         </div>
-        <button type="button" class="pq-lightbox__close" aria-label="Close image preview">
+        <button type="button" class="pq-lightbox__close" aria-label="${t("close_image_preview")}">
             <span aria-hidden="true">&times;</span>
         </button>`;
     document.body.appendChild(dialog);
@@ -272,7 +356,7 @@ const loadMediaLightbox = () =>
         image.tabIndex = 0;
         image.setAttribute("role", "button");
         image.setAttribute("aria-haspopup", "dialog");
-        image.setAttribute("aria-label", `Enlarge ${image.alt || "image"}`);
+        image.setAttribute("aria-label", fill(t("enlarge_image"), { alt: image.alt || t("image_word") }));
 
         const hint = document.createElement("span");
         hint.className = "pq-rail__hint";
@@ -331,12 +415,12 @@ const normalise = (raw:Record<string, unknown>):Entry => ({
     date: Number(raw.date ?? 0)
 });
 
-const FACET_LABELS: Record<FacetKey, string> = {
-    cats: "Category",
-    genres: "Genre",
-    platform: "Platform",
-    players: "Players",
-    difficulty: "Difficulty"
+const FACET_LABEL_KEYS: Record<FacetKey, string> = {
+    cats: "facet_cats",
+    genres: "facet_genres",
+    platform: "facet_platform",
+    players: "facet_players",
+    difficulty: "facet_difficulty"
 };
 
 const FACET_ORDER: FacetKey[] = ["cats", "genres", "players", "platform", "difficulty"];
@@ -353,8 +437,18 @@ const playerRange = (players:string[]) =>
     if(!players || players.length === 0) { return ""; }
     const nums = players.map((p) => Number(p)).filter((n) => !Number.isNaN(n)).sort((a, b) => a - b);
     if(nums.length === 0) { return players.join(", "); }
-    if(nums.length === 1) { return nums[0] === 1 ? "1 player" : `${nums[0]} players`; }
-    return `${nums[0]}–${nums[nums.length - 1]} players`;
+    if(nums.length === 1)
+    {
+        return nums[0] === 1 ? t("players_one") : fill(t("players_many"), { n: String(nums[0]) });
+    }
+    return fill(t("players_many"), { n: `${nums[0]}–${nums[nums.length - 1]}` });
+};
+
+const difficultyLabel = (value:string):string =>
+{
+    const key = `difficulty_${value.replace(/-/g, "_")}`;
+    const translated = t(key);
+    return translated === key ? prettify(value) : translated;
 };
 
 const loadSearch = () =>
@@ -396,7 +490,9 @@ const loadSearch = () =>
     root.appendChild(jump);
 
     const syncJump = () => {
-        jump.textContent = foundCount === 1 ? "Show 1 result" : `Show ${foundCount} results`;
+        jump.textContent = foundCount === 1
+            ? t("search_jump_one")
+            : fill(t("search_jump_many"), { n: String(foundCount) });
         jump.hidden = !touched || resultsVisible || foundCount === 0;
     };
 
@@ -433,7 +529,7 @@ const loadSearch = () =>
 
             const summary = document.createElement("summary");
             summary.className = "pq-facet__summary";
-            summary.innerHTML = `<span class="pq-facet__name">${FACET_LABELS[key]}</span>`;
+            summary.innerHTML = `<span class="pq-facet__name">${t(FACET_LABEL_KEYS[key])}</span>`;
             const icon = document.createElement("svg");
             icon.setAttribute("class", "pq-ico");
             icon.setAttribute("aria-hidden", "true");
@@ -460,7 +556,9 @@ const loadSearch = () =>
                 box2.dataset.facet = key;
                 box2.checked = active[key].has(value);
                 label.appendChild(box2);
-                const text = key === "players" ? (value === "1" ? "1 player" : `${value} players`) : prettify(value);
+                const text = key === "players"
+                    ? (value === "1" ? t("players_one") : fill(t("players_many"), { n: value }))
+                    : prettify(value);
                 label.appendChild(document.createTextNode(`${text} (${totals.get(value) ?? 0})`));
                 box.appendChild(label);
             });
@@ -513,8 +611,8 @@ const loadSearch = () =>
         meta.className = "pq-result__meta";
         const bits = [
             playerRange(entry.players),
-            entry.time ? `${entry.time} min` : "",
-            entry.difficulty ? prettify(entry.difficulty) : "",
+            entry.time ? fill(t("minutes_short"), { n: String(entry.time) }) : "",
+            entry.difficulty ? difficultyLabel(entry.difficulty) : "",
             entry.cats.map(prettify).join(", ")
         ].filter((bit) => bit.length > 0);
         bits.forEach((bit) => {
@@ -535,18 +633,22 @@ const loadSearch = () =>
         found.slice(0, 240).forEach((entry) => results.appendChild(card(entry)));
 
         if(found.length === 0) {
-            if(emptyTpl) { results.appendChild(emptyTpl.content.cloneNode(true)); }
+            if(emptyTpl)
+            {
+                const empty = emptyTpl.content.cloneNode(true) as DocumentFragment;
+                results.appendChild(empty);
+            }
             else {
                 const empty = document.createElement("p");
                 empty.className = "pq-results__empty";
-                empty.textContent = "No games match those filters. Try removing one.";
+                empty.textContent = t("search_empty");
                 results.appendChild(empty);
             }
         }
 
         count.textContent = found.length === entries.length
-            ? `All ${entries.length} games`
-            : `${found.length} of ${entries.length} games`;
+            ? fill(t("search_count_all"), { n: String(entries.length) })
+            : fill(t("search_count_some"), { found: String(found.length), total: String(entries.length) });
 
         foundCount = found.length;
         syncJump();
@@ -607,6 +709,7 @@ const loadSearch = () =>
 
     if(clear) { clear.addEventListener("click", clearAll); }
 
+
     results.addEventListener("click", (ev) => {
         const target = ev.target as HTMLElement;
         if(target.closest("[data-pq-clear-empty]")) { ev.preventDefault(); clearAll(); }
@@ -630,7 +733,7 @@ const loadSearch = () =>
    Both prefer the newer half of the catalogue, and the pool that Hugo hands
    over already excludes deprecated projects. */
 
-type SpotlightFact = { icon: string; text: string };
+type SpotlightFact = { icon: string; text: string; k?: string; v?: Record<string, string> };
 
 type SpotlightEntry = {
     u: string;
@@ -795,7 +898,7 @@ const fillSpotlight = (section: HTMLElement, entry: SpotlightEntry) =>
         facts.replaceChildren(...list.map((fact) => {
             const item = document.createElement("li");
             const text = document.createElement("span");
-            text.textContent = fact.text;
+            text.textContent = fact.k ? fill(t(fact.k), fact.v ?? {}) : fact.text;
             item.append(spotlightIcon(fact.icon), text);
             return item;
         }));
@@ -823,31 +926,38 @@ const loadSpotlights = () =>
     catch (err) { return; }
     if (pool.length === 0) { return; }
 
-    const now = new Date();
-    const { week, year } = isoWeek(now);
-
-    let weeklyPick: SpotlightEntry | null = null;
-    if (weekly)
+    const refresh = () =>
     {
-        const order = weeklyOrder(pool, year);
-        weeklyPick = order[(week - 1) % order.length];
-        fillSpotlight(weekly, weeklyPick);
+        const now = new Date();
+        const { week, year } = isoWeek(now);
 
-        const kicker = weekly.querySelector<HTMLElement>('[data-pq-hl="kicker"] span');
-        if (kicker) { kicker.textContent = `Week ${week} · ${year}`; }
-    }
-
-    if (popular)
-    {
-        const candidates = pool.filter((entry) => !weeklyPick || entry.u !== weeklyPick.u);
-        if (candidates.length > 0)
+        let weeklyPick: SpotlightEntry | null = null;
+        if (weekly)
         {
-            fillSpotlight(popular, popularPick(candidates, now));
+            const order = weeklyOrder(pool, year);
+            weeklyPick = order[(week - 1) % order.length];
+            fillSpotlight(weekly, weeklyPick);
+
+            const kicker = weekly.querySelector<HTMLElement>('[data-pq-hl="kicker"] span');
+            if (kicker) { kicker.textContent = fill(t("week_label"), { week: String(week), year: String(year) }); }
         }
-    }
+
+        if (popular)
+        {
+            const candidates = pool.filter((entry) => !weeklyPick || entry.u !== weeklyPick.u);
+            if (candidates.length > 0)
+            {
+                fillSpotlight(popular, popularPick(candidates, now));
+            }
+        }
+    };
+
+    refresh();
 };
 
 loadColourMode();
+loadLanguageLinks();
+loadLanguagePickers();
 loadMenu();
 loadRandomShortcut();
 loadCatalogueSort();

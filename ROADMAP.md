@@ -10,6 +10,12 @@ The source for the website's libraries are in the [PQ-Games](https://github.com/
 
 The `pandaqi-studio-dev` folder is never up-to-date or canonical. It's a loose playground with half-finished projects and it should never be treated as the true source of libraries, coding style, folder structure, or anything else.
 
+## Home page modifications
+
+* **Most Important:** Get some real-world, in-play IMAGES for all the boardgames! (Only about five of them actually have one, I always kept forgetting to snap one for others.)
+* Add more examples of games higher up the page (for mobile/narrow screen). **Prevent having to scroll for a while** to find anything.
+* Add a separate category for **kids**.
+
 ## V1 -> V2 visual review
 
 The migration is finished, except for manual review by a human (me!). Automated checks catch a lot, except if the final product is actually what I intended.
@@ -28,7 +34,7 @@ The migration is finished, except for manual review by a human (me!). Automated 
 
 Not essential, but might be nice.
 
-* Get some real-world (?) IMAGES for all the boardgames lacking a media gallery now!
+
 * New Hero image / home page design => Something that matches the colors of the website, but uses the accent colors for spice, has nature elements (like those leafs), and does NOT have text that gets in the way of the other text ...
 * REMINDER: Completely ripped out PWA functionality as it was just confusing and badly implemented right now. Might move it back later.
 * **Once Hugo supports "js.Build with page bundles"**, move all the game code from *assets* to *js/js_game* inside the project itself (where it belongs).

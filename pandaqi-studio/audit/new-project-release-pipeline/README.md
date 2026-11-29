@@ -165,7 +165,7 @@ pipeline asks of it:
   only, and `bun lint` falls through to the script runner with `error: Script not found "lint"`. So on
   the current Bun the stage reports lint as `unavailable`; the stage probes for the command and uses
   it automatically on a Bun that ships it, with no code change and nothing installed.
-- **Hugo 0.153.4 extended**, the version Netlify builds with.
+- **Hugo 0.153.4 extended**, the version Cloudflare Pages builds with.
 - **Chrome**, for the audit and for the WebP encoding (set `CHROME_PATH` if it is not the default
   install).
 

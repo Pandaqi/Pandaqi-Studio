@@ -52,6 +52,17 @@
 
 	{{- $image := partial "func/get-spotlight-image.html" $page -}}
 	{{- if gt $image.bytes $max_banner_bytes -}}{{- continue -}}{{- end -}}
+
+	{{- /* The browser re-writes these lines on a language switch, so the\.keys
+	       travel with them (k = dictionary key, v = its {placeholders}). */ -}}
+	{{- $facts := slice -}}
+	{{- range partial "woodland/facts.html" $page -}}
+		{{- $fact := . -}}
+		{{- $vars := dict -}}
+		{{- with $fact.vars -}}{{- $vars = . | transform.Unmarshal -}}{{- end -}}
+		{{- $facts = $facts | append (dict "icon" $fact.icon "text" $fact.text "k" $fact.key "v" $vars) -}}
+	{{- end -}}
+
 	{{- $entries = $entries | append (dict
 		"u" $page.RelPermalink
 		"t" $page.Title
@@ -60,7 +71,7 @@
 		"w" $image.width
 		"h" $image.height
 		"g" (partial "func/get-badge-icon.html" $page)
-		"f" (partial "woodland/facts.html" $page)
+		"f" $facts
 		"r" $has_rules
 		"m" $has_generator
 	) -}}

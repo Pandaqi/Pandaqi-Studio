@@ -1,0 +1,12 @@
+{{/* The interface dictionary for the language this page is rendered in.
+
+     Returns the whole map from data/i18n/<lang>.toml, so a template looks up
+     several strings with one partial call:
+       {{ $T := partial "func/i18n.html" . }}{{ $T.nav_home }}
+     Missing keys fall back to English, never to an empty string. */}}
+{{- $lang := partial "func/get-ui-lang.html" . -}}
+{{- $dict := index site.Data.i18n $lang -}}
+{{- if not $dict -}}
+	{{- $dict = index site.Data.i18n "en" -}}
+{{- end -}}
+{{- return $dict -}}

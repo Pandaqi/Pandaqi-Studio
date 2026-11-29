@@ -1,3 +1,5 @@
+{{- $T := partial "func/i18n.html" . -}}
+
 {{- /* Data the small site scripts need (random project). Unchanged contract. */ -}}
 {{- $all_pages := (where .Site.Pages "Type" "project") | shuffle | first 50 -}}
 {{- $list := slice -}}
@@ -32,59 +34,63 @@
 
 	<div class="pq-wrap pq-footer__inner">
 		<div class="pq-footer__brand">
-			<a class="pq-logo" href="{{ "/" | relURL }}">
+			<a class="pq-logo" href="{{ "/" | relLangURL }}">
 				{{ partial "woodland/logo-mark.html" . }}
 				<span class="pq-logo__word">Pandaqi</span>
 				{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "1.7s") }}
 			</a>
-			<p class="pq-footer__intro">Hi! I'm Pandaqi, an indie <strong>game developer</strong> who specializes in <strong>free printable board games</strong> and <strong>local multiplayer video games</strong>.</p>
+			<p class="pq-footer__intro" data-pq-t-html="footer_intro">{{ $T.footer_intro | safeHTML }}</p>
 			<ul class="pq-footer__social">
-				<li><a href="mailto:harmonize@pandaqi.com" title="Mail me!" aria-label="Mail me!"><span class="icon hoverable mail" aria-hidden="true"></span></a></li>
-				<li><a href="https://pandaqi.itch.io" title="Itch.io Games Marketplace" aria-label="Itch.io Games Marketplace" rel="noopener"><span class="icon hoverable itch" aria-hidden="true"></span></a></li>
-				<li><a href="https://www.youtube.com/channel/UCUegxnNkcycM67gvyeD4CEQ" title="YouTube Channel" aria-label="YouTube Channel" rel="noopener"><span class="icon hoverable youtube" aria-hidden="true"></span></a></li>
+				<li><a href="mailto:harmonize@pandaqi.com" title="{{ $T.mail_me }}" aria-label="{{ $T.mail_me }}" data-pq-t-title="mail_me" data-pq-t-aria="mail_me"><span class="icon hoverable mail" aria-hidden="true"></span></a></li>
+				<li><a href="https://pandaqi.itch.io" title="{{ $T.itch_games }}" aria-label="{{ $T.itch_games }}" data-pq-t-title="itch_games" data-pq-t-aria="itch_games" rel="noopener"><span class="icon hoverable itch" aria-hidden="true"></span></a></li>
+				<li><a href="https://www.youtube.com/channel/UCUegxnNkcycM67gvyeD4CEQ" title="{{ $T.youtube_channel }}" aria-label="{{ $T.youtube_channel }}" data-pq-t-title="youtube_channel" data-pq-t-aria="youtube_channel" rel="noopener"><span class="icon hoverable youtube" aria-hidden="true"></span></a></li>
 			</ul>
 		</div>
 
-		<nav aria-label="Explore">
-			<h2 class="pq-footer__heading">Explore</h2>
+		<nav aria-label="{{ $T.explore }}" data-pq-t-aria="explore">
+			<h2 class="pq-footer__heading" data-pq-t="explore">{{ $T.explore }}</h2>
 			<ul class="pq-footer__list">
-				<li><a href="{{ "/" | relURL }}">Home</a></li>
-				<li><a href="/categories/board-game/">Board Games</a></li>
-				<li><a href="/categories/video-game/">Video Games</a></li>
-				<li><a href="{{ $latest_proj }}">Latest Project</a></li>
-				<li><button id="randProjBtn">Random Project</button></li>
+				<li><a href="{{ "/" | relLangURL }}" data-pq-t="home">{{ $T.home }}</a></li>
+				{{- with index site.Taxonomies.categories "board-game" }}
+				<li><a href="{{ "/categories/board-game/" | relLangURL }}" data-pq-t="board_games">{{ $T.board_games }}</a></li>
+				{{- end }}
+				{{- with index site.Taxonomies.categories "video-game" }}
+				<li><a href="{{ "/categories/video-game/" | relLangURL }}" data-pq-t="video_games">{{ $T.video_games }}</a></li>
+				{{- end }}
+				<li><a href="{{ $latest_proj }}" data-pq-t="latest_project">{{ $T.latest_project }}</a></li>
+				<li><button id="randProjBtn" data-pq-t="random_project">{{ $T.random_project }}</button></li>
 			</ul>
 		</nav>
 
-		<nav aria-label="More Pandaqi">
-			<h2 class="pq-footer__heading">More Pandaqi</h2>
+		<nav aria-label="{{ $T.more_pandaqi }}" data-pq-t-aria="more_pandaqi">
+			<h2 class="pq-footer__heading" data-pq-t="more_pandaqi">{{ $T.more_pandaqi }}</h2>
 			<ul class="pq-footer__list">
-				<li><a href="https://tiamopastoor.com/info/about/">About</a></li>
-				<li><a href="/blog/">Pandaqi Blog</a></li>
-				<li><a href="/tutorials/">Pandaqi Tutorials</a></li>
-				<li><a href="/game-buddy/">Game Buddy</a></li>
-				<li><a href="https://thewaywardmelody.com">Online Store</a></li>
-				<li><a href="https://patreon.com/tiamopastoor">Support on Patreon</a></li>
+				<li><a href="https://tiamopastoor.com/info/about/" data-pq-t="about">{{ $T.about }}</a></li>
+				<li><a href="/blog/" data-pq-t="blog">{{ $T.blog }}</a></li>
+				<li><a href="/tutorials/" data-pq-t="tutorials">{{ $T.tutorials }}</a></li>
+				<li><a href="/game-buddy/" data-pq-t="game_buddy">{{ $T.game_buddy }}</a></li>
+				<li><a href="https://thewaywardmelody.com" data-pq-t="online_store">{{ $T.online_store }}</a></li>
+				<li><a href="https://patreon.com/tiamopastoor" data-pq-t="support_patreon">{{ $T.support_patreon }}</a></li>
 			</ul>
 		</nav>
 
-		<nav aria-label="This site">
-			<h2 class="pq-footer__heading">This site</h2>
+		<nav aria-label="{{ $T.this_site }}" data-pq-t-aria="this_site">
+			<h2 class="pq-footer__heading" data-pq-t="this_site">{{ $T.this_site }}</h2>
 			<ul class="pq-footer__list">
 				<li>
-					<button type="button" data-pq-theme-toggle aria-pressed="false" aria-label="Switch colour mode">
+					<button type="button" data-pq-theme-toggle aria-pressed="false" aria-label="{{ $T.switch_colour_mode }}">
 						{{ partial "woodland/icon.html" (dict "name" "i-sun" "class" "pq-ico pq-theme-toggle__icon pq-theme-toggle__sun") }}
 						{{ partial "woodland/icon.html" (dict "name" "i-moon" "class" "pq-ico pq-theme-toggle__icon pq-theme-toggle__moon") }}
-						<span class="pq-footer__toggle-label">Colour mode</span>
+						<span class="pq-footer__toggle-label" data-pq-t="colour_mode">{{ $T.colour_mode }}</span>
 					</button>
 				</li>
-				<li><button id="gotoTopBtn">Back to top</button></li>
+				<li><button id="gotoTopBtn" data-pq-t="back_to_top">{{ $T.back_to_top }}</button></li>
 			</ul>
 		</nav>
 	</div>
 
 	<div class="pq-wrap pq-footer__bottom">
-		<p class="pq-footer__note">Pandaqi Games—free printable board games and local multiplayer video games.</p>
-		<p class="pq-footer__note">Everything here is free to play, print and share.</p>
+		<p class="pq-footer__note" data-pq-t="footer_tagline">{{ $T.footer_tagline }}</p>
+		<p class="pq-footer__note" data-pq-t="footer_free">{{ $T.footer_free }}</p>
 	</div>
 </footer>

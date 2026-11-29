@@ -14,12 +14,17 @@
     <meta name="robots" content="{{ partial "func/get-robots.html" $context }}">
     <link rel="canonical" href="{{ $context.Permalink }}">
 
+    {{/* Rulebooks and generators get the same translation links and saved-
+         language redirect as every other page. */}}
+    {{ partial "func/language-head.html" $context }}
+
     {{/* Rulebooks are shared and linked on their own, so they get the project's artwork too. */}}
     {{ $social := partial "func/get-social-image.html" $context }}
     {{ $social_image := $social.url }}
 
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="{{ site.Title }}">
+    <meta property="og:locale" content="{{ cond (eq $context.Lang "nl") "nl_NL" "en_US" }}">
     <meta property="og:title" content="{{ $title }}">
     <meta property="og:description" content="{{ $description }}">
     <meta property="og:url" content="{{ $context.Permalink }}">

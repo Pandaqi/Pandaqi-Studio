@@ -1,4 +1,6 @@
 <head>
+    {{- $ui_lang := partial "func/get-ui-lang.html" . -}}
+    {{- $T := partial "func/i18n.html" . -}}
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -18,6 +20,12 @@
     })();
     </script>
 
+    {{/* The dictionary for the language this page is rendered in. theme.ts uses
+         it for the few strings it creates at runtime (search facets, dates,
+         the lightbox), in the same language the server already painted. */}}
+    {{ $dict := index site.Data.i18n $ui_lang | default site.Data.i18n.en }}
+    <script type="application/json" id="pq-i18n">{{ $dict | jsonify | safeJS }}</script>
+
     {{/* The canvas, before the stylesheet arrives: without this the first paint of a cold load is
          the browser's white (or a cream page in dark mode) rather than the page colour, which is
          the flash people see on a slow connection. Nothing here affects layout. */}}
@@ -36,6 +44,10 @@
     <meta name="robots" content="{{ partial "func/get-robots.html" . }}">
     <link rel="canonical" href="{{ .Permalink }}">
 
+    {{/* hreflang for every real translation, plus the early redirect for a
+         visitor who already chose a language. */}}
+    {{ partial "func/language-head.html" . }}
+
     <!-- Social sharing (OpenGraph + Twitter): header image of the project, or the site banner otherwise -->
     {{ $social_title := .Title }}
     {{ if .IsHome }}
@@ -49,7 +61,7 @@
 
     <meta property="og:type" content="{{ cond .IsHome "website" "article" }}">
     <meta property="og:site_name" content="{{ site.Title }}">
-    <meta property="og:locale" content="en_US">
+    <meta property="og:locale" content="{{ cond (eq $ui_lang "nl") "nl_NL" "en_US" }}">
     <meta property="og:title" content="{{ $social_title }}">
     <meta property="og:description" content="{{ $description }}">
     <meta property="og:url" content="{{ .Permalink }}">
@@ -83,7 +95,7 @@
     {{ else if eq .Type "project" }}
         {{ $schema_type := "Game" }}
         {{ if in (.Params.categories | default slice) "video-game" }}{{ $schema_type = "VideoGame" }}{{ end }}
-        {{ $schema = dict "@context" "https://schema.org" "@type" $schema_type "name" .Title "url" .Permalink "description" $description "image" $social_image "datePublished" (.Date.Format "2006-01-02") "inLanguage" "en" "author" $organisation "publisher" $organisation }}
+        {{ $schema = dict "@context" "https://schema.org" "@type" $schema_type "name" .Title "url" .Permalink "description" $description "image" $social_image "datePublished" (.Date.Format "2006-01-02") "inLanguage" $ui_lang "author" $organisation "publisher" $organisation }}
         {{ with .Params.genres }}{{ $schema = merge $schema (dict "genre" .) }}{{ end }}
         {{ with .Params.platform }}{{ $schema = merge $schema (dict "gamePlatform" .) }}{{ end }}
         {{ with .Params.playercount }}
@@ -109,7 +121,7 @@
     {{ if not .IsHome }}
         {{- $crumbs := slice -}}
         {{- range $i, $crumb := .Ancestors.Reverse -}}
-            {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add $i 1) "name" (cond $crumb.IsHome "Home" $crumb.Title) "item" $crumb.Permalink) -}}
+            {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add $i 1) "name" (cond $crumb.IsHome $T.home $crumb.Title) "item" $crumb.Permalink) -}}
         {{- end -}}
         {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add (len $crumbs) 1) "name" .Title "item" .Permalink) -}}
         {{- $breadcrumb := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs -}}

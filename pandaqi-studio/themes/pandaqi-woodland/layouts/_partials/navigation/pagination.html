@@ -5,20 +5,21 @@
      and big catalogues show a window around the current page instead of
      dozens of links. Without JavaScript it is still ordinary links. */}}
 {{- $paginator := .paginator -}}
+{{- $T := partial "func/i18n.html" .context -}}
 {{- $total := $paginator.TotalPages -}}
 {{- $current := $paginator.PageNumber -}}
 
 {{- if gt $total 1 -}}
-<nav class="pq-pager" aria-label="Pagination">
+<nav class="pq-pager" aria-label="{{ $T.pagination }}" data-pq-t-aria="pagination">
 	<ul>
 		{{- if $paginator.HasPrev -}}
 			<li>
-				<a href="{{ $paginator.Prev.URL }}" rel="prev" aria-label="Previous page">
+				<a href="{{ $paginator.Prev.URL }}" rel="prev" aria-label="{{ $T.previous_page }}" data-pq-t-aria="previous_page">
 					{{ partial "woodland/icon.html" (dict "name" "i-chevron-left") }}
 				</a>
 			</li>
 		{{- else -}}
-			<li><span aria-disabled="true" aria-label="Previous page">{{ partial "woodland/icon.html" (dict "name" "i-chevron-left") }}</span></li>
+			<li><span aria-disabled="true" aria-label="{{ $T.previous_page }}" data-pq-t-aria="previous_page">{{ partial "woodland/icon.html" (dict "name" "i-chevron-left") }}</span></li>
 		{{- end -}}
 
 		{{- $start := 1 -}}
@@ -34,7 +35,7 @@
 		{{- end -}}
 
 		{{- if gt $start 1 -}}
-			<li><a href="{{ (index $paginator.Pagers 0).URL }}" aria-label="Page 1">1</a></li>
+			<li><a href="{{ (index $paginator.Pagers 0).URL }}" aria-label="{{ replace $T.page_number "{n}" "1" }}" data-pq-t-aria="page_number" data-pq-vars='{"n":"1"}'>1</a></li>
 			{{- if gt $start 2 -}}<li><span class="pq-pager__gap" aria-hidden="true">…</span></li>{{- end -}}
 		{{- end -}}
 
@@ -44,24 +45,24 @@
 				{{- if eq $i $current -}}
 					<span class="pq-pager__page" aria-current="page">{{ $i }}</span>
 				{{- else -}}
-					<a href="{{ $pager.URL }}" aria-label="Page {{ $i }}">{{ $i }}</a>
+					<a href="{{ $pager.URL }}" aria-label="{{ replace $T.page_number "{n}" (string $i) }}" data-pq-t-aria="page_number" data-pq-vars='{"n":"{{ $i }}"}'>{{ $i }}</a>
 				{{- end -}}
 			</li>
 		{{- end -}}
 
 		{{- if lt $end $total -}}
 			{{- if lt $end (sub $total 1) -}}<li><span class="pq-pager__gap" aria-hidden="true">…</span></li>{{- end -}}
-			<li><a href="{{ (index $paginator.Pagers (sub $total 1)).URL }}" aria-label="Page {{ $total }}">{{ $total }}</a></li>
+			<li><a href="{{ (index $paginator.Pagers (sub $total 1)).URL }}" aria-label="{{ replace $T.page_number "{n}" (string $total) }}" data-pq-t-aria="page_number" data-pq-vars='{"n":"{{ $total }}"}'>{{ $total }}</a></li>
 		{{- end -}}
 
 		{{- if $paginator.HasNext -}}
 			<li>
-				<a href="{{ $paginator.Next.URL }}" rel="next" aria-label="Next page">
+				<a href="{{ $paginator.Next.URL }}" rel="next" aria-label="{{ $T.next_page }}" data-pq-t-aria="next_page">
 					{{ partial "woodland/icon.html" (dict "name" "i-chevron-right") }}
 				</a>
 			</li>
 		{{- else -}}
-			<li><span aria-disabled="true" aria-label="Next page">{{ partial "woodland/icon.html" (dict "name" "i-chevron-right") }}</span></li>
+			<li><span aria-disabled="true" aria-label="{{ $T.next_page }}" data-pq-t-aria="next_page">{{ partial "woodland/icon.html" (dict "name" "i-chevron-right") }}</span></li>
 		{{- end -}}
 	</ul>
 </nav>

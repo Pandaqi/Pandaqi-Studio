@@ -1,24 +1,25 @@
+{{- $T := partial "func/i18n.html" . -}}
 <section>
-    <div class="title-container"><h2>Support</h2></div>
-    <p>You can <strong>hire me</strong>! Maybe you need a special board game or video game for a birthday or educational purpose? I'm also open to inquiries about physically publishing my games. I am a registered freelance artist from the Netherlands and you can contact me professionally through my <a href="https://rodepanda.com">portfolio</a>.</p>
-    <p>If unsure, visit my <a href="https://thewaywardmelody.com">Online Store</a>. It contains <em>everything</em> I ever made. Though it focuses on playful education and activities for children/family, first and foremost.</p>
-    <p>Another great way to support me is to simply <strong>let me know what you think</strong>! Mail me at <a href="mailto:harmonize@pandaqi.com">harmonize@pandaqi.com</a> with any feedback.</p>
-    <p>Alternatives would be to buy my paid work (a win-win situation!) or to donate through the most popular channels (see buttons below).</p>
+    <div class="title-container"><h2 data-pq-t="support">{{ $T.support }}</h2></div>
+    <p data-pq-t-html="support_p1">{{ $T.support_p1 | safeHTML }}</p>
+    <p data-pq-t-html="support_p2">{{ $T.support_p2 | safeHTML }}</p>
+    <p data-pq-t-html="support_p3">{{ $T.support_p3 | safeHTML }}</p>
+    <p data-pq-t-html="support_p4">{{ $T.support_p4 | safeHTML }}</p>
 
     <div class="flex flex-wrap flex-align-center">
         <a href="https://patreon.com/tiamopastoor" class="button pq-btn-support">
             <div class="flex flex-align-center">
-                <img src="/svg/patreon.svg" loading="lazy" decoding="async" style="width: 32px;" /><span>Support me on Patreon</span>
+                <img src="/svg/patreon.svg" loading="lazy" decoding="async" style="width: 32px;" /><span data-pq-t="support_patreon_button">{{ $T.support_patreon_button }}</span>
             </div>
         </a>
         <a href="https://www.buymeacoffee.com/tiamopastoor" class="button pq-btn-support">
             <div class="flex flex-align-center">
-                <img src="/svg/buy_me_a_coffee.svg" loading="lazy" decoding="async" style="width: 32px;" /><span>Buy me a Coffee</span>
+                <img src="/svg/buy_me_a_coffee.svg" loading="lazy" decoding="async" style="width: 32px;" /><span data-pq-t="support_coffee_button">{{ $T.support_coffee_button }}</span>
             </div>
         </a>
         <a href="https://ko-fi.com/tiamopastoor" class="button pq-btn-support">
             <div class="flex flex-align-center">
-                <img src="/svg/ko_fi.svg" loading="lazy" decoding="async" style="width: 32px;" /><span>Support me on Ko-Fi</span>
+                <img src="/svg/ko_fi.svg" loading="lazy" decoding="async" style="width: 32px;" /><span data-pq-t="support_kofi_button">{{ $T.support_kofi_button }}</span>
             </div>
         </a>
         <div class="button pq-btn-support">

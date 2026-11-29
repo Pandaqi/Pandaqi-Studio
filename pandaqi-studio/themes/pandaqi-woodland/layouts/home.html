@@ -1,5 +1,6 @@
 {{ define "main" }}
 
+{{- $T := partial "func/i18n.html" . -}}
 {{- $latest_proj := (index (where .Site.Pages "Type" "project") 0) -}}
 {{- /* Candidates for the two spotlights. The latest project is skipped: it already has
        its own block right below, and the two picks exclude each other as well (see theme.ts). */ -}}
@@ -11,7 +12,7 @@
 			<p class="pq-hero__eyebrow">
 				{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" ".3s") }}
 				{{ partial "woodland/decor-image.html" (dict "name" "sprig-right" "w" 96 "class" "pq-hero__eyebrow-sprig") }}
-				<span>Tiny games, big worlds</span>
+				<span data-pq-t="hero_eyebrow">{{ $T.hero_eyebrow }}</span>
 				{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "2.4s") }}
 			</p>
 
@@ -21,21 +22,27 @@
 				{{ partial "woodland/spark.html" (dict "class" "pq-spark--lg" "delay" "1.2s") }}
 			</h1>
 
-			<p class="pq-hero__lead">Free printable board games and multiplayer video games. Print them at home, play them in a browser, keep them forever.</p>
+			<p class="pq-hero__lead" data-pq-t="hero_lead">{{ $T.hero_lead }}</p>
 
 			<div class="pq-hero__actions">
-				<a class="button pq-btn-primary" href="/categories/board-game/">
-					{{ partial "woodland/icon.html" (dict "name" "i-download" "class" "pq-ico") }}Browse Board Games
+				{{- with index site.Taxonomies.categories "board-game" }}
+				<a class="button pq-btn-primary" href="{{ "/categories/board-game/" | relLangURL }}">
+					{{ partial "woodland/icon.html" (dict "name" "i-download" "class" "pq-ico") }}<span data-pq-t="browse_board_games">{{ $T.browse_board_games }}</span>
 				</a>
-				<a class="button pq-btn-honey" href="/categories/video-game/">
-					{{ partial "woodland/icon.html" (dict "name" "i-controller" "class" "pq-ico") }}Browse Video Games
+				{{- end }}
+				{{- with index site.Taxonomies.categories "video-game" }}
+				<a class="button pq-btn-honey" href="{{ "/categories/video-game/" | relLangURL }}">
+					{{ partial "woodland/icon.html" (dict "name" "i-controller" "class" "pq-ico") }}<span data-pq-t="browse_video_games">{{ $T.browse_video_games }}</span>
 				</a>
+				{{- end }}
 				<button class="button pq-btn-quiet" data-pq-random>
-					{{ partial "woodland/icon.html" (dict "name" "i-die") }}Random Project
+					{{ partial "woodland/icon.html" (dict "name" "i-die") }}<span data-pq-t="random_project">{{ $T.random_project }}</span>
 				</button>
 			</div>
 
-			<p class="pq-hero__links">Try any game that catches your eye! Maybe check out the <a href="{{ $latest_proj.RelPermalink }}">latest project</a>. Or visit our magical online store where we <a href="https://thewaywardmelody.com/gamiverses/">sell educational board games</a>. Or learn more <a href="https://tiamopastoor.com/info/about/">about the guy behind Pandaqi</a>.</p>
+			<p class="pq-hero__links">
+				<span data-pq-t="hero_links_before">{{ $T.hero_links_before }}</span><a href="{{ $latest_proj.RelPermalink }}" data-pq-t="hero_links_latest">{{ $T.hero_links_latest }}</a><span data-pq-t="hero_links_middle">{{ $T.hero_links_middle }}</span><a href="https://thewaywardmelody.com/gamiverses/" data-pq-t="hero_links_store">{{ $T.hero_links_store }}</a><span data-pq-t="hero_links_middle2">{{ $T.hero_links_middle2 }}</span><a href="https://tiamopastoor.com/info/about/" data-pq-t="hero_links_about">{{ $T.hero_links_about }}</a><span data-pq-t="hero_links_after">{{ $T.hero_links_after }}</span>
+			</p>
 		</div>
 
 		{{- /* Two painted heroes, both cut from the reference sheets. Choose with
@@ -69,10 +76,14 @@
 		{{ partial "woodland/spotlight.html" (dict
 			"kind" "weekly"
 			"pool" .
-			"title" "Game of the Week"
-			"kicker" "This week"
-			"cta" "Play this week's game"
-			"note" "A fresh pick every Monday"
+			"title" $T.game_of_the_week
+			"title_key" "game_of_the_week"
+			"kicker" $T.this_week
+			"kicker_key" "this_week"
+			"cta" $T.play_week_game
+			"cta_key" "play_week_game"
+			"note" $T.note_week
+			"note_key" "note_week"
 			"icon" "i-sparkle") }}
 	{{- end }}
 
@@ -80,17 +91,21 @@
 		{{ partial "woodland/spotlight.html" (dict
 			"kind" "popular"
 			"pool" .
-			"title" "Most Played"
-			"kicker" "Right now"
-			"cta" "See what everyone's playing"
-			"note" "Switches every few hours"
+			"title" $T.most_played
+			"title_key" "most_played"
+			"kicker" $T.right_now
+			"kicker_key" "right_now"
+			"cta" $T.see_what_playing
+			"cta_key" "see_what_playing"
+			"note" $T.note_hours
+			"note_key" "note_hours"
 			"icon" "i-users") }}
 	{{- end }}
 
 	<section class="pq-section" aria-labelledby="pq-latest-title">
 		<div class="pq-section__head">
 			{{ partial "woodland/heading-leaf.html" (dict "level" 2 "class" "pq-section__sprig") }}
-			<h2 class="pq-section__title" id="pq-latest-title">Latest Project{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "1.4s") }}</h2>
+			<h2 class="pq-section__title" id="pq-latest-title"><span data-pq-t="latest_project">{{ $T.latest_project }}</span>{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "1.4s") }}</h2>
 		</div>
 		{{ partial "woodland/card.html" (dict "page" $latest_proj "variant" "feature" "level" 3) }}
 	</section>
@@ -107,7 +122,7 @@
 	{{ partial "woodland/decor-image.html" (dict "name" "tiny-sprig" "w" 120 "class" "pq-divider__sprig") }}
 </div>
 
-{{ partial "navigation/games-list.html" (dict "context" . "heading" "Explore the Games" "heading_link" "/search/" "heading_link_label" "All games" "toolbar" true) }}
+{{ partial "navigation/games-list.html" (dict "context" . "heading" $T.explore_games "heading_key" "explore_games" "heading_link" "/search/" "heading_link_label" $T.all_games "heading_link_label_key" "all_games" "toolbar" true) }}
 
 {{/* The homepage's own Markdown: what this studio is, how to start, and the questions new visitors
      actually ask. Written as content (content/_index.md) so it stays editable without touching the theme. */}}

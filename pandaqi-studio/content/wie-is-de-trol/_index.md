@@ -2,8 +2,7 @@
 type: "project"
 
 title: "Wie is de Trol?"
-blurb: "(Dutch only) Probeer in uitdagende opdrachten zoveel mogelijk geld te verdienen ... tenzij je de trol bent, die alles stiekem moet laten mislukken."
-# blurb: "Een spel voor 3--10 spelers waarbij iedereen zoveel mogelijk geld probeert te verdienen ... behalve de trol. Die probeert alles te laten mislukken, zonder te worden gepakt. Kan jij de trol ontmaskeren?"
+blurb: "(Dutch only) Try to earn as much money as possible in challenging assignments ... unless you are the troll, who secretly has to make everything fail."
 
 date: 2020-09-05
 
@@ -27,61 +26,63 @@ media: [assets/wieisdetrol_inaction_1, assets/wieisdetrol_inaction_2, assets/wie
 
 ---
 
-## Hoe werkt het?
+## How does it work?
 
-Dit is een bordspelvariant op het programma _Wie is de Mol?_ De ervaring probeert zoveel mogelijk trouw te blijven aan het origineel.
+This is a board game adaptation of the TV show _Wie is de Mol?_ (The Mole). The experience tries to stay as faithful to the original as possible.
 
-Je speelt in combinatie met de computer (deze website). Daarop verschijnen de opdrachten en wordt elke ronde een echte test ingevuld.
+You play together with the computer (this website). It shows the assignments, and every round you take a real test.
 
-### Doel?
+### Goal?
 
-Eén speler wordt stiekem de _trol_. Hij wil zo min mogelijk geld binnenhalen.
+One player secretly becomes the _troll_. They want to earn as little money as possible.
 
-De rest zijn _kandidaten_. Die willen samen geld verdienen, maar kunnen alleen individueel winnen door de trol te ontmaskeren!
+Everyone else are _candidates_. Together they want to earn money, but they can only win individually by unmasking the troll!
 
-### Spelverloop?
+### How a game runs?
 
-Men speelt in rondes (of "afleveringen"). Elke bestaat uit **drie opdrachten, een test, en de executie**
+You play in rounds (or "episodes"). Each one consists of **three assignments, a test, and the execution**.
 
-Als je afvalt bij de test, blijf je in het spel, maar krijgt enkele handicaps.
+If you are eliminated at the test, you stay in the game, but receive a few handicaps.
 
-### Opdrachten?
+### Assignments?
 
-Iedereen heeft kaarten vast. Elke opdracht maakt _op een of andere manier_ gebruik van deze kaarten om een uitdaging te creëren.
+Everyone holds cards. Every assignment uses these cards _in some way_ to create a challenge.
 
-De ene opdracht ben je aan het pokeren. De andere opdracht moet je in groepen elkaars code ontcijferen. En de volgende keer moet je samen 5 kaarten van dezelfde soort op tafel krijgen.
+In one assignment you play poker. In another you have to decipher each other's codes in groups. Next time you have to get five cards of the same kind on the table together.
 
-{{< content/figure src="assets/wieisdetrol_tutorial_1" alt="Hoe een typische opdracht werkt. (Plaatje uit spelregels.)" >}}
+{{< content/figure src="assets/wieisdetrol_tutorial_1" alt="How a typical assignment works. (Image from the rulebook.)" >}}
 
-## Wat heb ik nodig?
+## What do I need?
 
-Klik de **"Download"**-knop hierboven.
+Click the **"Download"** button above.
 
-* **Files** bevat 3 bestanden: _hulpkaarten_ (jokers, vrijstellingen), _geldbriefjes_ en _speelkaarten_. Print deze uit en volg de instructies op de blaadjes.
-* **Rules** bevat de spelregels (met plaatjes en voorbeelden). Het basisspel is slechts de eerste 4 pagina's.
+* **Files** contains 3 files: _helper cards_ (jokers, exemptions), _money bills_ and _playing cards_. Print them and follow the instructions on the sheets.
+* **Rules** contains the rulebook (with pictures and examples). The base game is only the first 4 pages.
 
-Het spel heeft **75+ unieke opdrachten**. Dus zelfs met het basisspel zal het nooit saai worden!
+The game has **75+ unique assignments**. So even with the base game, it will never get boring!
 
-En als laatste natuurlijk: medespelers, gezelligheid, een bak chips, en een goede pokerface.
+And finally, of course: fellow players, a good mood, a bowl of chips, and a good poker face.
 
-Zodra je klaar bent, **[start je het spel](game)**! Je hoeft het spel maar op één apparaat (computer, tablet, smartphone) te starten. Eenmaal begonnen kan je de pagina niet meer verlaten, want dan verlies je alle voortgang. (Het spel zal je ook tegenhouden.)
+Once you're ready, **[start the game](game)**! You only need to start it on one device (computer, tablet, smartphone). Once started, you cannot leave the page, because you would lose all progress. (The game will stop you, too.)
 
-## Eerste potje?
+**Please note:** the game itself—including every assignment and the generator—is in Dutch. This page is an English introduction for anyone who wants to find and try it.
 
-Hier zijn wat tips om het spel snel uit te leggen en te beginnen.
+## First game?
 
-Leg spelers alleen uit **hoe een opdracht werkt**. (Hij verschijnt op de computer. Je zet geld in en de leider kiest de beginspeler. In je beurt, trek je een kaart en speelt zoveel kaarten als je wilt.)
+Here are some tips to explain the game quickly and get started.
 
-Leg daarna de pagina **"Kaartsoorten"** open op tafel. Iedereen kan zelf kijken wat hun kaart betekent tijdens het spel.
+Only explain **how an assignment works**. (It appears on the computer. You bet money and the leader chooses the starting player. On your turn, you draw a card and play as many cards as you want.)
 
-Klik de optie **"Eerste Potje"** aan. Je krijgt simpelere opdrachten en een knop om jezelf aan de regels te herinneren.
+Then open the **"Kaartsoorten"** (card types) page on the table. Everyone can look up what their card means during the game.
 
-Pas als je bij de eerste testfase komt, leg je uit hoe deze werkt.
+Tick the **"Eerste Potje"** (first game) option. You get simpler assignments and a button to remind yourself of the rules.
 
-Pas als je bij de eerste executie komt (iemand is afgevallen), leg je de gevolgen hiervan uit.
+Only when you reach the first test phase do you explain how it works.
 
-## Wie heeft dit spel gemaakt?
+Only when you reach the first execution (someone is eliminated) do you explain the consequences.
 
-Nou ja, ik dus. **Pandaqi**. Ook wel **Tiamo Pastoor** in het echt, een freelance kunstenaar. Check de rest van [deze spellenwebsite](https://pandaqi.com). Of mijn [portfolio](https://rodepanda.com/nl) voor mijn andere werk.
+## Who made this game?
 
-Ik was zeer ontevreden met het "officiële" WIDM bordspel en besloot zelf iets te maken dat het programma veel beter nabootst. Het heeft anderhalf jaar en meerdere versies gekost, maar het eindresultaat mag er zijn!
+Well, me. **Pandaqi**. Also known as **Tiamo Pastoor** in real life, a freelance artist. Check out the rest of [this games website](https://pandaqi.com). Or my [portfolio](https://rodepanda.com/nl) for my other work.
+
+I was very unhappy with the "official" WIDM board game and decided to make something myself that recreates the show much better. It took a year and a half and several versions, but the end result is something to be proud of!

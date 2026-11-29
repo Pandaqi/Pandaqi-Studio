@@ -1,19 +1,24 @@
 {{ define "main" }}
 
+{{- $T := partial "func/i18n.html" . -}}
 {{- $label := partial "func/get-taxonomy-label.html" . -}}
-{{- $name := partial "func/get-taxonomy-name.html" . -}}
+{{- $term_name := partial "func/get-taxonomy-term-name.html" . -}}
+{{- $name_key := printf "field_%s" .Data.Plural -}}
+{{- $one_key := printf "field_%s_one" .Data.Plural -}}
+{{- $name := index $T $one_key | default (index $T $name_key) | default (partial "func/get-taxonomy-name.html" . | singularize) -}}
+{{- $name_data_key := cond (isset $T $one_key) $one_key $name_key -}}
 
 <div class="pq-wrap">
 	<div class="pq-pagehead">
 		{{ partial "woodland/scatter.html" (dict "page" . "spot" "pagehead" "count" 2) }}
 		<h1 class="pq-pagehead__title">
 			{{ partial "woodland/heading-leaf.html" (dict "level" 1) }}
-			{{ $label }}
+			<span data-pq-tax-term="{{ .Data.Plural }}" data-pq-term="{{ .Data.Term }}">{{ $label }}</span>
 			{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "1.1s") }}
 		</h1>
 		{{- /* singular, so the sentence reads "where Language is set to EN" instead of "where Languages ..." */ -}}
 		{{- $count := len .Pages -}}
-		<p class="pq-pagehead__lead">You're looking at <strong>{{ $count }}</strong> {{ cond (eq $count 1) "project" "projects" }} where <strong>{{ $name | singularize }}</strong> is set to <strong>{{ .Data.Term }}</strong>. Click any project below to see what it is, how to play, and where to get it.</p>
+		<p class="pq-pagehead__lead"><span data-pq-t="term_lead_before">{{ $T.term_lead_before }}</span><strong>{{ $count }}</strong><span data-pq-t="{{ cond (eq $count 1) "term_lead_single" "term_lead_plural" }}">{{ cond (eq $count 1) $T.term_lead_single $T.term_lead_plural }}</span><strong data-pq-t="{{ $name_data_key }}">{{ $name }}</strong><span data-pq-t="term_lead_middle">{{ $T.term_lead_middle }}</span><strong>{{ $term_name }}</strong><span data-pq-t="term_lead_end">{{ $T.term_lead_end }}</span></p>
 		{{- /* How many of these games have a companion on Game Buddy. Counted over the whole term, not
 		       the current page, and left out entirely when the term has none. */ -}}
 		{{- if eq .Data.Plural "categories" -}}
@@ -22,9 +27,9 @@
 				{{- if .Params.gamebuddy -}}{{- $buddy = add $buddy 1 -}}{{- end -}}
 			{{- end -}}
 			{{- if gt $buddy 0 }}
-		<p class="pq-pagehead__lead"><strong>{{ $buddy }}</strong> of them have a <a href="{{ "/game-buddy/" | relURL }}">Game Buddy</a> template: timers, scorepads and rules that work offline on a phone.</p>
+		<p class="pq-pagehead__lead"><span data-pq-t="buddy_note_before">{{ $T.buddy_note_before }}</span><strong>{{ $buddy }}</strong><span data-pq-t="buddy_note_middle">{{ $T.buddy_note_middle }}</span><a href="{{ "/game-buddy/" | relURL }}" data-pq-t="buddy_note_link">{{ $T.buddy_note_link }}</a><span data-pq-t="buddy_note_after">{{ $T.buddy_note_after }}</span></p>
 			{{- end -}}
-		{{- end }}
+		{{- end -}}
 	</div>
 </div>
 

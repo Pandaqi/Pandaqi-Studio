@@ -2,151 +2,149 @@
 type: "rules"
 ---
 
-## Opzet
+## Setup
 
-{{< rules/rules-image-sidebar src="setup.webp" alt="Voorbeeld van hoe je een nieuw spel opzet." >}}
+{{< rules/rules-image-sidebar src="setup.webp" alt="Example of how to set up a new game." >}}
 
-Plaats alle vierkante tegels in een 5 bij 5 grid. Dit is het **Speelbord** (ofwel de "Kaart van Nederland"). Plaats de **Stoombootpion** op een willekeurig stuk water.
+Place all square tiles in a 5 by 5 grid. This is the **Play board** (or the "Map of the Netherlands"). Place the **Steamboat pawn** on a random piece of water.
 
-Maak 3 gedekte stapels van de 3 soorten kaarten in het spel: **Varen, Stoomboot en Pakje**.
+Make 3 face-down stacks of the 3 card types in the game: **Sailing, Steamboat and Present**.
 
-* Iedere speler pakt 5 kaarten, waarbij diegene zelf mag kiezen van welke stapel(s) die worden gepakt.
-* Plaats 2 Stoombootkaarten horizontaal tegen elkaar. Zo krijg je 3 afgewerkte "posities" eronder. Dit heet de **"Stoomrij"**.
-
-
-_Meer dan 4 spelers?_ Geef dan iedere speler 4 kaarten en begin de Stoomrij ook met 4 kaarten.
-
-_Eerste potje? Of je wilt een korter potje?_ Je kan de kaart ook 4 bij 4 maken. Zorg dan wel dat er minstens 4 huizen zijn.
-
-Kies tenslotte de persoon met de langste baard om **Sint** te worden ( = startspeler).
+* Each player takes 5 cards, choosing from which stack(s) themselves.
+* Place 2 Steamboat cards horizontally next to each other. This gives you 3 finished "positions" below them. This is called the **"Steam Row"**.
 
 
-## Doel
+_More than 4 players?_ Then give each player 4 cards and start the Steam Row with 4 cards too.
 
-Dit is een coöperatief spel: je speelt samen en wint (of verliest) samen.
+_First game? Or want a shorter game?_ You can also make the board 4 by 4. Just make sure there are at least 4 houses.
 
-Je **wint** zodra je alle pakjes hebt bezorgd. Je **verliest** zodra pakjesavond voorbij is.
-
-Ondanks dat het een spel is van samenwerken, mag je **nooit je kaarten communiceren**! Natuurlijk mag je praten over andere dingen of algemene strategieën, maar je mag nooit laten weten wat je hebt of wat je hebt neergelegd in de Stoomrij.
+Finally, choose the person with the longest beard to become **Sint** (= starting player).
 
 
-## Spelverloop
+## Goal
 
-Het spel verloopt in _rondes_. Elke ronde begint met de Sint en gaat met de klok mee. 
+This is a cooperative game: you play together and win (or lose) together.
 
-> Tijdens je beurt, plaats je **één handkaart** onder een lege positie van de Stoomrij.
+You **win** as soon as you have delivered all presents. You **lose** as soon as Pakjesavond (the present evening) is over.
 
-Normaal gesproken leg je jouw kaart **gedekt** (geheim). Als de positie een oogje heeft, echter, mag je jouw kaart **open** leggen.
+Even though this is a cooperative game, you may **never communicate your cards**! You may of course talk about other things or general strategies, but you may never let anyone know what you have or what you have placed in the Steam Row.
 
-De ronde eindigt zodra de hele Stoomrij gevuld is.
 
-{{< rules/rules-image src="gameplay_instructions.webp" alt="Voorbeeld van hoe de ronde begint met één voor één instructies spelen, totdat de hele Stoomrij vol zit." >}}
+## How a round works
 
-Dan gaat de Stoomboot **varen**! Eén voor één, van links naar rechts,
+The game is played in _rounds_. Each round starts with the Sint and goes clockwise.
 
-* Onthult de startspeler de volgende kaart.
-* En voert diens actie uit.
-* Beslissingen worden genomen door de startspeler (zonder overleg).
+> On your turn, you place **one hand card** under an empty position in the Steam Row.
 
-Leg aan het einde van de ronde één van de gespeelde kaarten opzij. Dit vormt de zogenaamde **Kalenderstapel**. Zodra deze stapel 10 kaarten heeft, is Pakjesavond voorbij, en **verlies** je dus het spel.
+Normally you place your card **face-down** (secret). If the position has an eye, however, you may place your card **face-up**.
 
-{{< rules/rules-image src="gameplay_execute.webp" alt="Voorbeeld van hoe de ronde eindigt met het één voor één afhandelen van alle instructies. En dan de Kalender vooruit laten gaan." >}}
+The round ends as soon as the whole Steam Row is filled.
 
-Iedereen trekt nieuwe kaarten (van de 3 open stapels) totdat ze weer 5 kaarten in de hand hebben.
+{{< rules/rules-image src="gameplay_instructions.webp" alt="Example of how the round starts by playing instructions one by one, until the whole Steam Row is full." >}}
 
-De speler die als laatste een kaart speelde wordt de **nieuwe Sint**.
+Then the Steamboat **sails**! One by one, from left to right,
+
+* The starting player reveals the next card.
+* And performs its action.
+* Decisions are made by the starting player (without consultation).
+
+At the end of the round, set aside one of the played cards. This forms the so-called **Calendar deck**. As soon as this deck has 10 cards, Pakjesavond is over, and you therefore **lose** the game.
+
+{{< rules/rules-image src="gameplay_execute.webp" alt="Example of how the round ends by resolving all instructions one by one. And then advancing the Calendar." >}}
+
+Everyone draws new cards (from the 3 open stacks) until they have 5 cards in hand again.
+
+The player who played a card last becomes the **new Sint**.
 
 {{% rules/rules-remark %}}
-Het kan zijn dat alle gespeelde kaarten al zijn gebruikt voor iets. In dat geval heb je goed gespeeld en gaat de tijd NIET vooruit!
+It is possible that all played cards have already been used for something. In that case you played well and time does NOT move forward!
 {{% /rules/rules-remark %}}
 
 
-## Kaarten
+## Cards
 
-Het spel heeft 3 soorten kaarten.
+The game has 3 card types.
 
-* VAREN: Deze kaarten laten de Stoomboot varen.
-* STOOMBOOT: Deze maken de Stoomrij langer of korter. 
-  * Langer door deze kaart aan een uiteinde te plaatsen; korter door een uiterste kaart juist uit de Stoomrij te halen. 
-  * Als deze specifieke kaart niet _aansluit_ op de Stoomrij, moet je kiezen voor _korter maken_.
-* PAKJES: Deze kaarten zijn nodig om het spel te winnen.
+* SAILING: These cards make the Steamboat sail.
+* STEAMBOAT: These make the Steam Row longer or shorter.
+  * Longer by placing this card at one end; shorter by taking an outermost card out of the Steam Row.
+  * If this specific card does not _connect_ to the Steam Row, you must choose to make it _shorter_.
+* PRESENTS: These cards are needed to win the game.
 
-{{< rules/rules-image src="card_types.webp" alt="Voorbeeld van de drie kaartsoorten en hoe ze werken." >}}
+{{< rules/rules-image src="card_types.webp" alt="Example of the three card types and how they work." >}}
 
-Want hoe bezorg je een pakje?
+Because how do you deliver a present?
 
-> Als de Stoomboot op een **huistegel** komt, en diens **gewenste pakjes** liggen **eerder** in de Stoomrij, dan mag je ze bezorgen!
+> If the Steamboat lands on a **house tile**, and its **desired presents** lie **earlier** in the Steam Row, then you may deliver them!
 
-Als pakjes zijn bezorgd, haal je die kaarten uit het spel en draait de huistegel om. Niet-bezorgde pakjes gaan simpelweg terug in de stapel.
+If presents have been delivered, remove those cards from the game and flip the house tile over. Undelivered presents simply return to the stack.
 
-Je kan niet van het Speelbord varen. Als je dat probeert, gebeurt er niks.
-
-
-## Uitbreidingen
-
-Wil je wat meer uitdaging? Or juist wat _minder_? Probeer deze varianten of uitbreidingen.
-
-### Krappe Kalender
-
-Deze uitbreiding bevat daadwerkelijk een deck "Kalenderkaarten".
-
-Tijdens de **opzet**, plaats een stapel met 10 van deze kaarten (gedekt) langs het bord.
-
-Aan het **eind van elke ronde** (als de kalender vooruitgaat), haal je de bovenste kaart van deze stapel. Veel van deze kaarten hebben een speciale gebeurtenis: voer die nu uit.
-
-Dit vervangt dus de regel dat je een van de gespeelde kaarten opzij moet leggen.
-
-Het spel **eindigt** nu (in verlies) als deze stapel **op is**.
+You cannot sail off the Play board. If you try, nothing happens.
 
 
-### Prachtige Pakjes
+## Expansions
 
-Deze uitbreiding bevat bijzondere pakjeskaarten. Ze bevatten tekst met een speciale actie of vaardigheid, die altijd ingaat zodra de kaart succesvol wordt **bezorgd**.
+Want more of a challenge? Or just _less_? Try these variants or expansions.
 
-{{< rules/rules-image-sidebar src="expansion_pakjes.webp" alt="Voorbeeld van de nieuwe pakjes- en vaarkaarten." >}}
+### Tight Calendar
 
-* **Joker**: deze pakjes hebben een regenboogkleur en laten een vraagteken zien. Ze stellen elke pakje voor dat je maar wilt!
-* **Dubbelcadeau**: deze pakjes laten twee soorten zien. Als je deze gebruikt, mag je ter plekke kiezen welke van de twee het is.
-* **Telefoon**: zodra je dit pakje bezorgd, mag je communiceren! Vertel vrijuit over je kaarten, over wat nog meer in de Stoomrij ligt, etcetera. Dit communiceren mag _totdat_ je de volgende kaart onthult.
+This expansion actually contains a deck of "Calendar cards".
+
+During **setup**, place a stack of 10 of these cards (face-down) next to the board.
+
+At the **end of each round** (when the calendar advances), take the top card from this stack. Many of these cards have a special event: perform it now.
+
+This replaces the rule that you must set aside one of the played cards.
+
+The game now **ends** (in a loss) when this stack is **empty**.
 
 
-Het bevat ook een paar nieuwe simpele vaarkaarten: **Dubbel Vooruit**, **Dubbel Achteruit**, **Draai Om** en **Anker**.
+### Wonderful Presents
 
-Ten slotte bevat het nieuwe kaarten voor de Stoomrij. Deze speciale kracht geldt altijd alleen voor de kaart die je in die positie speelt.
+This expansion contains special present cards. They contain text with a special action or ability, which always takes effect as soon as the card is successfully **delivered**.
 
-Hieronder staat de volledige lijst met icoontjes en wat ze betekenen. Als dit te veel is voor jonge/nieuwe spelers, kan je natuurlijk slechts een paar toevoegen aan het deck voor dit potje.
+{{< rules/rules-image-sidebar src="expansion_pakjes.webp" alt="Example of the new present and sailing cards." >}}
+
+* **Joker**: these presents have a rainbow colour and show a question mark. They represent any present you want!
+* **Double Gift**: these presents show two types. If you use one, you may choose on the spot which of the two it is.
+* **Telephone**: as soon as you deliver this present, you may communicate! Talk freely about your cards, about what else is in the Steam Row, et cetera. This communication is allowed _until_ you reveal the next card.
+
+
+It also contains a few new simple sailing cards: **Double Forward**, **Double Backward**, **Turn Around** and **Anchor**.
+
+Finally, it contains new cards for the Steam Row. This special power always applies only to the card you play in that position.
+
+Below is the full list of icons and what they mean. If this is too much for young/new players, you can of course add only a few to the deck for this game.
 
 <div data-rulebook-table="stoom-icoontjes"></div>
 
-### Pepernoot Plekken
+### Pepernoot Spots
 
-Deze uitbreiding bevat speciale tegels voor de kaart. Schud deze met de rest van de tegels voordat je het Speelbord bouwt. Het is prima als slechts een paar van deze voorkomen in jouw spel.
+This expansion contains special tiles for the board. Shuffle them with the rest of the tiles before you build the Play board. It is fine if only a few of these appear in your game.
 
 <div data-rulebook-table="pepernoot-plekken"></div>
 
-{{< rules/rules-image-sidebar src="expansion_plekken.webp" alt="Voorbeeld van wat de boot schade doet en de gevolgen daarvan ( = Stoomrij korter)." >}}
+{{< rules/rules-image-sidebar src="expansion_plekken.webp" alt="Example of what damage to the boat does and its consequences (= a shorter Steam Row)." >}}
 
-Ook kan je Stoomboot nu **schade** oplopen.
+The Steamboat can now also take **damage**.
 
-* Van het Speelbord proberen te varen **doet 1 schade**. 
-* Tegen een ROTS knallen doet **1 schade**. 
+* Trying to sail off the Play board **does 1 damage**.
+* Crashing into a ROCK does **1 damage**.
 
-Voor elke schade die je oploopt, **haal een Stoomrij kaart weg**. Als daardoor de Stoomrij helemaal leeg is, verlies je het spel ook direct.
+For every damage you take, **remove one Steam Row card**. If that makes the Steam Row completely empty, you lose the game immediately too.
 
-### Rebelse Pietjes
+### Rebellious Piets
 
-Deze uitbreiding bevat extra pionnen voor Pieten.
+This expansion contains extra pawns for Piets.
 
-Tijdens de **opzet**, kiest elke speler één Piet.
+During **setup**, each player chooses one Piet.
 
-Tijdenns het **spel**,
+During the **game**,
 
-* Als de Sint een Varen-kaart onthult, mag diegene er ook voor kiezen om deze instructie te gebruiken op diens eigen _Piet_ in plaats van de _Stoomboot_.
-* Als een Piet nog niet op het Speelbord staat, begint diegene altijd op de locatie van de Stoomboot.
-* Anderzijds bewegen ze op precies dezelfde manier als de boot.
+* When the Sint reveals a Sailing card, they may also choose to use this instruction on their own _Piet_ instead of the _Steamboat_.
+* If a Piet is not yet on the Play board, they always start at the Steamboat's location.
+* Otherwise, they move in exactly the same way as the boat.
 
-Waarom zou je dit doen? Je kan ermee voorkomen dat de Stoomboot een rare zet maakt. Maar je kan dus ook op meerdere plekken tegelijk zijn, en zo misschien sneller pakjes afleveren.
+Why would you do this? You can use it to prevent the Steamboat from making a strange move. But you can also be in multiple places at once, and perhaps deliver presents faster.
 
-Echter, dit betekent ook dat Pieten dezelfde regels volgen als de boot. Ook zij kunnen schade veroorzaken of effecten van speciale tegels aanzetten.
-
-
+However, this also means that Piets follow the same rules as the boat. They can also cause damage or trigger effects of special tiles.

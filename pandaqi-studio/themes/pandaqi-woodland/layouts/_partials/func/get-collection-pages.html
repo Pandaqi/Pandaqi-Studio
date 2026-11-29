@@ -1,7 +1,7 @@
 {{- $subdir := .collection -}}
 {{- $final_pages := slice -}}
 {{- if $subdir -}}
-    {{- $url := trim .context.RelPermalink "/" -}}
+    {{- $url := trim .context.Path "/" -}}
     {{- $final_dir := printf "content/%s/%s/" $url $subdir -}}
     {{- $pages := union (where .context.Pages "Type" "project") (where .context.Pages "Type" "tools") -}}
     {{- if (fileExists $final_dir) -}}

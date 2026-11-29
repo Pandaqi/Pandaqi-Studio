@@ -1,5 +1,9 @@
-{{ $url := .RelPermalink }}
-{{ $url_prefixed := printf "games%s" $url }}
+{{/* .Path is the logical content path, so it is identical for the English and
+     Dutch translations of a page. Using .RelPermalink here would make the
+     Dutch build look for assets/games/nl/... and fail to find the bundle. */}}
+{{ $url := .Path }}
+{{ $base := printf "games%s" (strings.TrimSuffix "/" $url) }}
+{{ $url_prefixed := printf "%s/" $base }}
 
 <!--- Shared framework code (pq-games, pq-rulebook) is built ONCE for the whole site and emitted before the
       page bundle. Page bundles therefore only reference it instead of carrying their own ~800 KB copy. --->
@@ -20,7 +24,7 @@
 {{ end }}
 
 {{ if $res_js }}
-    {{ $output_url := printf "%s/bundle.js" $url_prefixed }}
+    {{ $output_url := printf "%s/bundle.js" $base }}
     <!--- `es2019` makes esbuild lower syntax that old iPhones cannot even parse (class fields, `??`/`??=`).
           Without a target, esbuild keeps the newest syntax and the whole bundle fails before it runs. --->
     <!--- `linked`, not `external`: both write `<bundle>.js.map`, but only `linked` also writes the

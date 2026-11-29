@@ -1,0 +1,38 @@
+{{/* Where the language switcher should go.
+
+     Context: dict "context" <page> "lang" <language code>
+
+     A real translation is always preferred. Section and taxonomy pages exist
+     in every language even when their _index file is only written once, so
+     those map by content path and the target language's home. Everything else
+     falls back to the other language's home page rather than linking to a page
+     that does not exist. */}}
+{{- $page := .context -}}
+{{- $lang := .lang -}}
+{{- $url := "" -}}
+
+{{- range $page.AllTranslations -}}
+	{{- if eq .Lang $lang -}}{{- $url = .RelPermalink -}}{{- end -}}
+{{- end -}}
+
+{{- if not $url -}}
+	{{- if $page.IsHome -}}
+		{{- range site.Sites -}}
+			{{- if eq .Language.Lang $lang -}}{{- $url = .Home.RelPermalink -}}{{- end -}}
+		{{- end -}}
+	{{- else if in (slice "section" "taxonomy") $page.Kind -}}
+		{{- $target_home := "" -}}
+		{{- range site.Sites -}}
+			{{- if eq .Language.Lang $lang -}}{{- $target_home = .Home.RelPermalink -}}{{- end -}}
+		{{- end -}}
+		{{- $path := strings.TrimPrefix "/" $page.Path -}}
+		{{- $path = strings.TrimSuffix "/" $path -}}
+		{{- $url = printf "%s%s/" $target_home $path -}}
+	{{- else -}}
+		{{- range site.Sites -}}
+			{{- if eq .Language.Lang $lang -}}{{- $url = .Home.RelPermalink -}}{{- end -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
+
+{{- return $url -}}
