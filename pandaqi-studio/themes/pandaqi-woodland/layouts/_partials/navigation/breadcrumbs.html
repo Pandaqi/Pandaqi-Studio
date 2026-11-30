@@ -9,7 +9,12 @@
 	{{- $pages := .Ancestors.Reverse | append . -}}
 	{{- range $pages -}}
 		{{- $crumb := . -}}
-		{{- $title := cond $crumb.IsHome $T.home $crumb.Title -}}
+		{{- $title := $crumb.Title -}}
+		{{- if $crumb.IsHome -}}
+			{{- $title = $T.home -}}
+		{{- else if or (eq $crumb.Kind "term") (eq $crumb.Kind "taxonomy") -}}
+			{{- $title = partial "func/get-taxonomy-label.html" $crumb -}}
+		{{- end -}}
 		{{- $is_self := eq $crumb $current_page -}}
 		<li>
 			{{- $src := index (strings.Split (partial "func/get-game-thumb" $crumb) ".") 0 -}}

@@ -16,6 +16,18 @@ The `pandaqi-studio-dev` folder is never up-to-date or canonical. It's a loose p
 * Add more examples of games higher up the page (for mobile/narrow screen). **Prevent having to scroll for a while** to find anything.
 * Add a separate category for **kids**.
 
+## Other Fixes
+
+
+* Verify if all devlog links are correct. (Game pages can link to their devlog on pandaqi.com/blog/)
+* UPDATE: js.Build page bundles can now be done with importContext (ala https://gohugo.io/functions/js/build/#importcontext). In case I still want to move JS files into the folder _with the game_ instead of `assets`.
+* AT SOME POINT: Should completely remove RendererPixi ("deprecate it") + all its helpers/scaffolding in the system.
+* TUTORIALS:
+  * Ask AI to speed up PQ Bamboo + add missing features?
+  * Ask AI to create the other widgets I had planned + use the content available to add a quiz to every single tutorial/article?
+* With AI, I can finally make my very ambitious BIG PRINT LEGACY GAMES!
+
+
 ## V1 -> V2 visual review
 
 The migration is finished, except for manual review by a human (me!). Automated checks catch a lot, except if the final product is actually what I intended.

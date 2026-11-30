@@ -30,7 +30,7 @@ language: EN
 playtime: 10
 playercount: [1,2,3,4]
 input: ["controller", "keyboard"]
-devlog: "/blog/videogames/game-jams/finside-out/"
+devlog: "/blog/videogames/game-jams/finside-out-and-inside-sprout/"
 sourcecode: "https://github.com/Pandaqi/Wanna-Jam-2024/"
 
 media: [assets/finside_out_sc0, assets/finside_out_sc1, assets/finside_out_sc2, assets/finside_out_sc3, assets/finside_out_sc4, assets/finside_out_sc5]

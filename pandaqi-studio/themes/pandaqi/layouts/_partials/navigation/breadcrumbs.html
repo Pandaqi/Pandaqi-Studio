@@ -3,7 +3,8 @@
 {{ $current_page := . }}
 {{ $pages := .Ancestors.Reverse | append . }}
 {{ range $pages }}
-    {{ $title := cond .IsHome "Home" .Title }}
+    {{ $title := .Title }}
+    {{ if .IsHome }}{{ $title = "Home" }}{{ else if or (eq .Kind "term") (eq .Kind "taxonomy") }}{{ $title = partial "func/get-taxonomy-label.html" . }}{{ end }}
     {{ $is_self := eq . $current_page }}
     <li class="flex flex-align-center-vertical gap-xs">
         {{ $src := partial "func/get-game-thumb" . }}

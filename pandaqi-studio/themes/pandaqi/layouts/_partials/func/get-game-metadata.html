@@ -2,7 +2,10 @@
 
 {{ with .Params.playercount }}
 	{{ if and (reflect.IsSlice .) (gt (len .) 0) }}
-		{{ $playercount := printf "%d-%d players" (index . 0) (index . (sub (len .) 1)) }}
+		{{ $first := index . 0 }}
+		{{ $last := index . (sub (len .) 1) }}
+		{{ $playercount := printf "%d-%d players" $first $last }}
+		{{ if eq $first $last }}{{ $playercount = printf "%d player" $first }}{{ end }}
 		{{ $metadata = $metadata | append $playercount }}
 	{{ end }}
 {{ end }}

@@ -1,0 +1,59 @@
+#!/bin/sh
+# Rebuilds Pandaqi Tutorials, Pandaqi Blog and Game Buddy into pandaqi-studio/static before a push.
+#
+# The built sites are committed, so a push must not carry an older copy than the sources beside this
+# repository. The sync skips itself when no source changed since the last sync; when it did change
+# something, the new output is staged and the push stops until that output is committed, so one
+# commit carries both the site and the subdomains it ships.
+#
+# Enable it once per clone (the same path also turns on the pre-commit gate):
+#   git config core.hooksPath pandaqi-studio/audit/githooks
+#
+# `git push --no-verify` skips it when you know why. See misc/sync-subdomains.ts.
+
+root=$(git rev-parse --show-toplevel) || exit 0
+
+targets="pandaqi-studio/static/tutorials pandaqi-studio/static/blog pandaqi-studio/static/game-buddy"
+
+if [ -n "$(git -C "$root" status --porcelain -- $targets)" ]; then
+    echo "pre-push: the subdomain output has uncommitted changes; commit or discard them first." >&2
+    echo "pre-push: (git push --no-verify skips this check)" >&2
+    exit 1
+fi
+
+command -v bun >/dev/null 2>&1 || {
+    echo "pre-push: bun is not on PATH, so the subdomains cannot be rebuilt." >&2
+    echo "pre-push: install bun, or push with --no-verify to send the copy in the repository." >&2
+    exit 1
+}
+
+if ! bun "$root/misc/sync-subdomains.ts" --if-stale; then
+    echo "pre-push: the sync failed; nothing was pushed." >&2
+    exit 1
+fi
+
+existing=""
+for target in $targets; do
+    if [ -e "$root/$target" ]; then
+        existing="$existing $target"
+    fi
+done
+[ -n "$existing" ] || exit 0
+
+git -C "$root" add -A -- $existing || {
+    echo "pre-push: could not stage the rebuilt subdomains." >&2
+    exit 1
+}
+
+if git -C "$root" diff --cached --quiet -- $existing; then
+    exit 0
+fi
+
+echo "" >&2
+echo "pre-push: the rebuilt subdomains are staged, but no commit carries them yet." >&2
+echo "pre-push: commit them and push again:" >&2
+echo "" >&2
+echo "    git commit -m \"Update blog, tutorials and game buddy\" --$existing" >&2
+echo "" >&2
+echo "pre-push: (git push --no-verify skips this check)" >&2
+exit 1

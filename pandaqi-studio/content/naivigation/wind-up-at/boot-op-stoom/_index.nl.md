@@ -51,7 +51,7 @@ Dat werden uiteindelijk twee losse spellen. Deze gaat over de stoomboot en is du
 
 Ik maak regelmatig spellen rondom feestdagen. Het geeft een handige deadline, maar het is ook _het_ moment waarop mensen samen zijn en een spelletje proberen. Ik zou natuurlijk willen dat mensen het hele jaar door gezellig samenkwamen en bordspellen deden. Hopelijk geven mijn gratis professionele spellen een impuls om dit te doen.
 
-Zoals altijd kan je met véél meer diepgang lezen over het hele proces in de [devlog](/blog/boardgames/naivigation/sint-spellen/) op mijn blog.
+Zoals altijd kan je met véél meer diepgang lezen over het hele proces in de [devlog](/blog/boardgames/naivigation/wind-up-at/sint-spellen/) op mijn blog.
 
 ## Credits
 

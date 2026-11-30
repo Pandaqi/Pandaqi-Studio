@@ -30,7 +30,7 @@ language: EN
 playtime: 10
 playercount: [1]
 input: ["controller", "keyboard"]
-devlog: "/blog/videogames/game-jams/inside-sprout/"
+devlog: "/blog/videogames/game-jams/finside-out-and-inside-sprout/"
 sourcecode: "https://github.com/Pandaqi/Inside-Sprout/"
 
 media: [assets/inside_sprout_sc1, assets/inside_sprout_sc2, assets/inside_sprout_sc3, assets/inside_sprout_sc4, assets/inside_sprout_sc5]
