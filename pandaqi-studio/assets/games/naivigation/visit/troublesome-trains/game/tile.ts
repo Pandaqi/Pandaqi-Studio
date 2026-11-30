@@ -3,7 +3,7 @@ import MaterialNaivigation from "games/naivigation/shared/materialNaivigation";
 import pawnDrawerNaivigation from "games/naivigation/shared/pawnDrawerNaivigation";
 import tileDrawerNaivigation from "games/naivigation/shared/tileDrawerNaivigation";
 import { MATERIAL, MISC, NETWORK_TYPES } from "../shared/dict";
-import { MaterialVisualizer, ResourceGroup, LayoutOperation, Vector2 } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, LayoutOperation, Vector2 } from "@pandaqi/pq-game-material";
 
 export default class Tile extends MaterialNaivigation
 {

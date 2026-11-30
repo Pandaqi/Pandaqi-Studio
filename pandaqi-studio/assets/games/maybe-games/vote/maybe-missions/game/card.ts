@@ -1,4 +1,4 @@
-import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, Vector2, DropShadowEffect, getPositionsCenteredAround, TextConfig, ResourceText, StrokeAlign, Rectangle, BlurEffect, ResourceShape } from "lib/pq-games";
+import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, Vector2, DropShadowEffect, getPositionsCenteredAround, TextConfig, ResourceText, StrokeAlign, Rectangle, BlurEffect, ResourceShape } from "@pandaqi/pq-game-material";
 import { CardType, CardSubType, CardResourceData, CardGadgetData, CardPowerData, MissionType, IdentityCardType, VoteType, CARD_TEMPLATES, RESOURCES, MISC, MASTER_CARDS } from "../shared/dict";
 
 

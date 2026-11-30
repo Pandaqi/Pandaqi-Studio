@@ -1,5 +1,5 @@
 
-import { getSetting, MaterialVisualizer, ResourceGroup, LayoutOperation, Color, Vector2, Line, ResourceShape, TextConfig, StrokeAlign, ResourceText, Rectangle, convertCanvasToImage } from "lib/pq-games";
+import { getSetting, MaterialVisualizer, ResourceGroup, LayoutOperation, Color, Vector2, Line, ResourceShape, TextConfig, StrokeAlign, ResourceText, Rectangle, convertCanvasToImage } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config"
 import { SYMBOLS, TILE_DICT } from "./dict"
 import { createPremadeGame } from "./extractor"

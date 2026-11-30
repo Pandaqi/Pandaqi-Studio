@@ -1,5 +1,5 @@
 
-import { shuffle, MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, TintEffect, Vector2, TextConfig, ResourceText, Rectangle, ResourceShape, getPositionsCenteredAround, rand } from "lib/pq-games";
+import { shuffle, MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, TintEffect, Vector2, TextConfig, ResourceText, Rectangle, ResourceShape, getPositionsCenteredAround, rand } from "@pandaqi/pq-game-material";
 import { COLORS, CardType, Color, getDynamicStrings, MISC, POSITIONS, SPECIAL_ACTIONS, Shape } from "../shared/dict";
 
 export default class Card

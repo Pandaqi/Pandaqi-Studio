@@ -1,6 +1,6 @@
 
-import { shuffle, MaterialVisualizer, convertCanvasToImageMultiple, getMaterialDataForRulebook, rangeInteger } from "lib/pq-games";
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook";
+import { shuffle, MaterialVisualizer, convertCanvasToImageMultiple, getMaterialDataForRulebook, rangeInteger } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
 import Card from "../game/card";
 import { CONFIG } from "../shared/config";
 import { POWERS } from "../shared/dict";

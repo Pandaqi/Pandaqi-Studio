@@ -1,6 +1,6 @@
 import { ColorType } from "./dict";
 import { cardPicker } from "../game/cardPicker";
-import { SettingType, TextConfig, TextWeight, Vector2, Bounds, CVal, MapperPreset } from "lib/pq-games";
+import { SettingType, TextConfig, TextWeight, Vector2, Bounds, CVal, MapperPreset } from "@pandaqi/pq-game-material";
 
 export const CONFIG = 
 {

@@ -1,4 +1,4 @@
-import { TextConfig, TextWeight, TextStyle, Vector2, MapperPreset, CVal } from "lib/pq-games";
+import { TextConfig, TextWeight, TextStyle, Vector2, MapperPreset, CVal } from "@pandaqi/pq-game-material";
 
 export const CONFIG_NAIVIGATION_SHARED = 
 {

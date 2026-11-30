@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";import Timer from "./timer"
+import { rand } from "@pandaqi/pq-game-material";import Timer from "./timer"
 import Interface from "./interface"
 
 export default class Events {

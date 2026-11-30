@@ -1,6 +1,6 @@
 import { PROPERTIES } from "games/slippery-slopes/shared/dict";
 import SliderInteractive from "games/slippery-slopes/shared/sliderInteractive";
-import { getWeighted, Vector2, fromArray } from "lib/pq-games";
+import { getWeighted, Vector2, fromArray } from "@pandaqi/pq-game-material";
 
 // @NOTE: Just so that I don't need to load PQ Words just for a small demonstration
 const WORDS = ["guitar","fairy tale","toilet","dwarf","pen","pianist","alien","polygon","alien","shirt","butterfly","skirt","controller","bomb","screen","blanket","ear","water","desk","woman","forest","bird","drum","fork","elephant","desk","board","horse","boat","cinema","fork","football","bus","drum","snowflake","banana","spaghetti","waterfall","fork","boat","cinema","banana","pear","golf","forest","field","flashlight","superhero","pan","hotel","robot","crow","plate","potato","clay","skirt","bear","toilet","river","moon","plate","puzzle","chair","tea","duck","dad","chicken","dog","shop","mom","field","phone","screen","stoplight","doll","boat","cow","pig","bird","man","kitchen","candle","rocket","hat","backpack","kitchen","truck","coffee","snake","pyramid","net","hair","pancake","mouse","screen","wood","vase","rabbit","hammer","drum"];

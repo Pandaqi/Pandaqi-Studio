@@ -5,7 +5,7 @@ import drawTextEaster from "games/easter-eggventures/shared/drawTextEaster";
 import drawTypeTextEaster from "games/easter-eggventures/shared/drawTypeTextEaster";
 import { MATERIAL, TYPE_DATA, TileType } from "../shared/dict";
 import MaterialEaster from "games/easter-eggventures/shared/materialEaster";
-import { createContext, ResourceGroup, MaterialVisualizer, TextConfig, TextWeight, getRectangleCornersWithOffset, Vector2, LayoutOperation, ResourceText } from "lib/pq-games";
+import { createContext, ResourceGroup, MaterialVisualizer, TextConfig, TextWeight, getRectangleCornersWithOffset, Vector2, LayoutOperation, ResourceText } from "@pandaqi/pq-game-material";
 
 export default class Tile extends MaterialEaster
 {

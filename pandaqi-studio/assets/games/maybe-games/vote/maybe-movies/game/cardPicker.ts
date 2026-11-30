@@ -1,5 +1,5 @@
 
-import { getSetting, getWeighted, shuffle, BalancedFrequencyPickerWithMargin, fromArray, toTextDrawerImageStrings } from "lib/pq-games";
+import { getSetting, getWeighted, shuffle, BalancedFrequencyPickerWithMargin, fromArray, toTextDrawerImageStrings } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { BLOCKBUSTERS, CardType, DYNAMIC_OPTIONS, ICONS, MAIN_TEXTS, MovieDetails, MovieType, TextDetails } from "../shared/dict";
 import Card from "./card";

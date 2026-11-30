@@ -1,6 +1,6 @@
 
-import { fromArray, convertCanvasToImageMultiple } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { fromArray, convertCanvasToImageMultiple } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 import Tile from "../game/tile";
 
 export default class Hand

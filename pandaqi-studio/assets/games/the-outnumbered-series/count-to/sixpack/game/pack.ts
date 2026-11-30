@@ -1,6 +1,6 @@
 import Card from "./card"
 import { CONFIG } from "../shared/config";
-import { rand } from "lib/pq-games";
+import { rand } from "@pandaqi/pq-game-material";
 
 let handsPerNumber = [];
 

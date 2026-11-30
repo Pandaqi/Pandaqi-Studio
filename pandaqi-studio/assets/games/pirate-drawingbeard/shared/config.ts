@@ -1,5 +1,5 @@
-import { seedRandom, SettingType, Vector2, getSetting } from "lib/pq-games";
-import type { GameConfigGame } from "lib/pq-games";
+import { seedRandom, SettingType, Vector2, getSetting } from "@pandaqi/pq-game-material";
+import type { GameConfigGame } from "@pandaqi/pq-game-material";
 import { TILE_DICT, DISCRETE_LISTS } from "../game/dict" 
 
 export const CONFIG =  

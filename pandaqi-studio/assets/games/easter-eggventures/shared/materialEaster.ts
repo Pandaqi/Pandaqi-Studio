@@ -1,4 +1,4 @@
-import { MaterialVisualizer } from "lib/pq-games";
+import { MaterialVisualizer } from "@pandaqi/pq-game-material";
 
 export default class MaterialEaster
 {

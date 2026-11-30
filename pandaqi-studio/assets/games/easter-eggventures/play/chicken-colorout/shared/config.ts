@@ -2,7 +2,7 @@ import { CONFIG_SHARED } from "games/easter-eggventures/shared/configShared";
 import { tilePicker } from "../game/tilePicker";
 import { eggPicker } from "../game/eggPicker";
 import { GENERATION } from "./generation";
-import { SettingType, Vector2, Bounds, CVal, mergeObjects } from "lib/pq-games";
+import { SettingType, Vector2, Bounds, CVal, mergeObjects } from "@pandaqi/pq-game-material";
 
 export const CONFIG:Record<string,any> =
 {

@@ -1,4 +1,4 @@
-import { MaterialVisualizer, ResourceGroup, Vector2, TextConfig, LayoutOperation, StrokeAlign, ResourceText, Color, Rectangle, Path, roundPath, ResourceShape, rangeInteger, rand } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, Vector2, TextConfig, LayoutOperation, StrokeAlign, ResourceText, Color, Rectangle, Path, roundPath, ResourceShape, rangeInteger, rand } from "@pandaqi/pq-game-material";
 import { CELLS, COLOR_GROUPS, CORNER_OFFSETS, GENERAL } from "../shared/dict";
 import BoardDisplay from "./boardDisplay";
 import Cell from "./cell";

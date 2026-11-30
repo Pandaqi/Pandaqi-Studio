@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";import Players from "./players"
+import { rand } from "@pandaqi/pq-game-material";import Players from "./players"
 import Header from "./header"
 import Score from "./score"
 import GameOver from "./gameOver"
@@ -8,7 +8,7 @@ import Instructions from "./instructions"
 import Powerups from "./powerups"
 import Backpacks from "./backpacks"
 import { CONFIG } from "./config"
-import { loadSettings } from "lib/pq-games"
+import { loadSettings } from "@pandaqi/pq-game-material"
 
 export default class Game 
 {

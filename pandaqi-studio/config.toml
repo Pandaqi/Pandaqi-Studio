@@ -25,6 +25,34 @@ enableRobotsTXT = true
 [pagination]
   pagerSize = 5
 
+# The two frameworks this site is built on are npm packages now (@pandaqi/pq-game-material and
+# @pandaqi/pq-rulebook). Hugo can only `resources.Get` / `js.Build` files inside its own component
+# folders, so their published `dist` folders are mounted into assets/lib: the URLs stay
+# `/lib/pq-game-material/...`, while the code itself only exists in node_modules.
+#
+# The site's own folders are listed explicitly beside the two package mounts rather than leaning on
+# how Hugo merges module.mounts with its defaults, which has changed between versions.
+# Run `bun install` in this folder before `hugo`.
+[module]
+  [[module.mounts]]
+    source = "archetypes"
+    target = "archetypes"
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "node_modules/@pandaqi/pq-game-material/dist"
+    target = "assets/lib/pq-game-material"
+  [[module.mounts]]
+    source = "node_modules/@pandaqi/pq-rulebook/dist"
+    target = "assets/lib/pq-rulebook"
+
 [outputs]
   home = ["HTML", "RSS", "LLMS"]
 

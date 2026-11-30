@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, Vector2 } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, Vector2 } from "@pandaqi/pq-game-material";
 import { MISC_SHARED } from "./dictShared";
 import MaterialEaster from "./materialEaster";
 

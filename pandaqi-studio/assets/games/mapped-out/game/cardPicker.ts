@@ -1,4 +1,4 @@
-import { getSetting, fromArray } from "lib/pq-games";
+import { getSetting, fromArray } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CardMovement, CardType, MOVEMENT_CARDS, MOVEMENT_SPECIAL } from "../shared/dict";
 import Card from "./card";

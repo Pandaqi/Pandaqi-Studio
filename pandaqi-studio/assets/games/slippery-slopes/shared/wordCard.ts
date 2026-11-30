@@ -2,7 +2,7 @@ import { WordData } from "lib/pq-words";
 import equidistantColorsBetweenOpposites from "../game/tools/equidistantColorsBetweenOpposites";
 import createWavyRect from "../game/tools/createWavyRect";
 import { CONFIG } from "./config";
-import { Vector2, createContext, Color, LayoutOperation, MaterialVisualizer, ResourceText, colorDarken, colorLighten, getColorContrastHighest } from "lib/pq-games";
+import { Vector2, createContext, Color, LayoutOperation, MaterialVisualizer, ResourceText, colorDarken, colorLighten, getColorContrastHighest } from "@pandaqi/pq-game-material";
 
 export default class WordCard
 {

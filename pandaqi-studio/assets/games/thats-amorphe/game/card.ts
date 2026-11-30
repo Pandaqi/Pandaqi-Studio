@@ -1,4 +1,4 @@
-import { getSetting, colorLighten, ColorLike, createContext, LayoutOperation, MaterialVisualizer, ResourceImage, ResourceText, TextAlign, TextConfig, TintEffect, Vector2, rand } from "lib/pq-games";
+import { getSetting, colorLighten, ColorLike, createContext, LayoutOperation, MaterialVisualizer, ResourceImage, ResourceText, TextAlign, TextConfig, TintEffect, Vector2, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ICONS, ICONS_PICTURES, ICONS_SPECIAL, MaterialType } from "../shared/dict";
 import { getRandomTypeData } from "./cardPicker";

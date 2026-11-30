@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, ResourceGroup, LayoutEffect, DropShadowEffect, GrayScaleEffect, LayoutOperation, Vector2 } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, LayoutEffect, DropShadowEffect, GrayScaleEffect, LayoutOperation, Vector2 } from "@pandaqi/pq-game-material";
 import MaterialEaster from "./materialEaster";
 
 export default (tile:MaterialEaster, vis:MaterialVisualizer, group:ResourceGroup) =>

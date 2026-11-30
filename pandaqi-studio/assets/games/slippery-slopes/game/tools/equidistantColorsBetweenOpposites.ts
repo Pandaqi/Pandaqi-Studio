@@ -1,4 +1,4 @@
-import { Color, rand } from "lib/pq-games";
+import { Color, rand } from "@pandaqi/pq-game-material";
 
 export default (num:number, s:number, l:number) =>
 {

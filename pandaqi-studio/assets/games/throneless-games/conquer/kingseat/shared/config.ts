@@ -1,6 +1,6 @@
 import { CONFIG_SHARED } from "games/throneless-games/shared/configShared";
 import { cardPicker } from "../game/cardPicker";
-import { SettingType, mergeObjects } from "lib/pq-games";
+import { SettingType, mergeObjects } from "@pandaqi/pq-game-material";
 
 export const CONFIG:Record<string,any> = 
 {

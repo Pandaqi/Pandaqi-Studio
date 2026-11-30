@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, fromArray, rand } from "lib/pq-games";
+import { getSetting, shuffle, fromArray, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { DominoType, EVENTS, GeneralData, ICONS, MISSION_PENALTIES, MISSION_REWARDS, MISSION_SCALARS, MISSION_TEXTS, ROLES, TERRAINS } from "../shared/dict";
 import Domino from "./domino";

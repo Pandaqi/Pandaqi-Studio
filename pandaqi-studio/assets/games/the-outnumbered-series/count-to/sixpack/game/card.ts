@@ -1,7 +1,7 @@
 
 import { PACKS, PackData } from "../shared/dict"
 import { CONFIG } from "../shared/config";
-import { Vector2, MaterialVisualizer, createContext, LayoutOperation, TextConfig, TextAlign, ResourceText, ColorLike, rand } from "lib/pq-games";
+import { Vector2, MaterialVisualizer, createContext, LayoutOperation, TextConfig, TextAlign, ResourceText, ColorLike, rand } from "@pandaqi/pq-game-material";
 
 export default class Card 
 {

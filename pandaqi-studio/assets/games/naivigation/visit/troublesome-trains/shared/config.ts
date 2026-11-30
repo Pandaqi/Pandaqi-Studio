@@ -2,8 +2,8 @@ import { CONFIG_NAIVIGATION_SHARED } from "games/naivigation/shared/configShared
 import { NetworkType, TerrainType, TileType } from "games/naivigation/shared/dictShared";
 import { MATERIAL } from "./dict";
 import { cardPicker, tilePicker } from "../game/generators";
-import { SettingType, Vector2, CVal, mergeObjects } from "lib/pq-games";
-import type { GameConfigGame } from "lib/pq-games";
+import { SettingType, Vector2, CVal, mergeObjects } from "@pandaqi/pq-game-material";
+import type { GameConfigGame } from "@pandaqi/pq-game-material";
 
 export const CONFIG = 
 {

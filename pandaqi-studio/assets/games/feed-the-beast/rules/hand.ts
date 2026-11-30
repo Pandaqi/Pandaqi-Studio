@@ -1,5 +1,5 @@
-import { shuffle, convertCanvasToImageMultiple } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { shuffle, convertCanvasToImageMultiple } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 import Card from "../game/card";
 import { BEASTS, MaterialType, Recipe, RecipeReward } from "../shared/dict";
 import matchRecipe from "./matchRecipe";

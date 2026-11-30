@@ -1,6 +1,6 @@
 import { CELL_TYPES, BASE_TYPES } from "../shared/dict"
 import { CONFIG } from "../shared/config"
-import { getSetting, getWeighted, rangeInteger } from "lib/pq-games";
+import { getSetting, getWeighted, rangeInteger } from "@pandaqi/pq-game-material";
 
 export const prepareCorrectCellTypes = () =>
 {

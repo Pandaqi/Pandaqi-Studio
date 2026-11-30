@@ -1,4 +1,4 @@
-import { SignalManager } from "lib/pq-games";
+import { SignalManager } from "@pandaqi/pq-game-material";
 
 export default class Timer
 {

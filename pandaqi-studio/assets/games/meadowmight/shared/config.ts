@@ -1,4 +1,4 @@
-import { CVal, SettingType, Vector2 } from "lib/pq-games"
+import { CVal, SettingType, Vector2 } from "@pandaqi/pq-game-material"
 import { tilePicker } from "../game/tilePicker"
 
 export const CONFIG = 

@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";
+import { rand } from "@pandaqi/pq-game-material";
 import {
 	EXPEDITION_NODES_DICT,
 	LANDMARKS,
@@ -14,7 +14,7 @@ import GraphElement from "./graphElement"
 import GraphNode from "./graphNode"
 import Obstacle from "./obstacle"
 import { CONFIG } from "../shared/config"
-import { Vector2, Line, MaterialVisualizer, seedRandom, getWeighted, shuffle, ResourceGroup, LayoutOperation, Color, ResourceShape, TextConfig, Rectangle, Circle, ResourceText, StrokeAlign, Path, colorRandomize, getSetting } from "lib/pq-games"
+import { Vector2, Line, MaterialVisualizer, seedRandom, getWeighted, shuffle, ResourceGroup, LayoutOperation, Color, ResourceShape, TextConfig, Rectangle, Circle, ResourceText, StrokeAlign, Path, colorRandomize, getSetting } from "@pandaqi/pq-game-material"
 
 const DEBUG_FILL_AREAS = false;
 const ENERGETIC_NODES = ['Oil', 'Fire', 'Wood', 'Sun', 'Moon', 'Wind', 'Biomass', 'Electricity', 'Battery'];

@@ -1,4 +1,4 @@
-import { CVal, SettingType, Vector2, MapperPreset } from "lib/pq-games";
+import { CVal, SettingType, Vector2, MapperPreset } from "@pandaqi/pq-game-material";
 import { boardPicker } from "../board/boardPicker";
 
 export const CONFIG =

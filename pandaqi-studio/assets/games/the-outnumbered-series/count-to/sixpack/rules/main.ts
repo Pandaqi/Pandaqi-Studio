@@ -1,5 +1,5 @@
-import { getMaterialDataForRulebook, shuffle, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook";
+import { getMaterialDataForRulebook, shuffle, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
 import { CONFIG } from "../shared/config";
 import { PACKS } from "../shared/dict";
 

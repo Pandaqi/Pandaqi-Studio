@@ -1,8 +1,8 @@
 import Card from "../game/card";
 import Player from "./player";
 import Hand from "./hand";
-import { shuffle, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { shuffle, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 
 
 export default class PointingProcess

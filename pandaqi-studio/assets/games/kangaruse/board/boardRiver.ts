@@ -1,7 +1,7 @@
 
 import Cell from "./cell"
 import BoardDisplay from "./boardDisplay"
-import { fromArray } from "lib/pq-games";
+import { fromArray } from "@pandaqi/pq-game-material";
 
 export default class BoardRiver
 {

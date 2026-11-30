@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";import { VEHICLE_MAP } from "../shared/dict"
+import { rand } from "@pandaqi/pq-game-material";import { VEHICLE_MAP } from "../shared/dict"
 import Timer from "./timer"
 import Interface from "./interface"
 

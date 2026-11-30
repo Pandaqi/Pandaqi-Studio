@@ -1,5 +1,5 @@
 
-import { fromArray, MaterialVisualizer, createContext, fillCanvas, ResourceGroup, Vector2, LayoutOperation, TextConfig, ResourceText, DropShadowEffect } from "lib/pq-games";
+import { fromArray, MaterialVisualizer, createContext, fillCanvas, ResourceGroup, Vector2, LayoutOperation, TextConfig, ResourceText, DropShadowEffect } from "@pandaqi/pq-game-material";
 import { CAMPAIGN_MISSIONS, CAMPAIGN_RULES, CampType, DYNAMIC_REPLACEMENTS, DominoType, MISC } from "../shared/dict";
 import DominoSide from "./dominoSide";
 

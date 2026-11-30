@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, ResourceGroup, LayoutOperation, Vector2, TextConfig, ResourceText, DropShadowEffect, StrokeAlign } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, LayoutOperation, Vector2, TextConfig, ResourceText, DropShadowEffect, StrokeAlign } from "@pandaqi/pq-game-material";
 import cardDrawerNaivigation from "../shared/cardDrawerNaivigation";
 import { MATERIAL, MISC } from "../shared/dict";
 import { CardType } from "../shared/dictShared";

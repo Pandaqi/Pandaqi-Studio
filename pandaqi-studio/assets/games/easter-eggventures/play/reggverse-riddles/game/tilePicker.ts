@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, getWeighted } from "lib/pq-games";
+import { getSetting, shuffle, getWeighted } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ACTION_TILES, MAP_TILES, RULES, SECRET_OBJECTIVES, TileType } from "../shared/dict";
 import Tile from "./tile";

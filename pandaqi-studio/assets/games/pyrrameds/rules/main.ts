@@ -1,5 +1,5 @@
-import { Vector2, fromArray, Bounds, createContext, fillCanvas, ResourceShape, Rectangle, LayoutOperation, ResourceImage, convertCanvasToImage, convertCanvasToImageMultiple, getMaterialDataForRulebook, shuffle } from "lib/pq-games";
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook";
+import { Vector2, fromArray, Bounds, createContext, fillCanvas, ResourceShape, Rectangle, LayoutOperation, ResourceImage, convertCanvasToImage, convertCanvasToImageMultiple, getMaterialDataForRulebook, shuffle } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
 import Card from "../game/card";
 import { CONFIG } from "../shared/config";
 import { CardType } from "../shared/dict";

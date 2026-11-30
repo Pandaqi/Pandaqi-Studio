@@ -1,6 +1,6 @@
 import { KEEBBLE_TYPES, KEEBBLE_LETTER_VALUES } from "./dict"
 import { boardPicker } from "./boardGeneration";
-import { Vector2, MapperPreset } from "lib/pq-games";
+import { Vector2, MapperPreset } from "@pandaqi/pq-game-material";
 
 export const CONFIG =
 {

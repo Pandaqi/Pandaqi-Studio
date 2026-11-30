@@ -1,4 +1,4 @@
-import { CVal, SettingType, Vector2, TextConfig, TextStyle, Bounds } from "lib/pq-games";
+import { CVal, SettingType, Vector2, TextConfig, TextStyle, Bounds } from "@pandaqi/pq-game-material";
 import { ELEMENTS } from "./dict"
 import { generateForRulebook } from "../rules/main";
 import { cardPicker } from "../game/cardPicker";

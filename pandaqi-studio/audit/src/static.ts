@@ -368,7 +368,7 @@ export const runStaticChecks = (opts:StaticOptions = {}) =>
                 for(const match of text.matchAll(new RegExp(pattern.re.source, "g")))
                 {
                     add("SC-2", "error", file, lineOf(text, match.index as number),
-                        `\`${pattern.what}\` is a V1 global; import it from \`lib/pq-games\` instead`);
+                        `\`${pattern.what}\` is a V1 global; import it from \`@pandaqi/pq-game-material\` instead`);
                 }
             }
         }

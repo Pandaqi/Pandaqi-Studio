@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle } from "lib/pq-games";
+import { getSetting, shuffle } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CATS, PClass, POWERS, SUITS, Type } from "../shared/dict";
 import Card from "./card";

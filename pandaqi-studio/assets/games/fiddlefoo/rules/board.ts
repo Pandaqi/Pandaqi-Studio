@@ -1,5 +1,5 @@
-import { Vector2, shuffle, createContext, fillCanvas, ResourceImage, LayoutOperation, ResourceShape, Rectangle, StrokeAlign, convertCanvasToImage } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { Vector2, shuffle, createContext, fillCanvas, ResourceImage, LayoutOperation, ResourceShape, Rectangle, StrokeAlign, convertCanvasToImage } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 import Card from "../game/card";
 import { CONFIG } from "../shared/config";
 import Pair from "./pair";

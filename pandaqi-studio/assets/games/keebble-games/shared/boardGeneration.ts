@@ -1,5 +1,5 @@
 
-import { getSetting, rand } from "lib/pq-games";import { Color, MaterialVisualizer, Vector2, TextConfig, shuffle, getWeighted, Rectangle, ResourceGroup, LayoutOperation, ResourceShape, Line, ResourceText, StrokeAlign, DropShadowEffect } from "lib/pq-games"
+import { getSetting, rand } from "@pandaqi/pq-game-material";import { Color, MaterialVisualizer, Vector2, TextConfig, shuffle, getWeighted, Rectangle, ResourceGroup, LayoutOperation, ResourceShape, Line, ResourceText, StrokeAlign, DropShadowEffect } from "@pandaqi/pq-game-material"
 import Cell from "./cell"
 import { CONFIG } from "./config"
 import { KEEBBLE_TYPES } from "./dict"

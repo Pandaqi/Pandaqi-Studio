@@ -1,6 +1,6 @@
 
-import { getMaterialDataForRulebook, shuffle, fromArray, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook";
+import { getMaterialDataForRulebook, shuffle, fromArray, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
 import Card from "../game/card";
 import { CONFIG } from "../shared/config";
 import Guess from "./guess";

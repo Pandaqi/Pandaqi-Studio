@@ -1,5 +1,5 @@
 
-import { shuffle, Bounds } from "lib/pq-games";
+import { shuffle, Bounds } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { TYPES } from "../shared/dict";
 import Tile from "./tile";

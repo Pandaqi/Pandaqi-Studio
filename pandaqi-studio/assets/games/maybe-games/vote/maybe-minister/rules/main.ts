@@ -1,5 +1,5 @@
-import { shuffle, fromArray, convertCanvasToImageMultiple, getMaterialDataForRulebook, Bounds } from "lib/pq-games";
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook";
+import { shuffle, fromArray, convertCanvasToImageMultiple, getMaterialDataForRulebook, Bounds } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
 import Card from "../game/card";
 import { CONFIG } from "../shared/config";
 import { CardSubType, DYNAMIC_OPTIONS, DecreeType, LAWS, LawType, VoteType } from "../shared/dict";

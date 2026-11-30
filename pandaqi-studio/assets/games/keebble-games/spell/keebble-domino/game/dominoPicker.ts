@@ -1,5 +1,5 @@
 
-import { getSetting, rangeInteger, getWeighted, rand } from "lib/pq-games";
+import { getSetting, rangeInteger, getWeighted, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "./config";
 import { CELLS, KEEBBLE_LETTER_VALUES, LETTERS, REAL_LETTER_FREQS } from "./dict";
 import Domino from "./domino";

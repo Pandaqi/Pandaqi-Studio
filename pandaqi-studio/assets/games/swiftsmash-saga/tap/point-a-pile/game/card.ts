@@ -1,5 +1,5 @@
 
-import { shuffle, MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, Color, TextConfig, ResourceText, StrokeAlign, Vector2, ResourceShape, RectangleRounded, getRectangleCornersWithOffset, TextAlign, DropShadowEffect, colorLighten, colorDarken } from "lib/pq-games";
+import { shuffle, MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, Color, TextConfig, ResourceText, StrokeAlign, Vector2, ResourceShape, RectangleRounded, getRectangleCornersWithOffset, TextAlign, DropShadowEffect, colorLighten, colorDarken } from "@pandaqi/pq-game-material";
 import { CARD_TEMPLATES, CardType, ColorType, DYNAMIC_STRINGS, MATERIAL, TYPES } from "../shared/dict";
 
 export default class Card

@@ -3,7 +3,7 @@ import Cell from "./cell";
 import { HINTS, HINT_ICONS, LANDMARKS, LISTS, NATURE, QUADRANTS, ROADS, STONES, TERRAINS, TERRAIN_DATA, alphabet } from "../shared/dict";
 import Interface from "./interface";
 import { CONFIG } from "../shared/config";
-import { MaterialVisualizer, PdfBuilder, PageOrientation, convertCanvasToImage, Vector2, seedRandom, ResourceGroup, Rectangle, LayoutOperation, ResourceShape, TextConfig, ResourceText, StrokeAlign, Line, TextAlign, getSetting, rand } from "lib/pq-games";
+import { MaterialVisualizer, PdfBuilder, PageOrientation, convertCanvasToImage, Vector2, seedRandom, ResourceGroup, Rectangle, LayoutOperation, ResourceShape, TextConfig, ResourceText, StrokeAlign, Line, TextAlign, getSetting, rand } from "@pandaqi/pq-game-material";
 type Hint = { final_text?: string, html_text?: string }
 
 export default class BoardGeneration

@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, getWeighted, rangeInteger } from "lib/pq-games";
+import { getSetting, shuffle, getWeighted, rangeInteger } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ACTIONS, PROPERTIES, SLIDERS } from "../shared/dict";
 import Slider from "../shared/slider";

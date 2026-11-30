@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, DropShadowEffect, fillResourceGroup, LayoutOperation, fromArray, TextConfig, ResourceText, Vector2, getPositionsCenteredAround } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, DropShadowEffect, fillResourceGroup, LayoutOperation, fromArray, TextConfig, ResourceText, Vector2, getPositionsCenteredAround } from "@pandaqi/pq-game-material";
 import { CARD_TEMPLATES, CardType, MEDICINE, PATIENTS } from "../shared/dict";
 
 export default class Card

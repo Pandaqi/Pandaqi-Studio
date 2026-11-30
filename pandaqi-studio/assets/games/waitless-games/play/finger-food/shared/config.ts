@@ -1,5 +1,5 @@
 import { boardPicker } from "../board/boardPicker";
-import { CVal, SettingType, MapperPreset, Bounds, Vector2 } from "lib/pq-games";
+import { CVal, SettingType, MapperPreset, Bounds, Vector2 } from "@pandaqi/pq-game-material";
 
 export const CONFIG =
 {

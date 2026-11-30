@@ -1,5 +1,5 @@
 
-import { Vector2 } from "lib/pq-games";
+import { Vector2 } from "@pandaqi/pq-game-material";
 import { TerrainType } from "../shared/dict";
 
 interface PriorityItem

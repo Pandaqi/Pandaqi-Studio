@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";import { INGREDIENTS, DECOY_NAMES, EFFECT_DICT } from "../shared/dict"
+import { rand } from "@pandaqi/pq-game-material";import { INGREDIENTS, DECOY_NAMES, EFFECT_DICT } from "../shared/dict"
 
 // holds one ingredient
 export default class Ingredient 

@@ -1,4 +1,4 @@
-import { Vector2 } from "lib/pq-games"
+import { Vector2 } from "@pandaqi/pq-game-material"
 import { MAIN_TYPES, COLOR_GROUPS } from "../shared/dict"
 import Type from "./type"
 

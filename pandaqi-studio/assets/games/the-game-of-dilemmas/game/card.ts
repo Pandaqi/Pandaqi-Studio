@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, ResourceGroup, fillCanvas, TintEffect, LayoutOperation, Vector2, TextConfig, StrokeAlign, ResourceText, TextWeight, strokeCanvas } from "lib/pq-games";
+import { MaterialVisualizer, createContext, ResourceGroup, fillCanvas, TintEffect, LayoutOperation, Vector2, TextConfig, StrokeAlign, ResourceText, TextWeight, strokeCanvas } from "@pandaqi/pq-game-material";
 import { CATEGORIES, Category } from "../shared/dict";
 
 export default class Card

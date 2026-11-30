@@ -1,7 +1,7 @@
 
 import { MISC, ReqType, Type } from "./dict"
 import { cardPicker } from "../game/cardPicker"
-import { CVal, SettingType, Vector2, Bounds } from "lib/pq-games"
+import { CVal, SettingType, Vector2, Bounds } from "@pandaqi/pq-game-material"
 
 export const CONFIG = 
 {

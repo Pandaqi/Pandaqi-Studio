@@ -2,7 +2,7 @@
 import { TokenType } from "./dict"
 import { tokenPicker } from "../game/tokenPicker"
 import { cardPicker } from "../game/cardPicker"
-import { CVal, SettingType, TextConfig, TextWeight, Vector2 } from "lib/pq-games"
+import { CVal, SettingType, TextConfig, TextWeight, Vector2 } from "@pandaqi/pq-game-material"
 
 export const CONFIG = 
 {

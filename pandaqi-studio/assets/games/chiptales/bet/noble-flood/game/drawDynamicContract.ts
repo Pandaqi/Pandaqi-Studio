@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, ResourceImage, createContext, ResourceGroup, ResourceShape, Rectangle, Vector2, LayoutOperation, getPositionsCenteredAround, TextConfig, ColorLike, ResourceText, DropShadowEffect } from "lib/pq-games";
+import { MaterialVisualizer, ResourceImage, createContext, ResourceGroup, ResourceShape, Rectangle, Vector2, LayoutOperation, getPositionsCenteredAround, TextConfig, ColorLike, ResourceText, DropShadowEffect } from "@pandaqi/pq-game-material";
 import { MISC, SUITS, NUMBERS_AS_STRINGS } from "../shared/dict";
 
 

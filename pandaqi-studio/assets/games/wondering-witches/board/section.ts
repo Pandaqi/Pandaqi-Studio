@@ -1,5 +1,5 @@
 
-import { Rectangle, Vector2 } from "lib/pq-games";
+import { Rectangle, Vector2 } from "@pandaqi/pq-game-material";
 import Cell from "./cell"
 
 export default class Section 

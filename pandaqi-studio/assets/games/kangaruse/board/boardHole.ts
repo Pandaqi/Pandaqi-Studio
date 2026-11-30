@@ -1,5 +1,5 @@
 
-import { rangeInteger, fromArray } from "lib/pq-games";
+import { rangeInteger, fromArray } from "@pandaqi/pq-game-material";
 import Cell from "./cell"
 
 export default class BoardHole

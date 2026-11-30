@@ -1,6 +1,6 @@
 
 import { MISC, PowerData, SETS } from "../shared/dict";
-import { MaterialVisualizer, DropShadowEffect, createContext, fillCanvas, Vector2, LayoutOperation, TextConfig, TextAlign, ColorLike, StrokeAlign, ResourceText, getRectangleCornersWithOffset, rangeInteger, strokeCanvas } from "lib/pq-games";
+import { MaterialVisualizer, DropShadowEffect, createContext, fillCanvas, Vector2, LayoutOperation, TextConfig, TextAlign, ColorLike, StrokeAlign, ResourceText, getRectangleCornersWithOffset, rangeInteger, strokeCanvas } from "@pandaqi/pq-game-material";
 
 const getMaterialVisualizerEffects = (vis:MaterialVisualizer) =>
 {

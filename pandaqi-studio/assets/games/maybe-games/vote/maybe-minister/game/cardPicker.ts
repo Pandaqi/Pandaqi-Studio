@@ -1,5 +1,5 @@
 
-import { getSetting, toTextDrawerImageStrings, shuffle, BalancedFrequencyPickerWithMargin, getWeighted, Bounds, fromArray } from "lib/pq-games";
+import { getSetting, toTextDrawerImageStrings, shuffle, BalancedFrequencyPickerWithMargin, getWeighted, Bounds, fromArray } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CardType, DYNAMIC_OPTIONS, DecreeType, ICONS, IconData, LAWS, LawData, LawDataRaw, LawType, LawVibe, ResourceVibe, SPECIAL_RESOURCES, SideDetails } from "../shared/dict";
 import Card from "./card";

@@ -1,6 +1,6 @@
 
 import BoardDisplay from "./boardDisplay";
-import { MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation } from "@pandaqi/pq-game-material";
 
 export default class FixedFingers
 {

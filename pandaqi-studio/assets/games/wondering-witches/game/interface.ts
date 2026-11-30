@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";import { EFFECT_DICT } from "../shared/dict"
+import { rand } from "@pandaqi/pq-game-material";import { EFFECT_DICT } from "../shared/dict"
 
 // handles all the buttons, adding/removing, hiding/showing
 export default class Interface 

@@ -1,8 +1,8 @@
 import Player from "./player";
 import Sequence from "./sequence";
 import CardThroneless from "../cardThroneless";
-import { fromArray, Vector2, TextConfig, LayoutOperation, DropShadowEffect, convertCanvasToImage, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { fromArray, Vector2, TextConfig, LayoutOperation, DropShadowEffect, convertCanvasToImage, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 
 export default class GameState
 {

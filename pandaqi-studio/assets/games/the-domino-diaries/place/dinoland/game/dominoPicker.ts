@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, fromArray } from "lib/pq-games";
+import { getSetting, shuffle, fromArray } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ASTEROID_TILES, DINOS, DominoType, IMPACT_TILES, TERRAINS } from "../shared/dict";
 import Domino from "./domino";

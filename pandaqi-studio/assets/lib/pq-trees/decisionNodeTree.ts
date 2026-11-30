@@ -1,4 +1,4 @@
-import { LayoutOperation, Line, ResourceShape, ResourceText, TextAlign, TextConfig, Vector2, calculateTextMetrics } from "lib/pq-games"
+import { LayoutOperation, Line, ResourceShape, ResourceText, TextAlign, TextConfig, Vector2, calculateTextMetrics } from "@pandaqi/pq-game-material"
 import { DecisionNode } from "."
 import { DecisionNodeStyles } from "./decisionNodeStyles"
 

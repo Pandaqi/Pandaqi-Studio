@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, ResourceGroup, fillCanvas, LayoutOperation, TextConfig, TextAlign, ResourceText, Color, Vector2, DropShadowEffect, GrayScaleEffect, Rectangle, ResourceShape, shuffle, ColorOverlayEffect, lerp, BlurEffect, strokeCanvas, colorLighten } from "lib/pq-games";
+import { MaterialVisualizer, createContext, ResourceGroup, fillCanvas, LayoutOperation, TextConfig, TextAlign, ResourceText, Color, Vector2, DropShadowEffect, GrayScaleEffect, Rectangle, ResourceShape, shuffle, ColorOverlayEffect, lerp, BlurEffect, strokeCanvas, colorLighten } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { MISC, PType, ReqType, SETS, SUB_TYPES, SUSPECTS, Type } from "../shared/dict";
 

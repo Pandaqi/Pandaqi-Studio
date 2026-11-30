@@ -1,6 +1,6 @@
 
-import { rand } from "lib/pq-games";// Epic Medics is a hand-written widget, not a material generator: it reads its own controls from the
-// page markdown (#playerCount, #eventButton, #curEventDisplay) and uses nothing from pq-games.
+import { rand } from "@pandaqi/pq-game-material";// Epic Medics is a hand-written widget, not a material generator: it reads its own controls from the
+// page markdown (#playerCount, #eventButton, #curEventDisplay) and uses nothing from pq-game-material.
 import Event from "./event"
 import allEvents from "./dict"
 

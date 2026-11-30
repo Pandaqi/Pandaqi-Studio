@@ -1,6 +1,6 @@
 
-import { MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation, TextConfig, TextAlign, ResourceText } from "lib/pq-games";
-import { ICONS } from "lib/pq-rulebook";
+import { MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation, TextConfig, TextAlign, ResourceText } from "@pandaqi/pq-game-material";
+import { ICONS } from "@pandaqi/pq-rulebook";
 import { MISSION_SCALARS } from "../shared/dict";
 
 export default class MissionRequirement

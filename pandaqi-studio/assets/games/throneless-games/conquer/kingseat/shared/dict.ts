@@ -1,5 +1,5 @@
 import { PackData } from "games/throneless-games/shared/dictShared"
-import { Vector2 } from "lib/pq-games"
+import { Vector2 } from "@pandaqi/pq-game-material"
 
 export const PACKS:Record<string, PackData> = 
 {

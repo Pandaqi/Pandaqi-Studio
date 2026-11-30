@@ -1,8 +1,8 @@
 
 import { TileType } from "./dictShared";
 import MaterialNaivigation from "./materialNaivigation";
-import { Vector2, MaterialVisualizer, fromArray, shuffle, rangeInteger, createContext, ResourceGroup, ResourceImage, LayoutOperation, convertCanvasToImage, fillCanvas, rand } from "lib/pq-games";
-import { InteractiveExample } from "lib/pq-rulebook";
+import { Vector2, MaterialVisualizer, fromArray, shuffle, rangeInteger, createContext, ResourceGroup, ResourceImage, LayoutOperation, convertCanvasToImage, fillCanvas, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExample } from "@pandaqi/pq-rulebook";
 
 
 export interface TileData

@@ -1,4 +1,4 @@
-import { MaterialVisualizer, ResourceGroup, LayoutEffect, DropShadowEffect, GrayScaleEffect, LayoutOperation, Vector2, rangeInteger, TextConfig, Line, ResourceShape, Rectangle, ResourceText, StrokeAlign } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, LayoutEffect, DropShadowEffect, GrayScaleEffect, LayoutOperation, Vector2, rangeInteger, TextConfig, Line, ResourceShape, Rectangle, ResourceText, StrokeAlign } from "@pandaqi/pq-game-material";
 import { MISC, TILES, COLORS } from "../shared/dict";
 import { CONFIG } from "../shared/config";
 

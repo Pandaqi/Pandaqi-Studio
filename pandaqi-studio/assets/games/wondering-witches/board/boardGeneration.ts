@@ -1,8 +1,8 @@
 
-import { rand } from "lib/pq-games";import { SPECIAL_CELLS } from "../shared/dict"
+import { rand } from "@pandaqi/pq-game-material";import { SPECIAL_CELLS } from "../shared/dict"
 import Section from "./section"
 import { CONFIG } from "../shared/config"
-import { MaterialVisualizer, shuffle, ResourceGroup, LayoutOperation, ResourceShape, Line, Vector2, Circle, Color, TextConfig, StrokeAlign, ResourceText, getSetting } from "lib/pq-games"
+import { MaterialVisualizer, shuffle, ResourceGroup, LayoutOperation, ResourceShape, Line, Vector2, Circle, Color, TextConfig, StrokeAlign, ResourceText, getSetting } from "@pandaqi/pq-game-material"
 import Cell from "./cell"
 
 interface GenData

@@ -3,7 +3,7 @@ import { DominoType, EVENTS, MISC, MISSION_PENALTIES, MISSION_REWARDS, MISSION_T
 import DominoSide from "./dominoSide";
 import { CONFIG } from "../shared/config";
 import MissionRequirement from "./missionRequirement";
-import { fromArray, MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, TextConfig, TextStyle, ResourceText, Vector2, drawBlurryRectangle } from "lib/pq-games";
+import { fromArray, MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, TextConfig, TextStyle, ResourceText, Vector2, drawBlurryRectangle } from "@pandaqi/pq-game-material";
 
 export default class Domino
 {

@@ -1,5 +1,5 @@
 
-import { getSetting, getWeighted, shuffle, rand } from "lib/pq-games";
+import { getSetting, getWeighted, shuffle, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ATTRACTIONS, CHALLENGES, COASTER_PARTS, DECORATIONS, DominoType, EVENTS, ITEMS, ItemType, PATHS, PathType, STALLS } from "../shared/dict";
 import Domino from "./domino";

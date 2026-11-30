@@ -1,9 +1,9 @@
 
-import { rand, getSetting } from "lib/pq-games";
+import { rand, getSetting } from "@pandaqi/pq-game-material";
 import { PLANET_MAP } from "../shared/dict"
 import { initializeDictionaries } from "./configurator"
 import { CONFIG } from "../shared/config"
-import { MaterialVisualizer, ResourceGroup, Rectangle, Vector2, LayoutOperation, ResourceShape, TextConfig, ResourceText, Circle, Line } from "lib/pq-games"
+import { MaterialVisualizer, ResourceGroup, Rectangle, Vector2, LayoutOperation, ResourceShape, TextConfig, ResourceText, Circle, Line } from "@pandaqi/pq-game-material"
 
 interface Cell
 {

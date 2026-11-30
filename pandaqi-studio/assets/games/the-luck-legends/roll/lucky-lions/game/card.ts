@@ -1,5 +1,5 @@
 
-import { shuffle, MaterialVisualizer, createContext, fillCanvas, ResourceGroup, fillResourceGroup, LayoutOperation, InvertEffect, Vector2, DropShadowEffect, TextConfig, ResourceText, rand } from "lib/pq-games";
+import { shuffle, MaterialVisualizer, createContext, fillCanvas, ResourceGroup, fillResourceGroup, LayoutOperation, InvertEffect, Vector2, DropShadowEffect, TextConfig, ResourceText, rand } from "@pandaqi/pq-game-material";
 import { ANIMALS, AnimalType, CardType, MISC, TEMPLATES, ZOO_CARDS } from "../shared/dict";
 
 export default class Card

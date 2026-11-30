@@ -1,5 +1,5 @@
 
-import { Vector2 } from "lib/pq-games";
+import { Vector2 } from "@pandaqi/pq-game-material";
 import { CONFIG } from "./config";
 
 export enum CardType

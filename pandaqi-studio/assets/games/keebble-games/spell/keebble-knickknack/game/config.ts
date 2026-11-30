@@ -1,5 +1,5 @@
 import { KEEBBLE_LETTER_VALUES, KEEBBLE_TYPES } from "games/keebble-games/shared/dict";
-import { SettingType } from "lib/pq-games";
+import { SettingType } from "@pandaqi/pq-game-material";
 
 export const CONFIG =
 {

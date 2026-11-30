@@ -3,7 +3,7 @@ import BoardDisplay from "./boardDisplay"
 import BoardState from "./boardState"
 import Evaluator from "./evaluator"
 import TypeManager from "./typeManager"
-import { MaterialVisualizer, ResourceGroup } from "lib/pq-games"
+import { MaterialVisualizer, ResourceGroup } from "@pandaqi/pq-game-material"
 
 export default class BoardGeneration 
 {

@@ -2,8 +2,8 @@ import Card from "../game/card";
 import { BEASTS, RecipeReward, RecipeRewardType } from "../shared/dict";
 import Hand, { TokenData } from "./hand";
 import { CONFIG } from "../shared/config";
-import { fromArray, shuffle } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { fromArray, shuffle } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 
 export interface GameState
 {

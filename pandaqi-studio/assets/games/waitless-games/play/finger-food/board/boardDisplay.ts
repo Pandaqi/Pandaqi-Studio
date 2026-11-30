@@ -4,7 +4,7 @@ import { CONFIG } from "../shared/config"
 import { CUSTOM } from "../shared/dict"
 import FixedFingers from "./fixedFingers"
 import RecipeBook from "./recipeBook"
-import { Vector2, MaterialVisualizer, Vector2Graph, smoothPath, ResourceGroup, LayoutOperation, ResourceShape, Path, Color, GlowEffect, DropShadowEffect, TextConfig, StrokeAlign, ResourceText, Rectangle, getSetting } from "lib/pq-games"
+import { Vector2, MaterialVisualizer, Vector2Graph, smoothPath, ResourceGroup, LayoutOperation, ResourceShape, Path, Color, GlowEffect, DropShadowEffect, TextConfig, StrokeAlign, ResourceText, Rectangle, getSetting } from "@pandaqi/pq-game-material"
 
 interface Lines {
     x: Vector2[][],

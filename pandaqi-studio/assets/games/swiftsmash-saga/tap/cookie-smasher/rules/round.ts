@@ -1,4 +1,4 @@
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 import Card from "../game/card";
 import PowerChecker from "./powerChecker";
 import { getIndexOfProp } from "./queries";

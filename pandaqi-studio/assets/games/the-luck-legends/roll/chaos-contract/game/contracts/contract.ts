@@ -2,7 +2,7 @@ import { ContractType } from "../../shared/dict";
 import ContractDo from "./contractDo";
 import ContractSpecial from "./contractSpecial";
 import ContractTest from "./contractTest";
-import { rand } from "lib/pq-games";
+import { rand } from "@pandaqi/pq-game-material";
 
 interface StringReplace
 {

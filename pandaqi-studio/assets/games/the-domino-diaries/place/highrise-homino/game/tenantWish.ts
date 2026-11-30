@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, Vector2, ResourceGroup, DropShadowEffect, LayoutOperation, TextConfig, ResourceText, StrokeAlign } from "lib/pq-games";
+import { MaterialVisualizer, Vector2, ResourceGroup, DropShadowEffect, LayoutOperation, TextConfig, ResourceText, StrokeAlign } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { GeneralData, MISC, OBJECTS, TENANTS, WISHES, WishType } from "../shared/dict";
 

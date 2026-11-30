@@ -1,10 +1,10 @@
 
-import { CVal } from "lib/pq-games"
+import { CVal } from "@pandaqi/pq-game-material"
 import { MESSAGES } from "./dict"
 import { cardPicker } from "../game/cardPicker"
 import { drawingPicker } from "../game/drawingPicker"
 import { tokenPicker } from "../game/tokenPicker"
-import { SettingType, Vector2, Bounds } from "lib/pq-games"
+import { SettingType, Vector2, Bounds } from "@pandaqi/pq-game-material"
 
 export const CONFIG = 
 {

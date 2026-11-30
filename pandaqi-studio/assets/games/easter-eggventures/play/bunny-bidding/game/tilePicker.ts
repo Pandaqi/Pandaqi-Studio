@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle } from "lib/pq-games";
+import { getSetting, shuffle } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { HANDICAPS, POWERS, SPECIAL_EGGS, TileType } from "../shared/dict";
 import Tile from "./tile";

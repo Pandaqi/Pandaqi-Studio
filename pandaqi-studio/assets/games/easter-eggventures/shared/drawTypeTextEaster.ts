@@ -1,5 +1,5 @@
 
-import { LayoutOperation, MaterialVisualizer, ResourceGroup, ResourceText, TextConfig, TextWeight, Vector2 } from "lib/pq-games";
+import { LayoutOperation, MaterialVisualizer, ResourceGroup, ResourceText, TextConfig, TextWeight, Vector2 } from "@pandaqi/pq-game-material";
 import MaterialEaster from "./materialEaster";
 
 export default (tile:MaterialEaster, vis:MaterialVisualizer, group:ResourceGroup) =>

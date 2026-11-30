@@ -1,6 +1,6 @@
 
 
-import { MaterialVisualizer, createContext, Vector2, LayoutOperation, convertCanvasToImage, ResourceImage, fillCanvas, GrayScaleEffect, Rectangle, ResourceShape, TextConfig, TextAlign, ResourceText, DropShadowEffect, StrokeAlign, bevelCorners, movePath, Path, strokeCanvas } from "lib/pq-games";
+import { MaterialVisualizer, createContext, Vector2, LayoutOperation, convertCanvasToImage, ResourceImage, fillCanvas, GrayScaleEffect, Rectangle, ResourceShape, TextConfig, TextAlign, ResourceText, DropShadowEffect, StrokeAlign, bevelCorners, movePath, Path, strokeCanvas } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CATS, MISC, SUITS, Type } from "../shared/dict";
 

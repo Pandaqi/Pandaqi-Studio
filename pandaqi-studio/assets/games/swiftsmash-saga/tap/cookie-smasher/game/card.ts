@@ -1,5 +1,5 @@
 
-import { fromArray, MaterialVisualizer, createContext, fillCanvas, TextConfig, Vector2, LayoutOperation, ResourceText, convertCanvasToImage, fillResourceGroup, ResourceGroup, ResourceImage, GrayScaleEffect, DropShadowEffect, ResourceShape, Path, Line, TintEffect, movePath, calculateCenter, calculateBoundingBox, TextAlign, Rectangle, rand, getSetting } from "lib/pq-games";
+import { fromArray, MaterialVisualizer, createContext, fillCanvas, TextConfig, Vector2, LayoutOperation, ResourceText, convertCanvasToImage, fillResourceGroup, ResourceGroup, ResourceImage, GrayScaleEffect, DropShadowEffect, ResourceShape, Path, Line, TintEffect, movePath, calculateCenter, calculateBoundingBox, TextAlign, Rectangle, rand, getSetting } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { COLORS, CardData, SETS, TYPES, Type } from "../shared/dict";
 import WonkyRectangle from "./wonkyRectangle";

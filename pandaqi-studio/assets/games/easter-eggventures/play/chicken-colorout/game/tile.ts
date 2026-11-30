@@ -2,7 +2,7 @@ import drawEggToken from "games/easter-eggventures/shared/drawEggToken";
 import drawPawnsEaster from "games/easter-eggventures/shared/drawPawnsEaster";
 import MaterialEaster from "games/easter-eggventures/shared/materialEaster";
 import { MATERIAL, MISC_UNIQUE, SPECIAL_SCORE_RULES, TILES, TYPE_DATA, TileCustomData, TileType } from "../shared/dict";
-import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, Vector2, TextConfig, TextWeight, ResourceText, Color, fillResourceGroup, ResourceShape, Line, rangeInteger, InvertEffect, colorRandomize, rand } from "lib/pq-games";
+import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, Vector2, TextConfig, TextWeight, ResourceText, Color, fillResourceGroup, ResourceShape, Line, rangeInteger, InvertEffect, colorRandomize, rand } from "@pandaqi/pq-game-material";
 
 export default class Tile extends MaterialEaster
 {

@@ -1,5 +1,5 @@
-import { shuffle, Vector2, Color, ResourceGroup, ResourceShape, Rectangle, Line, LayoutOperation, ResourceImage, createContext, convertCanvasToImage, DropShadowEffect, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook";
+import { shuffle, Vector2, Color, ResourceGroup, ResourceShape, Rectangle, Line, LayoutOperation, ResourceImage, createContext, convertCanvasToImage, DropShadowEffect, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
 import { CONFIG } from "../game/config"
 import { CELLS } from "../game/dict";
 

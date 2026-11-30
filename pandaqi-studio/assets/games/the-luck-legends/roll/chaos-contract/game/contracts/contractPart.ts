@@ -1,6 +1,6 @@
 import Contract, { StringReplace } from "./contract";
 import { DYNAMIC_REPLACEMENTS, GeneralDict } from "../../shared/dict";
-import { fromArray } from "lib/pq-games";
+import { fromArray } from "@pandaqi/pq-game-material";
 
 export default class ContractPart
 {

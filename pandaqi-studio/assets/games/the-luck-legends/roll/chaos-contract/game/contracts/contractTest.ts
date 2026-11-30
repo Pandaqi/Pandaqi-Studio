@@ -1,5 +1,5 @@
 
-import { getWeighted } from "lib/pq-games";
+import { getWeighted } from "@pandaqi/pq-game-material";
 import { CONTRACT_TEST_COMPARE, CONTRACT_TEST_NUMBER, CONTRACT_TEST_WHAT } from "../../shared/dict";
 import ContractPart from "./contractPart";
 

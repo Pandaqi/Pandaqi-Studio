@@ -1,4 +1,4 @@
-import { loadGame } from "lib/pq-games";
+import { loadGame } from "@pandaqi/pq-game-material";
 import { CONFIG } from "./config";
 
 loadGame(CONFIG);

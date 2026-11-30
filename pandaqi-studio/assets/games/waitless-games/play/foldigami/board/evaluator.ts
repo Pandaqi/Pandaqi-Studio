@@ -2,7 +2,7 @@
 import Board from "./board";
 import BoardState from "./boardState";
 import { CONFIG } from "../shared/config"
-import { MaterialVisualizer, ResourceGroup, TextConfig, TextAlign, ResourceText, LayoutOperation, Vector2, StrokeAlign } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, TextConfig, TextAlign, ResourceText, LayoutOperation, Vector2, StrokeAlign } from "@pandaqi/pq-game-material";
 
 export default class Evaluator
 {

@@ -5,7 +5,7 @@ import { CONFIG } from "../shared/config";
 import { CUSTOM } from "../shared/dict";
 import Type from "./type";
 import TypeManager from "./typeManager";
-import { getWeighted, MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation, TextConfig, TextAlign, ResourceText, StrokeAlign, rangeInteger, shuffle, rand, getSetting } from "lib/pq-games";
+import { getWeighted, MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation, TextConfig, TextAlign, ResourceText, StrokeAlign, rangeInteger, shuffle, rand, getSetting } from "@pandaqi/pq-game-material";
 
 class Recipe
 {

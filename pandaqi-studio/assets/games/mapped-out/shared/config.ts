@@ -1,5 +1,5 @@
 
-import { SettingType, TextConfig, TextStyle, TextWeight, Vector2, MapperPreset, CVal, Bounds } from "lib/pq-games"
+import { SettingType, TextConfig, TextStyle, TextWeight, Vector2, MapperPreset, CVal, Bounds } from "@pandaqi/pq-game-material"
 import { cardPicker } from "../game/cardPicker"
 import { tilePicker } from "../game/tilePicker"
 import { CardMovement, TileAction } from "./dict"

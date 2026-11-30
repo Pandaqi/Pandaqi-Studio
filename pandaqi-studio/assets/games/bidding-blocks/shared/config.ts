@@ -1,4 +1,4 @@
-import { Bounds, CVal, SettingType, Vector2 } from "lib/pq-games"
+import { Bounds, CVal, SettingType, Vector2 } from "@pandaqi/pq-game-material"
 import { cardPicker } from "../game/cardPicker"
 
 export const CONFIG = 

@@ -1,5 +1,5 @@
 
-import { anyMatch } from "lib/pq-games";
+import { anyMatch } from "@pandaqi/pq-game-material";
 import Card from "../game/card";
 import { CardType } from "../shared/dict";
 

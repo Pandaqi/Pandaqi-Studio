@@ -2,7 +2,7 @@ import loadPrinceDataIntoRules from "games/throneless-games/shared/loadPrinceDat
 import generateShared from "games/throneless-games/shared/rules/generateShared";
 import { CONFIG } from "../shared/config";
 import { PACKS } from "../shared/dict";
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook";
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
 import { callbackInitStats, callbackFinishStats } from "games/throneless-games/shared/rules/callbackStats";
 
 const SIMULATION_ENABLED = false;

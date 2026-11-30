@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, Vector2, DropShadowEffect, TextConfig, ResourceText, ResourceShape, Rectangle, BlurEffect, Path, getRectangleCornersWithOffset, getSetting } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, Vector2, DropShadowEffect, TextConfig, ResourceText, ResourceShape, Rectangle, BlurEffect, Path, getRectangleCornersWithOffset, getSetting } from "@pandaqi/pq-game-material";
 import { MISC_SHARED, NETWORKS, TERRAINS, TileType } from "./dictShared";
 import MaterialNaivigation from "./materialNaivigation";
 import vehicleDrawerNaivigation from "./vehicleDrawerNaivigation";

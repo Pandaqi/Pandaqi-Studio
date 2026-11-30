@@ -1,5 +1,5 @@
 
-import { getSetting, Color, DropShadowEffect, GrayScaleEffect, LayoutOperation, MaterialVisualizer, Path, Rectangle, ResourceShape, ResourceText, StrokeAlign, TextAlign, TextConfig, Vector2, bevelCorners, colorDarken, colorLighten, createContext, fillCanvas, getRectangleCornersWithOffset, patternizeGrid, strokeCanvas } from "lib/pq-games";
+import { getSetting, Color, DropShadowEffect, GrayScaleEffect, LayoutOperation, MaterialVisualizer, Path, Rectangle, ResourceShape, ResourceText, StrokeAlign, TextAlign, TextConfig, Vector2, bevelCorners, colorDarken, colorLighten, createContext, fillCanvas, getRectangleCornersWithOffset, patternizeGrid, strokeCanvas } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CATS, MISC, POWERS } from "../shared/dict";
 

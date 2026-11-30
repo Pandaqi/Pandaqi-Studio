@@ -58,7 +58,7 @@ const all = (html:string, re:RegExp) =>
 
 const uniq = <T,>(arr:T[]) => Array.from(new Set(arr));
 
-// The libraries are a shared vendor bundle now, so `downloadPDF` lives in /lib/vendor/pq-games.js, not in
+// The libraries are a shared vendor bundle now, so `downloadPDF` lives in /lib/vendor/pq-game-material.js, not in
 // the page bundle: classifying on it (or on any library text) made every page look like a generator. What
 // a page's OWN code says is `loadGame` — the generator entry, whose default callback generates material —
 // or an explicit `generateMaterial` call. A page that mounts its own UI declares `customWidget: true` and

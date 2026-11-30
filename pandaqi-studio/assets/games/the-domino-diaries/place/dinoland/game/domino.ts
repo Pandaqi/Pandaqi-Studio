@@ -2,7 +2,7 @@
 import { ASTEROID_TILES, DinoType, DominoType, IMPACT_TILES, MISC, TerrainType } from "../shared/dict";
 import DominoSide from "./dominoSide";
 import { CONFIG } from "../shared/config";
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TextConfig, ResourceText, TextStyle } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TextConfig, ResourceText, TextStyle } from "@pandaqi/pq-game-material";
 
 export default class Domino
 {

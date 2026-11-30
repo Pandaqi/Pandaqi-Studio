@@ -1,4 +1,4 @@
-import { getSetting } from "lib/pq-games";
+import { getSetting } from "@pandaqi/pq-game-material";
 import { EGGS_SHARED } from "games/easter-eggventures/shared/dictShared";
 import { CONFIG } from "../shared/config";
 import { TileType } from "../shared/dict";

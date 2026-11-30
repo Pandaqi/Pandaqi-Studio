@@ -3,7 +3,7 @@ import Building from "./building";
 import Cell, { Order } from "./cell";
 import Obstacle from "./obstacle";
 import { CONFIG } from "../shared/config";
-import { Vector2, MaterialVisualizer, seedRandom, shuffle, Line, ResourceGroup, LayoutOperation, ResourceShape, TextConfig, Rectangle, StrokeAlign, ResourceText, Color, getWeighted, rand, getSetting } from "lib/pq-games";
+import { Vector2, MaterialVisualizer, seedRandom, shuffle, Line, ResourceGroup, LayoutOperation, ResourceShape, TextConfig, Rectangle, StrokeAlign, ResourceText, Color, getWeighted, rand, getSetting } from "@pandaqi/pq-game-material";
 
 type RandomizerFunction = () => number;
 type TrafficSign = { pos: Vector2, type: string, side: number, ind: number };

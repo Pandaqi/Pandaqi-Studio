@@ -2,11 +2,18 @@
 
 ## Important
 
-The source for the website's libraries are in the [PQ-Games](https://github.com/Pandaqi/pq-games) and [PQ-Rulebook](https://github.com/Pandaqi/pq-rulebook) folders. 
+The two frameworks the website is built on are published npm packages, not folders in this repository:
 
-* Do _not_ update these libraries directly within this project. 
-* Make updates **to the libraries**---they are always the latest version. 
-* Then simply update/refresh to their latest version in `pandaqi-studio`.
+* [`@pandaqi/pq-game-material`](https://github.com/Pandaqi/pq-game-material) — generating board game material (cards, boards, tokens) and exporting print-ready PDFs.
+* [`@pandaqi/pq-rulebook`](https://github.com/Pandaqi/pq-rulebook) — turning a page into an interactive rulebook.
+
+They are declared in `pandaqi-studio/package.json` and installed with `bun install`; `config.toml` mounts their published `dist` folders into Hugo's `assets/lib`, so `assets/lib/pq-games` and `assets/lib/pq-rulebook` no longer exist.
+
+* Do _not_ edit library code inside this project: the only copy lives in the library's own repository.
+* Change a library there, run its **Release** workflow (tag + GitHub release + npm publish), then bump the version here and run `bun install`.
+* The library's own unit tests, type checks and benchmarks live with the library too (`audit/` in its repository). This site's `audit/` only checks the site: the static checks, the browser audit, and the renderer benchmarks that drive this site's games.
+
+Run `bun install` in `pandaqi-studio/` before `hugo`, and before the type check in `pandaqi-studio/audit`. That only works once both packages are on npm: a fresh checkout has no `node_modules` and `package.json` carries the version range alone. Commit the `bun.lock` each library generates, so the release workflow's `bun install --frozen-lockfile` pins the same TypeScript it was built with.
 
 The `pandaqi-studio-dev` folder is never up-to-date or canonical. It's a loose playground with half-finished projects and it should never be treated as the true source of libraries, coding style, folder structure, or anything else.
 

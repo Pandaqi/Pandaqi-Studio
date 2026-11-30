@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, getRectangleCornersWithOffset, TextConfig, ResourceText } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, getRectangleCornersWithOffset, TextConfig, ResourceText } from "@pandaqi/pq-game-material";
 import { Suit, TEMPLATES } from "../shared/dict";
 
 export default class Card

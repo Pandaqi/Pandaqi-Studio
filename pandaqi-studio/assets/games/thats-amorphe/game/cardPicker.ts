@@ -2,7 +2,7 @@ import { PandaqiWords } from "lib/pq-words";
 import { CONFIG } from "../shared/config";
 import { MaterialType } from "../shared/dict";
 import { Card } from "./card";
-import { getSetting, rand } from "lib/pq-games";
+import { getSetting, rand } from "@pandaqi/pq-game-material";
 
 export const getRandomTypeData = (dict) =>
 {

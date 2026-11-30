@@ -2,7 +2,7 @@
 import Board from "./board"
 import { CONFIG } from "../shared/config"
 import Evaluator from "./evaluator"
-import { MaterialVisualizer } from "lib/pq-games"
+import { MaterialVisualizer } from "@pandaqi/pq-game-material"
 import { prepareCorrectCellTypes } from "./types"
 
 

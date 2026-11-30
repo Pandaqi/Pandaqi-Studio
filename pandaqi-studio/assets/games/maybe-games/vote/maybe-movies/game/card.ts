@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, Vector2, DropShadowEffect, TextConfig, ResourceText, getPositionsCenteredAround, TextStyle, TextWeight } from "lib/pq-games";
+import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, Vector2, DropShadowEffect, TextConfig, ResourceText, getPositionsCenteredAround, TextStyle, TextWeight } from "@pandaqi/pq-game-material";
 import { CARD_TEMPLATES, CardSubType, CardType, ICONS, MAIN_TEXTS, MovieDetails, TextDetails, VoteDetails, VoteType } from "../shared/dict";
 
 export default class Card

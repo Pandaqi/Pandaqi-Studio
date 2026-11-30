@@ -1,4 +1,4 @@
-import { SettingType } from "lib/pq-games";
+import { SettingType } from "@pandaqi/pq-game-material";
 
 export const CONFIG = 
 {

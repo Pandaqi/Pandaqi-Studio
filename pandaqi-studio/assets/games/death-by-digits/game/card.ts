@@ -1,4 +1,4 @@
-import { Color, MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TintEffect, clamp, lerp, getRectangleCornersWithOffset, TextConfig, ResourceText, colorDarken, rand } from "lib/pq-games";
+import { Color, MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TintEffect, clamp, lerp, getRectangleCornersWithOffset, TextConfig, ResourceText, colorDarken, rand } from "@pandaqi/pq-game-material";
 import { EXPANSION } from "../shared/dict";
 
 export default class Card

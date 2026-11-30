@@ -1,6 +1,6 @@
 
 import { EGGS_SHARED } from "games/easter-eggventures/shared/dictShared";
-import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, Vector2, TextConfig, TextWeight, TextAlign, ResourceText } from "lib/pq-games";
+import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, Vector2, TextConfig, TextWeight, TextAlign, ResourceText } from "@pandaqi/pq-game-material";
 import { CardType, TYPE_DATA } from "../shared/dict";
 
 export default class Card

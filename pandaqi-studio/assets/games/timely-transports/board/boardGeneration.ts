@@ -1,10 +1,10 @@
 
-import { getSetting, rand } from "lib/pq-games";import { CITY_NAMES, COOL_WORD_TEMPLATES, DIFFICULTY_LEVELS, GOODS, JUNGLE_NAME_TEMPLATES, PLAYERCOUNT_TO_CITYCOUNT, PLAYER_COLORS, PathType, TerrainType } from "../shared/dict"
+import { getSetting, rand } from "@pandaqi/pq-game-material";import { CITY_NAMES, COOL_WORD_TEMPLATES, DIFFICULTY_LEVELS, GOODS, JUNGLE_NAME_TEMPLATES, PLAYERCOUNT_TO_CITYCOUNT, PLAYER_COLORS, PathType, TerrainType } from "../shared/dict"
 import calculateRoute from "./pathfinder"
 // @ts-ignore
 import { noise } from "./perlin"
 import { CONFIG } from "../shared/config"
-import { Vector2, Line, MaterialVisualizer, shuffle, Rectangle, LayoutOperation, ResourceShape, TextConfig, StrokeAlign, ResourceText } from "lib/pq-games"
+import { Vector2, Line, MaterialVisualizer, shuffle, Rectangle, LayoutOperation, ResourceShape, TextConfig, StrokeAlign, ResourceText } from "@pandaqi/pq-game-material"
 
 interface CityData
 {

@@ -2,8 +2,8 @@ import Card from "../game/card";
 import Board, { Move } from "./board";
 import Pair from "./pair";
 import { CONFIG } from "../shared/config";
-import { fromArray, convertCanvasToImageMultiple, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { fromArray, convertCanvasToImageMultiple, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 
 export default class Player
 {

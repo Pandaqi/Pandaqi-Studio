@@ -1,4 +1,4 @@
-import { ResourceImage, ResourceLoader, Vector2, LayoutEffect, GrayScaleEffect } from "lib/pq-games";
+import { ResourceImage, ResourceLoader, Vector2, LayoutEffect, GrayScaleEffect } from "@pandaqi/pq-game-material";
 
 export default class Visualizer
 {

@@ -1,5 +1,5 @@
-import { convertCanvasToImageMultiple, getMaterialDataForRulebook, shuffle, Bounds, fromArray, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook";
+import { convertCanvasToImageMultiple, getMaterialDataForRulebook, shuffle, Bounds, fromArray, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
 import Tile from "../game/tile";
 import { CONFIG } from "../shared/config";
 

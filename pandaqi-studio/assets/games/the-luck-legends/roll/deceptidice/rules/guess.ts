@@ -3,7 +3,7 @@ import { CONFIG } from "../shared/config";
 import Hand from "./hand";
 import Sequence from "./sequence";
 import { SUITS } from "../shared/dict";
-import { fromArray } from "lib/pq-games";
+import { fromArray } from "@pandaqi/pq-game-material";
 
 enum GuessType
 {

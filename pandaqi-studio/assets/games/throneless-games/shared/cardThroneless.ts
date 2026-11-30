@@ -1,4 +1,4 @@
-import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, fillResourceGroup, Vector2, LayoutEffect, DropShadowEffect, InvertEffect, ResourceShape, Line, TextConfig, TextAlign, ResourceText, ColorLike, Rectangle, BlurEffect } from "lib/pq-games";
+import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, fillResourceGroup, Vector2, LayoutEffect, DropShadowEffect, InvertEffect, ResourceShape, Line, TextConfig, TextAlign, ResourceText, ColorLike, Rectangle, BlurEffect } from "@pandaqi/pq-game-material";
 import { ACTION_TYPES } from "../conquer/kaizerseat/shared/dict";
 import { CardType, DarkAction, ActionType, CARD_TEMPLATES } from "./dictShared";
 

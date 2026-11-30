@@ -1,5 +1,5 @@
 
-import { SettingType, TextConfig, TextStyle, Vector2, MapperPreset, CVal } from "lib/pq-games"
+import { SettingType, TextConfig, TextStyle, Vector2, MapperPreset, CVal } from "@pandaqi/pq-game-material"
 import { dominoPicker } from "../game/dominoPicker"
 import { TerrainType, DinoType } from "./dict"
 

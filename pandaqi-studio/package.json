@@ -1,0 +1,9 @@
+{
+  "name": "pandaqi-studio",
+  "private": true,
+  "description": "The Hugo site behind pandaqi.com: landing pages, game generators and interactive rulebooks.",
+  "dependencies": {
+    "@pandaqi/pq-game-material": "^1.0.0",
+    "@pandaqi/pq-rulebook": "^1.0.0"
+  }
+}

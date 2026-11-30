@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle } from "lib/pq-games";
+import { getSetting, shuffle } from "@pandaqi/pq-game-material";
 import CardThroneless from "./cardThroneless";
 import { CardType, PackData } from "./dictShared";
 

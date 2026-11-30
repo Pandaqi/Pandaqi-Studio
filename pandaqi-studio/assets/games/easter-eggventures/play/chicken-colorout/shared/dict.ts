@@ -1,6 +1,6 @@
 import { EGGS_SHARED, EggType, TileDataDict } from "games/easter-eggventures/shared/dictShared";
 import { GENERATION } from "./generation";
-import { Vector2, Rectangle, Bounds } from "lib/pq-games";
+import { Vector2, Rectangle, Bounds } from "@pandaqi/pq-game-material";
 
 interface SlotRequirement
 {

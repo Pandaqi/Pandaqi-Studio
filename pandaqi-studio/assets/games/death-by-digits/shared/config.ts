@@ -1,4 +1,4 @@
-import { TextConfig, TextStyle, Vector2, CVal } from "lib/pq-games";
+import { TextConfig, TextStyle, Vector2, CVal } from "@pandaqi/pq-game-material";
 import { cardPicker } from "../game/cardPicker";
 
 export const CONFIG = 

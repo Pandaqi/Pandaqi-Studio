@@ -1,6 +1,6 @@
 import { CARDS, CategoryData } from "games/the-game-of-happiness/shared/dict";
 import { cardPicker } from "../cardPicker";
-import { shuffle } from "lib/pq-games";
+import { shuffle } from "@pandaqi/pq-game-material";
 
 enum GameState
 {

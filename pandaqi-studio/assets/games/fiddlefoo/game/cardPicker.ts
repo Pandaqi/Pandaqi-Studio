@@ -1,5 +1,5 @@
 
-import { getSetting, lerp, shuffle, clamp, rand } from "lib/pq-games";
+import { getSetting, lerp, shuffle, clamp, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { SPECIAL_CARDS } from "../shared/dict";
 import Card from "./card";

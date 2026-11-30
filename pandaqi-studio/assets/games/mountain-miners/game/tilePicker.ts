@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, rangeInteger } from "lib/pq-games";
+import { getSetting, shuffle, rangeInteger } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { TILES } from "../shared/dict";
 import Tile from "./tile";

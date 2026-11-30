@@ -1,6 +1,6 @@
 import { CONFIG_SHARED } from "games/easter-eggventures/shared/configShared";
 import { tilePicker } from "../game/tilePicker";
-import { SettingType, Vector2, CVal, mergeObjects } from "lib/pq-games";
+import { SettingType, Vector2, CVal, mergeObjects } from "@pandaqi/pq-game-material";
 
 export const CONFIG:Record<string,any> =
 {

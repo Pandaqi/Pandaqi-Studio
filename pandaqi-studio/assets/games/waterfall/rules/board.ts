@@ -1,5 +1,5 @@
-import { Vector2, fromArray, Bounds, createContext, ResourceGroup, ResourceShape, Circle, LayoutOperation, getPositionsCenteredAround, ResourceImage, convertCanvasToImage, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { Vector2, fromArray, Bounds, createContext, ResourceGroup, ResourceShape, Circle, LayoutOperation, getPositionsCenteredAround, ResourceImage, convertCanvasToImage, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 import Tile from "../game/tile";
 import { CONFIG } from "../shared/config";
 import { ACTIONS, PAWNS } from "../shared/dict";

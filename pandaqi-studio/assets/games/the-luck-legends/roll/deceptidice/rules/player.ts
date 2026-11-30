@@ -1,5 +1,5 @@
 
-import { shuffle } from "lib/pq-games";
+import { shuffle } from "@pandaqi/pq-game-material";
 import Hand from "./hand";
 
 export default class Player

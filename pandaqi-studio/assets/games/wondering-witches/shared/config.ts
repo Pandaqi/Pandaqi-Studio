@@ -1,6 +1,6 @@
 import { boardPicker } from "../board/boardPicker";
-import { SettingType, MapperPreset, Vector2 } from "lib/pq-games";
-import type { GameConfig, GameConfigGame } from "lib/pq-games";
+import { SettingType, MapperPreset, Vector2 } from "@pandaqi/pq-game-material";
+import type { GameConfig, GameConfigGame } from "@pandaqi/pq-game-material";
 
 // The board page swaps in a different settings block at load, so `_settings` is typed as a settings bag
 // (and the rest of the config keeps its custom fields through the index signature).

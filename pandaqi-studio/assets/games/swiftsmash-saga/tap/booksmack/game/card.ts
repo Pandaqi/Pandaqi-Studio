@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, ResourceGroup, LayoutOperation, getRectangleCornersWithOffset, TextConfig, ResourceText, Vector2, DropShadowEffect } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, LayoutOperation, getRectangleCornersWithOffset, TextConfig, ResourceText, Vector2, DropShadowEffect } from "@pandaqi/pq-game-material";
 import { SYMBOLS } from "../shared/dict";
 
 export default class Card

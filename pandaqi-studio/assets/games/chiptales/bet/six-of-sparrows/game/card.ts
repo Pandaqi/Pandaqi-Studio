@@ -1,4 +1,4 @@
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, getRectangleCornersWithOffset, TextConfig, ResourceText, Vector2, DropShadowEffect, rand } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, getRectangleCornersWithOffset, TextConfig, ResourceText, Vector2, DropShadowEffect, rand } from "@pandaqi/pq-game-material";
 import { CardType, Suit, MISC, BID_CARDS, TEMPLATES, NUMBER_ARRANGEMENTS, NUMBER_INDICES } from "../shared/dict";
 
 export default class Card

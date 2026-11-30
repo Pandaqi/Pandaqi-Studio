@@ -1,5 +1,5 @@
 
-import { getWeighted } from "lib/pq-games";
+import { getWeighted } from "@pandaqi/pq-game-material";
 import { CONTRACT_DO_FREQ, CONTRACT_DO_MOD, CONTRACT_DO_WHO } from "../../shared/dict";
 import ContractPart from "./contractPart";
 

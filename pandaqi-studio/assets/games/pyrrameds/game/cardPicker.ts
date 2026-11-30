@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, BalancedFrequencyPickerWithMargin } from "lib/pq-games";
+import { getSetting, shuffle, BalancedFrequencyPickerWithMargin } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CardType, MEDICINE, PATIENTS, SPECIAL_ACTIONS } from "../shared/dict";
 import Card from "./card";

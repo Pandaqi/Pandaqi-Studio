@@ -1,4 +1,4 @@
-import { MaterialVisualizer, ResourceGroup, LayoutOperation, DropShadowEffect, getPositionsCenteredAround, Vector2, fromArray, TextConfig, TextStyle, ResourceText } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, LayoutOperation, DropShadowEffect, getPositionsCenteredAround, Vector2, fromArray, TextConfig, TextStyle, ResourceText } from "@pandaqi/pq-game-material";
 import { CardType, CARD_TEMPLATES, MAP_TILES, PAKJE_CARDS, VAAR_CARDS, STOOM_CARDS, KALENDER_KAARTEN } from "../shared/dict";
 
 export default class Card

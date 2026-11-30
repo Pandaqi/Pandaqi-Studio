@@ -1,7 +1,7 @@
 import cardDrawerNaivigation from "games/naivigation/shared/cardDrawerNaivigation";
 import MaterialNaivigation from "games/naivigation/shared/materialNaivigation";
 import { GAME_DATA, MATERIAL, MISC, WEATHER_CARDS } from "../shared/dict";
-import { MaterialVisualizer, LayoutOperation, ResourceGroup, Vector2, TextConfig, ResourceText, StrokeAlign } from "lib/pq-games";
+import { MaterialVisualizer, LayoutOperation, ResourceGroup, Vector2, TextConfig, ResourceText, StrokeAlign } from "@pandaqi/pq-game-material";
 
 export default class Card extends MaterialNaivigation
 {

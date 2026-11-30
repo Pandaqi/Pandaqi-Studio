@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";import { FIRST_HINT_TYPES, EFFECTS, EFFECT_DICT } from "../shared/dict"
+import { rand } from "@pandaqi/pq-game-material";import { FIRST_HINT_TYPES, EFFECTS, EFFECT_DICT } from "../shared/dict"
 
 // Holds the puzzle and solution + can print/explain it
 export default class Puzzle 

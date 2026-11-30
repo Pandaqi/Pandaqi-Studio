@@ -1,5 +1,5 @@
 
-import { createContext, DropShadowEffect, fillCanvas, getRectangleCornersWithOffset, InvertEffect, LayoutOperation, MaterialVisualizer, Rectangle, ResourceGroup, ResourceShape, ResourceText, TextConfig, TintEffect, Vector2, rand } from "lib/pq-games";
+import { createContext, DropShadowEffect, fillCanvas, getRectangleCornersWithOffset, InvertEffect, LayoutOperation, MaterialVisualizer, Rectangle, ResourceGroup, ResourceShape, ResourceText, TextConfig, TintEffect, Vector2, rand } from "@pandaqi/pq-game-material";
 import { MISC, SPECIAL_BIDS, SUITS, Suit, TEMPLATES } from "../shared/dict";
 
 export default class Card

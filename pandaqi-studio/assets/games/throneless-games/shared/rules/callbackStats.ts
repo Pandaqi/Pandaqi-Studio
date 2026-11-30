@@ -1,4 +1,4 @@
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 
 const callbackInitStats = () =>
 {

@@ -1,4 +1,4 @@
-import { getSetting, rangeInteger, shuffle, getWeighted, Vector2, Rectangle, rand } from "lib/pq-games";
+import { getSetting, rangeInteger, shuffle, getWeighted, Vector2, Rectangle, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { REQUIREMENTS, SPECIAL_SCORE_RULES, SlotRequirement, TILES, TileCustomData, TileGridCell, TileType } from "../shared/dict";
 import Tile from "./tile";

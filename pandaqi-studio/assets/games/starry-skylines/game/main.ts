@@ -1,4 +1,4 @@
-import { loadSettings, rand } from "lib/pq-games";
+import { loadSettings, rand } from "@pandaqi/pq-game-material";
 import AI from "./ai"
 import Events from "./events"
 import Options from "./options"

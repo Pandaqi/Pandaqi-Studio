@@ -3,7 +3,7 @@ import GameState from "./gameState";
 import Timer from "./timer";
 import SliderInteractive from "games/slippery-slopes/shared/sliderInteractive";
 import { PROPERTIES } from "games/slippery-slopes/shared/dict";
-import { getWeighted, lerp } from "lib/pq-games";
+import { getWeighted, lerp } from "@pandaqi/pq-game-material";
 
 export default class SlidersScreen
 {

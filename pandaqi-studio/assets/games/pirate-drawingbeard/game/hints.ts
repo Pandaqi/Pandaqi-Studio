@@ -3,7 +3,7 @@ import HintBuilder from "./hintBuilder"
 import Map from "./map"
 import { DISCRETE_LISTS, HINT_CATEGORIES, HINT_DICT } from "./dict"
 import { CONFIG } from "../shared/config";
-import { getSetting, rand } from "lib/pq-games";
+import { getSetting, rand } from "@pandaqi/pq-game-material";
 
 export default {
 

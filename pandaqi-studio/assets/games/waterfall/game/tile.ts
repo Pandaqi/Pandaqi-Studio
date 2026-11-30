@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, DropShadowEffect, LayoutOperation, TextConfig, ResourceText, Vector2, StrokeAlign, rand } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, DropShadowEffect, LayoutOperation, TextConfig, ResourceText, Vector2, StrokeAlign, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ACTIONS, GEMSTONES, MISC, TileType } from "../shared/dict";
 

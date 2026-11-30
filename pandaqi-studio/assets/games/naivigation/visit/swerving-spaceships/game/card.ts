@@ -2,7 +2,7 @@ import cardDrawerNaivigation from "games/naivigation/shared/cardDrawerNaivigatio
 import { CardType, TileType } from "games/naivigation/shared/dictShared";
 import MaterialNaivigation from "games/naivigation/shared/materialNaivigation";
 import { GAME_DATA, MATERIAL, MISC, PlanetProperty } from "../shared/dict";
-import { MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation, Rectangle, ResourceShape, TextConfig, ResourceText, Circle, Line, Pie } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation, Rectangle, ResourceShape, TextConfig, ResourceText, Circle, Line, Pie } from "@pandaqi/pq-game-material";
 
 export default class Card extends MaterialNaivigation
 {

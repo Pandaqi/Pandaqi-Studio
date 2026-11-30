@@ -1,7 +1,7 @@
 import { CONFIG } from "../shared/config";
 import Tile from "./tile";
 import { ACTIONS, ActionType, ActionTypeData, COLORS, TYPES } from "../shared/dict";
-import { getWeighted, shuffle } from "lib/pq-games";
+import { getWeighted, shuffle } from "@pandaqi/pq-game-material";
 
 interface TileActionData
 {

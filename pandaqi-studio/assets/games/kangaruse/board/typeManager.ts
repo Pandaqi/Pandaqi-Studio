@@ -1,4 +1,4 @@
-import { BalancedDictionaryPicker, getSetting } from "lib/pq-games";
+import { BalancedDictionaryPicker, getSetting } from "@pandaqi/pq-game-material";
 import { CELLS } from "../shared/dict";
 import { CONFIG } from "./config"
 

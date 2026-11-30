@@ -1,5 +1,5 @@
 
-import { Bounds, Color, MapperPreset, SettingType, TextAlign, TextConfig, Vector2 } from "lib/pq-games";
+import { Bounds, Color, MapperPreset, SettingType, TextAlign, TextConfig, Vector2 } from "@pandaqi/pq-game-material";
 import { sliderPicker } from "../game/sliderPicker";
 import { wordPicker } from "../game/wordPicker";
 

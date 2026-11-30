@@ -1,5 +1,5 @@
 
-import { getSetting, MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation, DropShadowEffect, TextConfig, ResourceText, drawBlurryRectangle, rand } from "lib/pq-games";
+import { getSetting, MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation, DropShadowEffect, TextConfig, ResourceText, drawBlurryRectangle, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ICONS, PATHS, TERRAINS, TerrainType } from "../shared/dict";
 

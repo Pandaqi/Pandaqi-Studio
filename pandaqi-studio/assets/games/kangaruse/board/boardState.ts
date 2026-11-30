@@ -1,4 +1,4 @@
-import { shuffle, distributeDiscrete, range, rangeInteger, floodFill, rand, getSetting } from "lib/pq-games";
+import { shuffle, distributeDiscrete, range, rangeInteger, floodFill, rand, getSetting } from "@pandaqi/pq-game-material";
 import BoardHole from "./boardHole";
 import BoardRiver from "./boardRiver";
 import Cell from "./cell";

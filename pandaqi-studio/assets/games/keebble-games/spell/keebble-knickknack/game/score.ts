@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";export default class Score 
+import { rand } from "@pandaqi/pq-game-material";export default class Score 
 {
     game: any;
     scores:Record<string,number>;

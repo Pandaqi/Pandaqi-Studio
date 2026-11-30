@@ -1,4 +1,4 @@
-import { getSetting, getSettingDefault } from "lib/pq-games"
+import { getSetting, getSettingDefault } from "@pandaqi/pq-game-material"
 import BoardDisplay from "./boardDisplay"
 import BoardState from "./boardState"
 import { CONFIG } from "./config"

@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";// in solo mode, this keeps track of what the AI knows
+import { rand } from "@pandaqi/pq-game-material";// in solo mode, this keeps track of what the AI knows
 // @IMPROV: Expand with more metrics, like where paths are and what their numbers are (to know where we can place them)        
 import Component from "./component"
 import Option from "./option"

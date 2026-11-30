@@ -1,4 +1,4 @@
-import { Bounds } from "lib/pq-games";
+import { Bounds } from "@pandaqi/pq-game-material";
 
 // Global card type
 export enum Type

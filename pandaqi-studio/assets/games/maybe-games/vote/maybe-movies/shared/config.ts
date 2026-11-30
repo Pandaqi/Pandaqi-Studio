@@ -1,5 +1,5 @@
 import { CONFIG_SHARED } from "games/maybe-games/shared/configShared";
-import { SettingType, Vector2, Bounds, CVal, mergeObjects } from "lib/pq-games";
+import { SettingType, Vector2, Bounds, CVal, mergeObjects } from "@pandaqi/pq-game-material";
 import { cardPicker } from "../game/cardPicker";
 import { votePicker } from "../game/votePicker";
 

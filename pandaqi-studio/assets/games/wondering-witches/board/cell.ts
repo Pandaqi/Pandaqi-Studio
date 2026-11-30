@@ -1,4 +1,4 @@
-import { Vector2, Rectangle, shuffle } from "lib/pq-games";
+import { Vector2, Rectangle, shuffle } from "@pandaqi/pq-game-material";
 import { INGREDIENTS, SPECIAL_CELLS } from "../shared/dict"
 import Section from "./section"
 

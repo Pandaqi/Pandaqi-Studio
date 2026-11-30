@@ -1,4 +1,4 @@
-import { CVal, SettingType, MapperPreset, Vector2, Bounds } from "lib/pq-games";
+import { CVal, SettingType, MapperPreset, Vector2, Bounds } from "@pandaqi/pq-game-material";
 import { boardPicker } from "./boardPicker";
 import { MAX_NUM_PLAYERS } from "../shared/dict";
 

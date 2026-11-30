@@ -1,5 +1,5 @@
 
-import { getWeighted, shuffle } from "lib/pq-games";
+import { getWeighted, shuffle } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CardType, ColorType, MATERIAL } from "../shared/dict";
 import Card from "./card";

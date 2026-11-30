@@ -1,4 +1,4 @@
-import { equidistantColors } from "lib/pq-games";
+import { equidistantColors } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { EXPANSION } from "../shared/dict";
 import Card from "./card";

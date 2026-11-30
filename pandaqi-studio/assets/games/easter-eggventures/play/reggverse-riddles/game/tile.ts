@@ -3,7 +3,7 @@ import drawEggToken from "games/easter-eggventures/shared/drawEggToken";
 import drawPawnsEaster from "games/easter-eggventures/shared/drawPawnsEaster";
 import MaterialEaster from "games/easter-eggventures/shared/materialEaster";
 import { MATERIAL, MISC_UNIQUE, TYPE_DATA, TileType } from "../shared/dict";
-import { createContext, ResourceGroup, MaterialVisualizer, LayoutOperation, Vector2, TextConfig, TextWeight, ResourceText, ResourceImage, Rectangle, Color, ResourceShape, DropShadowEffect, colorLighten } from "lib/pq-games";
+import { createContext, ResourceGroup, MaterialVisualizer, LayoutOperation, Vector2, TextConfig, TextWeight, ResourceText, ResourceImage, Rectangle, Color, ResourceShape, DropShadowEffect, colorLighten } from "@pandaqi/pq-game-material";
 
 const HELPER_LABELS =
 {

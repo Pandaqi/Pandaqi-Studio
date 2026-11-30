@@ -1,5 +1,5 @@
 
-import { getSetting, initArrayOfArrays, getAllPossibleCombinations, shuffle, rangeInteger, getWeighted, initNumberRange } from "lib/pq-games";
+import { getSetting, initArrayOfArrays, getAllPossibleCombinations, shuffle, rangeInteger, getWeighted, initNumberRange } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CATS, POWERS, Type } from "../shared/dict";
 import Card from "./card";

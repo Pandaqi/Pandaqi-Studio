@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, DropShadowEffect, LayoutOperation, Vector2, TextConfig, StrokeAlign, ResourceText, TextAlign, getPositionsCenteredAround, AlignValue, TextStyle, toTextDrawerImageStrings, fromArray, drawBlurryRectangle } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, DropShadowEffect, LayoutOperation, Vector2, TextConfig, StrokeAlign, ResourceText, TextAlign, getPositionsCenteredAround, AlignValue, TextStyle, toTextDrawerImageStrings, fromArray, drawBlurryRectangle } from "@pandaqi/pq-game-material";
 import { ACTIONS, BEASTS, CARD_TEMPLATES, FOOD, MISC, MaterialType, Recipe, RecipeList, RecipeReward, RecipeRewardType, VICTIMS } from "../shared/dict";
 
 export default class Card

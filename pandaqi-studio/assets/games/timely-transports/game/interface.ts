@@ -1,12 +1,12 @@
 
-import { rand } from "lib/pq-games";import { CITY_NAMES, PLAYERCOUNT_TO_CITYCOUNT, GOODS, EVENTS, DIFFICULTY_LEVELS } from "../shared/dict"
+import { rand } from "@pandaqi/pq-game-material";import { CITY_NAMES, PLAYERCOUNT_TO_CITYCOUNT, GOODS, EVENTS, DIFFICULTY_LEVELS } from "../shared/dict"
 import GlobalTimer from "./globalTimer"
 import Score from "./score"
 import Buttons from "./buttons"
 import Goods from "./goods"
 import Events from "./events"
 import { CONFIG } from "../shared/config"
-import { getWeighted } from "lib/pq-games"
+import { getWeighted } from "@pandaqi/pq-game-material"
 
 export default class Interface {
     game: any

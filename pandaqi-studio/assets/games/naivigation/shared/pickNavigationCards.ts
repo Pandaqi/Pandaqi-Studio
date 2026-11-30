@@ -1,5 +1,5 @@
 
-import { Vector2, Bounds, getWeighted, shuffle } from "lib/pq-games";
+import { Vector2, Bounds, getWeighted, shuffle } from "@pandaqi/pq-game-material";
 import { CardType } from "./dictShared";
 import MaterialNaivigation from "./materialNaivigation";
 

@@ -3,8 +3,8 @@ import Player from "./player";
 import { CONFIG } from "../shared/config";
 import { CardType } from "../shared/dict";
 import RulesTracker from "./rulesTracker";
-import { shuffle, convertCanvasToImageMultiple, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { shuffle, convertCanvasToImageMultiple, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 
 export default class Hand
 {

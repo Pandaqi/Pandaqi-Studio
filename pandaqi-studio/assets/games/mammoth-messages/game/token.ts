@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, TextConfig, ResourceText, StrokeAlign, Vector2 } from "lib/pq-games";
+import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, TextConfig, ResourceText, StrokeAlign, Vector2 } from "@pandaqi/pq-game-material";
 import { COLORS } from "../shared/dict";
 import { cacheVisualizationData } from "./card";
 

@@ -2,7 +2,7 @@ import { EGGS_SHARED } from "games/easter-eggventures/shared/dictShared";
 import { CONFIG } from "../shared/config";
 import { CardType } from "../shared/dict";
 import Card from "./card";
-import { getSetting, shuffle } from "lib/pq-games";
+import { getSetting, shuffle } from "@pandaqi/pq-game-material";
 
 
 export const cardPicker = () : Card[] =>

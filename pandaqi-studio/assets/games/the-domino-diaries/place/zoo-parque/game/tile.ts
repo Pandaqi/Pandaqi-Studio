@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TextConfig, TextStyle, ResourceText, getPositionsCenteredAround, DropShadowEffect, TextAlign, StrokeAlign, rand } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TextConfig, TextStyle, ResourceText, getPositionsCenteredAround, DropShadowEffect, TextAlign, StrokeAlign, rand } from "@pandaqi/pq-game-material";
 import { ANIMALS, AnimalDetailData, AnimalDiet, AnimalSocial, AnimalType, MISC, TERRAINS, TerrainType } from "../shared/dict";
 
 export default class Tile

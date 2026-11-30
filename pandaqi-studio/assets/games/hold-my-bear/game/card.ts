@@ -1,5 +1,5 @@
 
-import { getSetting, Vector2, MaterialVisualizer, createContext, ResourceGroup, fillResourceGroup, LayoutOperation, rangeInteger, ResourceImage, TextConfig, ResourceText, ColorLike, DropShadowEffect, getPositionsCenteredAround, TextAlign, rand } from "lib/pq-games";
+import { getSetting, Vector2, MaterialVisualizer, createContext, ResourceGroup, fillResourceGroup, LayoutOperation, rangeInteger, ResourceImage, TextConfig, ResourceText, ColorLike, DropShadowEffect, getPositionsCenteredAround, TextAlign, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ANIMALS, AnimalData, COLORS } from "../shared/dict";
 

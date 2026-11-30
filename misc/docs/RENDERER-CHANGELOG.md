@@ -434,6 +434,10 @@ bun run tree-shake                                 # bundle sizes
 bun run renderer-compare                           # pixel diff + synthetic scene
 ```
 
+The frame and tree-shaking benchmarks, and the text/layout unit tests these sections quote, now live in
+the library repository (`@pandaqi/pq-game-material`, `audit/`) as `bun run bench:frame`, `bun run
+bench:tree-shake` and `bun run test`; only the benchmarks that drive this site's own games stayed here.
+
 `--headed` passes the real GPU to the browser; headless Chrome still reports ANGLE/D3D11 on the
 actual adapter here, so the numbers are not software rasterization.
 

@@ -5,7 +5,7 @@ import Interface from "./interface";
 import Puzzle from "./puzzle";
 import { INGREDIENTS, EVENTS } from "../shared/dict"
 import { CONFIG } from "../shared/config";
-import { getSetting, loadSettings, rand } from "lib/pq-games";
+import { getSetting, loadSettings, rand } from "@pandaqi/pq-game-material";
 
 export default class Game 
 {

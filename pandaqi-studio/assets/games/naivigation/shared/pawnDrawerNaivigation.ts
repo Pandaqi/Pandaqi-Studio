@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation, ResourceShape, Rectangle, Line } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, Vector2, LayoutOperation, ResourceShape, Rectangle, Line } from "@pandaqi/pq-game-material";
 import { MISC } from "./dict";
 import MaterialNaivigation from "./materialNaivigation";
 

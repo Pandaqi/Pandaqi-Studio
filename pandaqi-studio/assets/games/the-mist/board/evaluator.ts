@@ -2,7 +2,7 @@
 import BoardState from "./boardState";
 import Cell from "./cell";
 import { CONFIG } from "../shared/config";
-import { floodFill } from "lib/pq-games";
+import { floodFill } from "@pandaqi/pq-game-material";
 
 export default class Evaluator
 {

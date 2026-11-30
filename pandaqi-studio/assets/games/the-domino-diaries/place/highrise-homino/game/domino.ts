@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TextConfig, TextStyle, ResourceText, StrokeAlign } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TextConfig, TextStyle, ResourceText, StrokeAlign } from "@pandaqi/pq-game-material";
 import { DominoType, MISSIONS, MissionType } from "../shared/dict";
 import DominoSide from "./dominoSide";
 

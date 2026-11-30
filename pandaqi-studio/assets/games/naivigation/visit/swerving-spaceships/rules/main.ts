@@ -1,12 +1,12 @@
 
 import { CONFIG } from "../shared/config";
-import { loadRulebook } from "lib/pq-rulebook";
-import { ResourceLoader } from "lib/pq-games";
+import { loadRulebook } from "@pandaqi/pq-rulebook";
+import { ResourceLoader } from "@pandaqi/pq-game-material";
 import { cardPicker, tilePicker } from "../game/generators";
 import RandomNaivigationSetupGenerator, { TileData } from "games/naivigation/shared/randomNaivigationSetupGenerator";
 import RandomNaivigationTurnGenerator from "games/naivigation/shared/randomNaivigationTurnGenerator";
 import MaterialNaivigation from "games/naivigation/shared/materialNaivigation";
-import { MaterialVisualizer, Vector2, Bounds } from "lib/pq-games";
+import { MaterialVisualizer, Vector2, Bounds } from "@pandaqi/pq-game-material";
 
 // given the current grid and available tiles, find a valid one for this cell
 const validPlacementCallback = (cell:TileData, setup:RandomNaivigationSetupGenerator) => 

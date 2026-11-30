@@ -1,5 +1,5 @@
 
-import { clamp, ColorLike, createContext, DropShadowEffect, fillCanvas, getPositionsCenteredAround, getRectangleCornersWithOffset, LayoutOperation, MaterialVisualizer, ResourceGroup, ResourceText, StrokeAlign, TextAlign, TextConfig, Vector2 } from "lib/pq-games";
+import { clamp, ColorLike, createContext, DropShadowEffect, fillCanvas, getPositionsCenteredAround, getRectangleCornersWithOffset, LayoutOperation, MaterialVisualizer, ResourceGroup, ResourceText, StrokeAlign, TextAlign, TextConfig, Vector2 } from "@pandaqi/pq-game-material";
 import { MISC, SPECIAL_ACTIONS, TILES } from "../shared/dict";
 
 const getVisualizerEffects = (vis:MaterialVisualizer) =>

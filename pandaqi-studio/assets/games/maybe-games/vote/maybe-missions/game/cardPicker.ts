@@ -1,5 +1,5 @@
 
-import { getSetting, Bounds, shuffle, getAllPossibleCombinations, fromArray, getWeighted, BalancedFrequencyPickerWithMargin, rand } from "lib/pq-games";
+import { getSetting, Bounds, shuffle, getAllPossibleCombinations, fromArray, getWeighted, BalancedFrequencyPickerWithMargin, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CardGadgetData, CardResourceData, CardType, DYNAMIC_OPTIONS, GADGET_NAMES, IdentityCardData, IdentityCardType, MASTER_CARDS, MissionType, PUBLIC_IDENTITIES, RANDOM_TEXTS, RESOURCES, SECRET_IDENTITIES, SHOP_REWARDS, ShopType, ShopVibe } from "../shared/dict";
 import Card from "./card";

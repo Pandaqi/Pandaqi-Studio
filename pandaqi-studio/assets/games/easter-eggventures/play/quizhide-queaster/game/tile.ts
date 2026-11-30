@@ -3,7 +3,7 @@ import drawPawnsEaster from "games/easter-eggventures/shared/drawPawnsEaster";
 import MaterialEaster from "games/easter-eggventures/shared/materialEaster";
 import { Area } from "games/easter-eggventures/shared/dictShared";
 import drawEggToken from "games/easter-eggventures/shared/drawEggToken";
-import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, Vector2 } from "lib/pq-games";
+import { MaterialVisualizer, createContext, ResourceGroup, LayoutOperation, Vector2 } from "@pandaqi/pq-game-material";
 import { TileType, TYPE_DATA, MATERIAL } from "../shared/dict";
 
 export default class Tile extends MaterialEaster

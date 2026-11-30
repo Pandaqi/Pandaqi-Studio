@@ -1,4 +1,4 @@
-import { getSetting, shuffle, loadSettings, rand } from "lib/pq-games";
+import { getSetting, shuffle, loadSettings, rand } from "@pandaqi/pq-game-material";
 import { ADDERTJES, Q, ROLVOORDELEN, Task, TASKS } from "./dict";
 import { CONFIG } from "./config";
 

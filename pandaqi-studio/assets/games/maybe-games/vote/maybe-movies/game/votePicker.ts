@@ -1,5 +1,5 @@
 
-import { getSetting, BalancedFrequencyPickerWithMargin, shuffle } from "lib/pq-games";
+import { getSetting, BalancedFrequencyPickerWithMargin, shuffle } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CardType, ICONS, VoteDetails, VoteType } from "../shared/dict";
 import Card from "./card";

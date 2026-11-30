@@ -4,7 +4,7 @@ import { TileData } from "games/naivigation/shared/randomNaivigationSetupGenerat
 import tileDrawerNaivigation from "games/naivigation/shared/tileDrawerNaivigation";
 import vehicleDrawerNaivigation from "games/naivigation/shared/vehicleDrawerNaivigation";
 import { GAME_DATA, MATERIAL, MISC, VEHICLE_TILES } from "../shared/dict";
-import { MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, Vector2, DropShadowEffect, getRectangleCornersWithOffset, rand } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, Vector2, DropShadowEffect, getRectangleCornersWithOffset, rand } from "@pandaqi/pq-game-material";
 
 export default class Tile extends MaterialNaivigation
 {

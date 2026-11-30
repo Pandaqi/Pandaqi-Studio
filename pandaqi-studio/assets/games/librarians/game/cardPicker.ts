@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, fromArray, getWeighted, Bounds, SettingType, rand } from "lib/pq-games";
+import { getSetting, shuffle, fromArray, getWeighted, Bounds, SettingType, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ACTIONS_THRILL, AGE_RANGES, AUTHORS, BOOK_TITLES, COLORS, CardType, SHELF_POWERS } from "../shared/dict";
 import Card from "./card";

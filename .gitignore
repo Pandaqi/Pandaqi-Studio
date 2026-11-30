@@ -12,6 +12,7 @@ pandaqi-studio-dev/resources/
 pandaqi-studio/.hugo_build.lock
 pandaqi-studio/tmp/
 
+pandaqi-studio/node_modules/
 pandaqi-studio/audit/node_modules/
 pandaqi-studio/audit/artifacts/
 pandaqi-studio/audit-artifacts/

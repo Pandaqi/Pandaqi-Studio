@@ -1,5 +1,5 @@
-import { shuffle, convertCanvasToImageMultiple, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { shuffle, convertCanvasToImageMultiple, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 import Card from "../game/card";
 
 export default class Player

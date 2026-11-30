@@ -1,12 +1,12 @@
 
-import { rand } from "lib/pq-games";
+import { rand } from "@pandaqi/pq-game-material";
 import BoardState from "./boardState"
 import Cell from "./cell"
 import { CONFIG } from "../shared/config"
 import { TUTORIAL_DATA } from "../shared/dict"
 import { prepareCorrectCellTypes } from "./types"
 import Evaluator from "./evaluator"
-import { Color, colorLighten, fromArray, getSetting, getWeighted, LayoutOperation, Line, MaterialVisualizer, range, rangeInteger, Rectangle, ResourceGroup, ResourceShape, ResourceText, shuffle, StrokeAlign, TextConfig, Vector2 } from "lib/pq-games"
+import { Color, colorLighten, fromArray, getSetting, getWeighted, LayoutOperation, Line, MaterialVisualizer, range, rangeInteger, Rectangle, ResourceGroup, ResourceShape, ResourceText, shuffle, StrokeAlign, TextConfig, Vector2 } from "@pandaqi/pq-game-material"
 
 export default class Board
 {

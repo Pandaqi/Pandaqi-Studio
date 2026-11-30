@@ -1,5 +1,5 @@
-import { SettingType, Vector2 } from "lib/pq-games";
-import type { GameConfigGame } from "lib/pq-games";
+import { SettingType, Vector2 } from "@pandaqi/pq-game-material";
+import type { GameConfigGame } from "@pandaqi/pq-game-material";
 
 export const CONFIG =
 {

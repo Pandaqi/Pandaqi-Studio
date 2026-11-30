@@ -1,5 +1,5 @@
 
-import { getSetting, seedRandom, shuffleAll, shuffle, rangeInteger, clamp, Bounds, getSettingDefault, rand } from "lib/pq-games";
+import { getSetting, seedRandom, shuffleAll, shuffle, rangeInteger, clamp, Bounds, getSettingDefault, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { createRandomSet } from "../shared/createRandomSet";
 import { CardData, ReqType, SETS, Type } from "../shared/dict";

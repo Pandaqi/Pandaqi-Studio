@@ -1,6 +1,6 @@
 
-import { Vector2, rangeInteger } from "lib/pq-games"
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook"
+import { Vector2, rangeInteger } from "@pandaqi/pq-game-material"
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook"
 import { CELLS } from "../shared/dict"
 
 class Cell

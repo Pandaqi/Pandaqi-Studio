@@ -1,7 +1,7 @@
 
 import { ActionType } from "./dict"
 import { tilePicker } from "../game/tilePicker"
-import { TextConfig, TextWeight, Vector2, CVal } from "lib/pq-games"
+import { TextConfig, TextWeight, Vector2, CVal } from "@pandaqi/pq-game-material"
 
 export const CONFIG = 
 {

@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, fillCanvas, rangeInteger, LayoutOperation, Vector2, strokeCanvas } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, rangeInteger, LayoutOperation, Vector2, strokeCanvas } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { TILE_TYPES, ASSETS } from "../shared/dict";
 

@@ -1,8 +1,8 @@
 
 import GameState from "./gameState";
 import CardThroneless from "../cardThroneless";
-import { getMaterialDataForRulebook, shuffle, fromArray, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { getMaterialDataForRulebook, shuffle, fromArray, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 
 export default async (sim:InteractiveExampleSimulator, CONFIG, PACKS) =>
 {

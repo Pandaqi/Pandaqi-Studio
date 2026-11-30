@@ -1,4 +1,4 @@
-import { Color } from "lib/pq-games"
+import { Color } from "@pandaqi/pq-game-material"
 
 
 export const KEEBBLE_LETTER_VALUES = 

@@ -1,6 +1,6 @@
 import Card from "../game/card";
 import { countFood, countNumber, countPoisoned, countProp, countType, countWithNumAbove, countWithNumBelow, getFrequencyStatsSorted, getHighestFrequency, getLowestFrequency, getNeighbors, getNumbers, getSequences, getTypes, getWithNumAbove, getWithNumBelow } from "./queries";
-import { rand } from "lib/pq-games";
+import { rand } from "@pandaqi/pq-game-material";
 
 export default class PowerChecker
 {

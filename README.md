@@ -32,8 +32,8 @@ This is by far my largest project. Hence, some sub projects have their own GitHu
 * [Pandaqi Blog](https://github.com/Pandaqi/Pandaqi-Blog) => my blog that mostly contains devlogs / diaries about these games
 * [Pandaqi Tutorials](https://github.com/Pandaqi/Pandaqi-Tutorials) => my huge tutorials website with free interactive courses on lots of things
 * I've written many custom libraries powering all of this, which are all open source and on my GitHub account. Examples:
-  * [PQ-Rulebook](https://github.com/Pandaqi/pq-rulebook) is our system for interactive, open source board game rulebooks.
-  * [PQ-Games](https://github.com/Pandaqi/pq-games) is our powerful system for generating board game material (cards, boards, etc) on the fly and exporting to high-resolution PDFs.
+  * [PQ-Rulebook](https://github.com/Pandaqi/pq-rulebook) is our system for interactive, open source board game rulebooks. Published as `@pandaqi/pq-rulebook`.
+  * [PQ-Game-Material](https://github.com/Pandaqi/pq-game-material) (formerly PQ-Games) is our powerful system for generating board game material (cards, boards, etc) on the fly and exporting to high-resolution PDFs. Published as `@pandaqi/pq-game-material`.
   * [PQ-Trivia](https://github.com/Pandaqi/pq-trivia) is our system for quickly creating (pub) quizzes on any topic, physical or digital, including images/audio/video.
   * [PQ-Words](https://github.com/Pandaqi/pq-words) is a useful list of common English words, tagged in useful ways, to use in word games/activities/language education.
   * [PQ-Bamboo](https://github.com/Pandaqi/pq-bamboo) is our own (simplified, beginner-friendly) coding language to learn programming right inside the browser.

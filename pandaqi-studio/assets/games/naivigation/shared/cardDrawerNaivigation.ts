@@ -1,6 +1,6 @@
 
 
-import { MaterialVisualizer, ResourceGroup, fillResourceGroup, rangeInteger, Vector2, Color, LayoutOperation, TintEffect, TextConfig, ResourceText, DropShadowEffect, StrokeAlign, ResourceShape, Rectangle, getRectangleCornersWithOffset, colorRotate, colorDarken, colorSaturate, rand } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, fillResourceGroup, rangeInteger, Vector2, Color, LayoutOperation, TintEffect, TextConfig, ResourceText, DropShadowEffect, StrokeAlign, ResourceShape, Rectangle, getRectangleCornersWithOffset, colorRotate, colorDarken, colorSaturate, rand } from "@pandaqi/pq-game-material";
 import { GPS_PENALTIES, GPS_REWARDS } from "./dict";
 import { CardType, GPS_ICONS } from "./dictShared";
 import MaterialNaivigation from "./materialNaivigation";

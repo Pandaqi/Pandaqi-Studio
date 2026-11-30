@@ -1,4 +1,4 @@
-import { SettingType, TextConfig, TextWeight, TextStyle, Vector2, Bounds, CVal } from "lib/pq-games"
+import { SettingType, TextConfig, TextWeight, TextStyle, Vector2, Bounds, CVal } from "@pandaqi/pq-game-material"
 import { cardPicker } from "../game/cardPicker"
 import { tilePicker } from "../game/tilePicker"
 import { tokenPicker } from "../game/tokenPicker"

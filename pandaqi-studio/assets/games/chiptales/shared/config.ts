@@ -1,4 +1,4 @@
-import { TextConfig, TextWeight } from "lib/pq-games";
+import { TextConfig, TextWeight } from "@pandaqi/pq-game-material";
 
 export const CONFIG = 
 {

@@ -1,9 +1,9 @@
 
-import { getSetting, rand } from "lib/pq-games";import Card from "./card"
+import { getSetting, rand } from "@pandaqi/pq-game-material";import Card from "./card"
 import { CONFIG } from "../shared/config"
 import ElementIcon from "./elementIcon"
 import { TypeStats } from "../shared/dict"
-import { shuffle, fromArray } from "lib/pq-games"
+import { shuffle, fromArray } from "@pandaqi/pq-game-material"
 
 export default class Pack
 {

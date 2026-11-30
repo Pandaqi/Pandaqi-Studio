@@ -1,5 +1,5 @@
 
-import { fromArray, MaterialVisualizer, Color, createContext, fillCanvas, ResourceGroup, ResourceShape, Rectangle, Vector2, LayoutOperation, TintEffect, TextConfig, getRectangleCornersWithOffset, ResourceText, GlowEffect, BlurEffect, getPositionsCenteredAround, colorDarken, rand } from "lib/pq-games";
+import { fromArray, MaterialVisualizer, Color, createContext, fillCanvas, ResourceGroup, ResourceShape, Rectangle, Vector2, LayoutOperation, TintEffect, TextConfig, getRectangleCornersWithOffset, ResourceText, GlowEffect, BlurEffect, getPositionsCenteredAround, colorDarken, rand } from "@pandaqi/pq-game-material";
 import { CARD_ACTIONS, CardType, ContractType, MISC, NUMBERS, TEMPLATES } from "../shared/dict";
 import Contract from "./contracts/contract";
 

@@ -27,7 +27,7 @@ while IFS= read -r file; do
         pandaqi-studio/themes/pandaqi/assets/games/*)
             print_project_for "${file#pandaqi-studio/themes/pandaqi/assets/games/}"
             ;;
-        pandaqi-studio/themes/*|pandaqi-studio/config.toml|pandaqi-studio/audit/*)
+        pandaqi-studio/themes/*|pandaqi-studio/config.toml|pandaqi-studio/audit/*|pandaqi-studio/package.json|pandaqi-studio/assets/lib/*)
             printf 'ALL\n'
             ;;
         *)

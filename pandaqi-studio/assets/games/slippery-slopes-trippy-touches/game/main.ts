@@ -4,7 +4,7 @@ import InstructionScreen from "./instructionScreen";
 import SlidersScreen from "./slidersScreen";
 import WordsScreen from "./wordsScreen";
 import GameState from "./gameState";
-import { getSetting, SettingType, SignalManager, loadSettings } from "lib/pq-games";
+import { getSetting, SettingType, SignalManager, loadSettings } from "@pandaqi/pq-game-material";
 
 const SETTINGS =
 {

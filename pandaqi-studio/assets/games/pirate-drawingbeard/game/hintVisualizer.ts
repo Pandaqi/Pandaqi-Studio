@@ -1,5 +1,5 @@
 
-import { getSetting, Vector2, MaterialVisualizer, rand } from "lib/pq-games";
+import { getSetting, Vector2, MaterialVisualizer, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import Map from "./map"
 

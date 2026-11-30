@@ -1,11 +1,11 @@
 import MaterialNaivigation from "games/naivigation/shared/materialNaivigation";
-import { loadRulebook } from "lib/pq-rulebook";
-import { ResourceLoader, rand } from "lib/pq-games";
+import { loadRulebook } from "@pandaqi/pq-rulebook";
+import { ResourceLoader, rand } from "@pandaqi/pq-game-material";
 import RandomNaivigationSetupGenerator from "games/naivigation/shared/randomNaivigationSetupGenerator";
 import RandomNaivigationTurnGenerator from "games/naivigation/shared/randomNaivigationTurnGenerator";
 import { cardPicker, tilePicker } from "../game/generators";
 import { CONFIG } from "../shared/config";
-import { MaterialVisualizer, Vector2 } from "lib/pq-games";
+import { MaterialVisualizer, Vector2 } from "@pandaqi/pq-game-material";
 
 // a rulebook page never calls loadGame, so nothing has created the resource loader the visualizer reads
 const resLoader = new ResourceLoader({ base: CONFIG._resources.base });

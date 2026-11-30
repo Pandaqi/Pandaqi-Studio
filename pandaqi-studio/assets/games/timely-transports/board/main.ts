@@ -1,5 +1,5 @@
 import { CONFIG } from "../shared/config";
-import { SettingType, loadGame } from "lib/pq-games";
+import { SettingType, loadGame } from "@pandaqi/pq-game-material";
 
 const SETTINGS = 
 {

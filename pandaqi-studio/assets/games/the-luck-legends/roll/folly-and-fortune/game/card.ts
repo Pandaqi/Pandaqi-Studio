@@ -1,5 +1,5 @@
 
-import { fromArray, MaterialVisualizer, DropShadowEffect, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TextConfig, ResourceText, StrokeAlign, rand } from "lib/pq-games";
+import { fromArray, MaterialVisualizer, DropShadowEffect, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TextConfig, ResourceText, StrokeAlign, rand } from "@pandaqi/pq-game-material";
 import { ACTIONS, ACTION_PREFIXES, ACTION_REPLACEMENTS, ActionType, MISC, NUMBERS_WRITTEN } from "../shared/dict";
 
 

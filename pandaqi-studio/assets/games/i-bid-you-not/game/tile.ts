@@ -1,4 +1,4 @@
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, fillResourceGroup, LayoutOperation, ResourceShape, Rectangle, Vector2, TextConfig, ResourceText, fromArray, Bounds, shuffle, getRectangleCornersWithOffset, TintEffect, StrokeAlign } from "lib/pq-games"
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, fillResourceGroup, LayoutOperation, ResourceShape, Rectangle, Vector2, TextConfig, ResourceText, fromArray, Bounds, shuffle, getRectangleCornersWithOffset, TintEffect, StrokeAlign } from "@pandaqi/pq-game-material"
 import { TYPES, COLORS, MISC } from "../shared/dict"
 
 

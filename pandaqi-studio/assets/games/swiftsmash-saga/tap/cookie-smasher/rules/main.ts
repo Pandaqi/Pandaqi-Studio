@@ -1,5 +1,5 @@
-import { getMaterialDataForRulebook, shuffle, rangeInteger, SettingType } from "lib/pq-games";
-import { InteractiveExampleSimulator, loadRulebook, SettingType as SettingTypeRulebook } from "lib/pq-rulebook";
+import { getMaterialDataForRulebook, shuffle, rangeInteger, SettingType } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator, loadRulebook, SettingType as SettingTypeRulebook } from "@pandaqi/pq-rulebook";
 import Card from "../game/card";
 import { CONFIG } from "../shared/config";
 import Round from "./round";

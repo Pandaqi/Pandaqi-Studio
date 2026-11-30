@@ -1,4 +1,4 @@
-import { MapperPreset, SettingType, Vector2 } from "lib/pq-games";
+import { MapperPreset, SettingType, Vector2 } from "@pandaqi/pq-game-material";
 import { dominoPicker } from "./dominoPicker";
 
 export const CONFIG =

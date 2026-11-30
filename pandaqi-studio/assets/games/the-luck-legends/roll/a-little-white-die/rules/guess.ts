@@ -1,5 +1,5 @@
 
-import { fromArray, rand } from "lib/pq-games";
+import { fromArray, rand } from "@pandaqi/pq-game-material";
 import Hand from "./hand";
 
 export default class Guess

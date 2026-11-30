@@ -1,7 +1,7 @@
 {{ $url := .RelPermalink }}
 {{ $url_prefixed := printf "games%s" $url }}
 
-<!--- Shared framework code (pq-games, pq-rulebook) is built ONCE for the whole site and emitted before the
+<!--- Shared framework code (pq-game-material, pq-rulebook) is built ONCE for the whole site and emitted before the
       page bundle. Page bundles therefore only reference it instead of carrying their own ~800 KB copy. --->
 {{ $shims := partial "func/js-shims.html" . }}
 

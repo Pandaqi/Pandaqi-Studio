@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, TextConfig, ResourceText, LayoutOperation, Vector2, Color, DropShadowEffect, StrokeAlign, TintEffect, Bounds, colorDarken, rand } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, TextConfig, ResourceText, LayoutOperation, Vector2, Color, DropShadowEffect, StrokeAlign, TintEffect, Bounds, colorDarken, rand } from "@pandaqi/pq-game-material";
 import { DICE_ARRANGEMENTS, DICE_POSITIONS, MISC, POWER_CARDS, WILDCARD_DATA } from "../shared/dict";
 
 export default class Card

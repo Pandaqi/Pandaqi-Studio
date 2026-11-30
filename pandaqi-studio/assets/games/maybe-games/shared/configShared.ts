@@ -1,4 +1,4 @@
-import { TextConfig, TextWeight, TextStyle, Vector2, Bounds } from "lib/pq-games";
+import { TextConfig, TextWeight, TextStyle, Vector2, Bounds } from "@pandaqi/pq-game-material";
 
 export const CONFIG_SHARED =
 {

@@ -1,4 +1,4 @@
-import { getSetting, MaterialVisualizer, createContext, Color, Vector2, ResourceGroup, LayoutOperation, TintEffect, Rectangle, ResourceShape, Line, ResourceText, TextConfig, rand } from "lib/pq-games";
+import { getSetting, MaterialVisualizer, createContext, Color, Vector2, ResourceGroup, LayoutOperation, TintEffect, Rectangle, ResourceShape, Line, ResourceText, TextConfig, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "./config";
 import { CELLS, DOMINO_COLORS, LETTERS } from "./dict";
 import DominoPart from "./dominoPart";

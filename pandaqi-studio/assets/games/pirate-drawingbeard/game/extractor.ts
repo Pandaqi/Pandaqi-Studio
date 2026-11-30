@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, PageOrientation, PdfBuilder } from "lib/pq-games";
+import { MaterialVisualizer, PageOrientation, PdfBuilder } from "@pandaqi/pq-game-material";
 import HintVisualizer from "./hintVisualizer";
 import Hints from "./hints";
 import JSZip from "./jszip.min.js";

@@ -1,7 +1,7 @@
 
 import { ContractType } from "./dict"
 import { cardPicker } from "../game/cardPicker"
-import { SettingType, Vector2, MapperPreset, CVal } from "lib/pq-games"
+import { SettingType, Vector2, MapperPreset, CVal } from "@pandaqi/pq-game-material"
 
 export const CONFIG = 
 {

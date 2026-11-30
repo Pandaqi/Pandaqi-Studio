@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, Vector2, DropShadowEffect, ResourceImage, createContext, LayoutOperation, TintEffect, convertCanvasToImageMultiple, ResourceGroup, shuffle, fillCanvas, TextConfig, fromArray, ResourceText, rangeInteger, range, TextAlign, StrokeAlign } from "lib/pq-games";
+import { MaterialVisualizer, Vector2, DropShadowEffect, ResourceImage, createContext, LayoutOperation, TintEffect, convertCanvasToImageMultiple, ResourceGroup, shuffle, fillCanvas, TextConfig, fromArray, ResourceText, rangeInteger, range, TextAlign, StrokeAlign } from "@pandaqi/pq-game-material";
 import { COLORS, MISC } from "../shared/dict";
 
 

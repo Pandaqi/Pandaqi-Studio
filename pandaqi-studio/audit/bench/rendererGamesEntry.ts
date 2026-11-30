@@ -20,8 +20,8 @@
 import {
     MaterialVisualizer, RendererPandaqi, ResourceLoader,
     addConfigFromLocalStorage, createGridMapperFromConfig, ensureConfigProperties, setSeed,
-} from "lib/pq-games";
-import { RendererPixi } from "lib/pq-games/renderers/pixi/rendererPixi";
+} from "@pandaqi/pq-game-material";
+import { RendererPixi } from "@pandaqi/pq-game-material/renderers/pixi/rendererPixi";
 import { RendererPandaqi as RendererPandaqiLegacy } from "./legacyRendererPandaqi";
 
 // Games are imported statically: Bun.build cannot resolve a dynamic specifier, and the bench only

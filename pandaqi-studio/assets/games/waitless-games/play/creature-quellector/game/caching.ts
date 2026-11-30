@@ -1,5 +1,5 @@
 
-import { getSetting, MaterialVisualizer, ResourceImage, LayoutOperation, createContext, fillCanvas, convertCanvasToImageMultiple, Vector2, Line, ResourceShape, Path, Bounds, takeBitesOutOfPath } from "lib/pq-games";
+import { getSetting, MaterialVisualizer, ResourceImage, LayoutOperation, createContext, fillCanvas, convertCanvasToImageMultiple, Vector2, Line, ResourceShape, Path, Bounds, takeBitesOutOfPath } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CATEGORIES, ELEMENTS } from "../shared/dict";
 

@@ -1,6 +1,6 @@
 
-import { Vector2, rangeInteger, createContext, convertCanvasToImage, getMaterialDataForRulebook, shuffle, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook";
+import { Vector2, rangeInteger, createContext, convertCanvasToImage, getMaterialDataForRulebook, shuffle, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
 import Tile from "../game/tile";
 import { CONFIG } from "../shared/config";
 import { TILES, TileData } from "../shared/dict";

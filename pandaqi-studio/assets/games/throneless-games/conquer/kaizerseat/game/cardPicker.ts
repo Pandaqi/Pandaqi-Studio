@@ -4,7 +4,7 @@ import { PACKS, SEAT_CARDS, SETS, THRONE_CARDS } from "../shared/dict";
 import CardThroneless from "games/throneless-games/shared/cardThroneless";
 import cacheDefaultData from "games/throneless-games/shared/cacheDefaultData";
 import { CardType } from "games/throneless-games/shared/dictShared";
-import { getSetting } from "lib/pq-games";
+import { getSetting } from "@pandaqi/pq-game-material";
 
 export const cardPicker = () : CardThroneless[] => 
 {

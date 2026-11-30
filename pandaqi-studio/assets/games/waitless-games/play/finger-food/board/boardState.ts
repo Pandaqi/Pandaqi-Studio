@@ -4,7 +4,7 @@ import { CONFIG } from "../shared/config"
 import RecipeBook from "./recipeBook";
 import { NB_OFFSETS } from "../shared/dict"
 import Type from "./type";
-import { Vector2, shuffle, getSetting } from "lib/pq-games";
+import { Vector2, shuffle, getSetting } from "@pandaqi/pq-game-material";
 
 export default class BoardState
 {

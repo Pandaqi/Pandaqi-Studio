@@ -2,7 +2,7 @@
 import { CONFIG } from "../shared/config";
 import Tile from "./tile";
 import { SPECIAL_ACTIONS } from "../shared/dict";
-import { getSetting, shuffle, fromArray, getAllPossibleCombinations, rangeInteger } from "lib/pq-games";
+import { getSetting, shuffle, fromArray, getAllPossibleCombinations, rangeInteger } from "@pandaqi/pq-game-material";
 
 export const tilePicker = () : Tile[] => 
 {

@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";import Option from "./option"
+import { rand } from "@pandaqi/pq-game-material";import Option from "./option"
 import { OPTIONS } from "./dict"
 import { CONFIG } from "./config"
 

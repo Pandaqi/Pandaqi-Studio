@@ -1,4 +1,4 @@
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, DropShadowEffect, LayoutOperation, Vector2, TintEffect, TextConfig, ResourceText, ResourceShape, Circle, StrokeAlign } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, DropShadowEffect, LayoutOperation, Vector2, TintEffect, TextConfig, ResourceText, ResourceShape, Circle, StrokeAlign } from "@pandaqi/pq-game-material";
 import { ACTIONS, ActionSpecific, COLORS, ColorType, MISC, TYPES, TileType } from "../shared/dict";
 
 export default class Tile

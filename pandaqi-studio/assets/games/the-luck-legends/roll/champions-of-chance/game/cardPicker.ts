@@ -2,7 +2,7 @@
 import { CONFIG } from "../shared/config";
 import Card from "./card";
 import { SPECIAL_CARDS } from "../shared/dict";
-import { getSetting, Bounds, shuffle } from "lib/pq-games";
+import { getSetting, Bounds, shuffle } from "@pandaqi/pq-game-material";
 
 export const cardPicker = () : Card[] =>
 {

@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, ResourceGroup, LayoutOperation, Vector2 } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, LayoutOperation, Vector2 } from "@pandaqi/pq-game-material";
 import MaterialEaster from "./materialEaster";
 
 // extremely simple, just the one egg sprite

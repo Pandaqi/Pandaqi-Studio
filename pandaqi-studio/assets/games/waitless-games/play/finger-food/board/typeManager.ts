@@ -1,5 +1,5 @@
 
-import { rangeInteger, getWeighted, shuffle, range, distributeDiscrete, getSetting } from "lib/pq-games";
+import { rangeInteger, getWeighted, shuffle, range, distributeDiscrete, getSetting } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { INGREDIENTS, MACHINES, MAIN_TYPES } from "../shared/dict";
 import Type from "./type";

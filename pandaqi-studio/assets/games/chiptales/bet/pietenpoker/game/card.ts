@@ -1,4 +1,4 @@
-import { MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, TintEffect, TextConfig, TextAlign, ResourceText, Vector2, StrokeAlign, ResourceShape, Circle, rand } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, fillResourceGroup, LayoutOperation, TintEffect, TextConfig, TextAlign, ResourceText, Vector2, StrokeAlign, ResourceShape, Circle, rand } from "@pandaqi/pq-game-material";
 import { CardType, ColorType, MISC, ACTIEPIETEN, CARD_TEMPLATES, POSITION_INDICES, ICON_POSITIONS } from "../shared/dict";
 
 export default class Card

@@ -1,5 +1,5 @@
 
-import { ResourceLoader, MaterialVisualizer, loadSettings, createRenderer } from "lib/pq-games";
+import { ResourceLoader, MaterialVisualizer, loadSettings, createRenderer } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import BoardGeneration from "./generation";
 

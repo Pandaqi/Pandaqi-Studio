@@ -1,7 +1,7 @@
 
 import cardDrawerNaivigation from "games/naivigation/shared/cardDrawerNaivigation";
 import MaterialNaivigation from "games/naivigation/shared/materialNaivigation";
-import { MaterialVisualizer, ResourceGroup, TextConfig, ResourceText, LayoutOperation, Vector2 } from "lib/pq-games";
+import { MaterialVisualizer, ResourceGroup, TextConfig, ResourceText, LayoutOperation, Vector2 } from "@pandaqi/pq-game-material";
 import { GAME_DATA, MATERIAL, MISC, PASSENGER_BONUSES, PASSENGER_CURSES } from "../shared/dict";
 import { CardType, PASSENGERS, TileType } from "games/naivigation/shared/dictShared";
 

@@ -5,7 +5,7 @@ import { MATERIAL } from "../shared/dict";
 import Card from "./card";
 import Tile from "./tile";
 import MaterialNaivigation from "games/naivigation/shared/materialNaivigation";
-import { shuffle } from "lib/pq-games";
+import { shuffle } from "@pandaqi/pq-game-material";
 
 const cardCustomCallback = (key, data) =>
 {

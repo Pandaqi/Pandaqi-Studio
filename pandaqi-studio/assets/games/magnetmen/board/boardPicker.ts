@@ -4,7 +4,7 @@ import { SETS } from "../shared/dict";
 import BoardState from "./boardState";
 import Cell from "./cell";
 import BoardDraw from "./boardDraw";
-import { Vector2, BalancedDictionaryPicker, shuffle, getSetting } from "lib/pq-games";
+import { Vector2, BalancedDictionaryPicker, shuffle, getSetting } from "@pandaqi/pq-game-material";
 
 export const boardPicker = () =>
 {

@@ -1,7 +1,7 @@
 
 import { PathType } from "./dict"
 import { dominoPicker } from "../game/dominoPicker"
-import { SettingType, TextConfig, TextWeight, TextStyle, Vector2, MapperPreset, Color, Bounds, CVal } from "lib/pq-games"
+import { SettingType, TextConfig, TextWeight, TextStyle, Vector2, MapperPreset, Color, Bounds, CVal } from "@pandaqi/pq-game-material"
 
 export const CONFIG = 
 {

@@ -67,19 +67,8 @@ const buildBundle = async () =>
     rmSync(siteDir, { recursive: true, force: true });
     mkdirSync(siteDir, { recursive: true });
 
-    const libDir = join(studioDir, "assets", "lib", "pq-games");
-    const pqGamesAlias = {
-        name: "pq-games-alias",
-        setup(build:any)
-        {
-            build.onResolve({ filter: /^lib\/pq-games($|\/)/ }, (args:any) =>
-            {
-                const sub = args.path.slice("lib/pq-games".length).replace(/^\//, "");
-                if(!sub) { return { path: join(libDir, "index.ts") }; }
-                return { path: join(libDir, sub.endsWith(".ts") ? sub : `${sub}.ts`) };
-            });
-        },
-    };
+    // `@pandaqi/pq-game-material` is a normal dependency now, so Bun resolves it from
+    // pandaqi-studio/node_modules; the old source-folder alias is gone.
 
     const result = await Bun.build({
         entrypoints: [join(auditDir, "bench", "rendererGamesEntry.ts")],
@@ -89,7 +78,6 @@ const buildBundle = async () =>
         format: "iife",
         minify: false,
         sourcemap: "none",
-        plugins: [pqGamesAlias],
     });
 
     if(!result.success)
@@ -101,7 +89,7 @@ const buildBundle = async () =>
 
     writeFileSync(join(siteDir, "index.html"), `<!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><link rel="icon" href="data:,"><title>pq-games — multi-game renderer bench</title></head>
+<head><meta charset="utf-8"><link rel="icon" href="data:,"><title>pq-game-material — multi-game renderer bench</title></head>
 <body><p>Measuring renderers…</p><script src="./bench.js"></script></body>
 </html>
 `, "utf8");
@@ -115,8 +103,8 @@ const buildBundle = async () =>
     }
 
     // RendererPixi fetches Pixi at runtime (the site does not bundle it)
-    const pixiFrom = join(studioDir, "assets", "lib", "pq-games", "renderers", "pixi");
-    const pixiTo = join(siteDir, "lib", "pq-games", "renderers", "pixi");
+    const pixiFrom = join(studioDir, "node_modules", "@pandaqi", "pq-game-material", "dist", "renderers", "pixi");
+    const pixiTo = join(siteDir, "lib", "pq-game-material", "renderers", "pixi");
     mkdirSync(pixiTo, { recursive: true });
     for(const file of ["pixi.mjs", "pixi-filters.mjs"]) {
         cpSync(join(pixiFrom, file), join(pixiTo, file));

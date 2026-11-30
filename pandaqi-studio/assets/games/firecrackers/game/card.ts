@@ -1,4 +1,4 @@
-import { Vector2, Path, createContext, fillCanvas, TextConfig, LayoutOperation, StrokeAlign, ResourceText, strokeCanvas, clamp, MaterialVisualizer, ResourceGroup, TextAlign, ResourceShape, Color, TextWeight, getPositionsCenteredAround, DropShadowEffect, getRectangleCornersWithOffset, Star, fromArray, rangeInteger, Rectangle, ColorLike, colorDarken } from "lib/pq-games";
+import { Vector2, Path, createContext, fillCanvas, TextConfig, LayoutOperation, StrokeAlign, ResourceText, strokeCanvas, clamp, MaterialVisualizer, ResourceGroup, TextAlign, ResourceShape, Color, TextWeight, getPositionsCenteredAround, DropShadowEffect, getRectangleCornersWithOffset, Star, fromArray, rangeInteger, Rectangle, ColorLike, colorDarken } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CardMainType, CardType, PACKS, ACTIONS, SCORING_RULES, MISC } from "../shared/dict";
 

@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, BalancedFrequencyPickerWithMargin, getWeighted } from "lib/pq-games";
+import { getSetting, shuffle, BalancedFrequencyPickerWithMargin, getWeighted } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ACTIONS, ACTIONS_CONDITIONAL, CONDITIONS, GATES, GEMSTONES, TileType, WaterFlow } from "../shared/dict";
 import Tile from "./tile";

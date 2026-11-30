@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, InvertEffect, ResourceShape, Rectangle, Vector2, DropShadowEffect, TextConfig, ResourceText, StrokeAlign, getPositionsCenteredAround, Circle } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, InvertEffect, ResourceShape, Rectangle, Vector2, DropShadowEffect, TextConfig, ResourceText, StrokeAlign, getPositionsCenteredAround, Circle } from "@pandaqi/pq-game-material";
 import { AnimalType, DAWN_ACTIONS, MISC, MOVES, ROOSTER_CHANGES, TEMPLATES } from "../shared/dict";
 
 export default class Card

@@ -2,7 +2,7 @@ import Hints from "./hints"
 import { TILE_DICT, DISCRETE_LISTS, BEARING_CONDITIONS, FIXED_MAP_TILES } from "./dict"
 import Cell from "./cell";
 import { CONFIG } from "../shared/config";
-import { getSetting, Vector2, rand } from "lib/pq-games";
+import { getSetting, Vector2, rand } from "@pandaqi/pq-game-material";
 
 class MapClass
 {

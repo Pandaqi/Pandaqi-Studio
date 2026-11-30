@@ -1,5 +1,5 @@
 import { EGGS_SHARED, TileDataDict } from "games/easter-eggventures/shared/dictShared";
-import { Vector2, Bounds } from "lib/pq-games";
+import { Vector2, Bounds } from "@pandaqi/pq-game-material";
 
 export enum TileType
 {

@@ -1,5 +1,5 @@
-import { fromArray, shuffle, ResourceGroup, ResourceImage, LayoutOperation, Vector2, ResourceText, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator } from "lib/pq-rulebook";
+import { fromArray, shuffle, ResourceGroup, ResourceImage, LayoutOperation, Vector2, ResourceText, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
 import CardThroneless from "../cardThroneless";
 
 

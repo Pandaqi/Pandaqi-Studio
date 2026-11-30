@@ -1,5 +1,5 @@
 
-import { getSetting, MaterialVisualizer, ResourceGroup, Color, Vector2, ResourceShape, Rectangle, LayoutOperation, DropShadowEffect, TextConfig, ResourceText, StrokeAlign, TextStyle, colorRandomize, drawBlurryRectangle, rand } from "lib/pq-games";
+import { getSetting, MaterialVisualizer, ResourceGroup, Color, Vector2, ResourceShape, Rectangle, LayoutOperation, DropShadowEffect, TextConfig, ResourceText, StrokeAlign, TextStyle, colorRandomize, drawBlurryRectangle, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { COASTER_PARTS, ITEMS, ItemType, MISC, PATHS, PATHS_ORDER, PathType } from "../shared/dict";
 

@@ -1,3 +1,3 @@
-import { loadRulebook } from "./pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook";
 
 loadRulebook();

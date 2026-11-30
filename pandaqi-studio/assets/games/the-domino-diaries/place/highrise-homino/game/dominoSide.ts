@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, MaterialVisualizer, ResourceGroup, LayoutOperation, Vector2, DropShadowEffect, TextConfig, TextStyle, ResourceText, getPositionsCenteredAround, drawBlurryRectangle, rand } from "lib/pq-games";
+import { getSetting, shuffle, MaterialVisualizer, ResourceGroup, LayoutOperation, Vector2, DropShadowEffect, TextConfig, TextStyle, ResourceText, getPositionsCenteredAround, drawBlurryRectangle, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { FloorType, GeneralData, ItemType, MISC, OBJECTS, TENANTS } from "../shared/dict";
 import TenantWish from "./tenantWish";

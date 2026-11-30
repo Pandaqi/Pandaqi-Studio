@@ -1,4 +1,4 @@
-import { fromArray, MaterialVisualizer, createContext, fillCanvas, ResourceGroup, Vector2, LayoutOperation, TextConfig, ResourceText, StrokeAlign, rand } from "lib/pq-games";
+import { fromArray, MaterialVisualizer, createContext, fillCanvas, ResourceGroup, Vector2, LayoutOperation, TextConfig, ResourceText, StrokeAlign, rand } from "@pandaqi/pq-game-material";
 import { CHALLENGES, ChallengeType, DYNAMIC_REPLACEMENTS, DominoType, EVENTS, EventVibe, MISC } from "../shared/dict";
 import DominoSide from "./dominoSide";
 

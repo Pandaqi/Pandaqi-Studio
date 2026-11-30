@@ -1,4 +1,4 @@
-import { MaterialVisualizer, createContext, ResourceGroup, fillCanvas, Vector2, LayoutOperation } from "lib/pq-games";
+import { MaterialVisualizer, createContext, ResourceGroup, fillCanvas, Vector2, LayoutOperation } from "@pandaqi/pq-game-material";
 import { TokenType, TOKEN_TYPES } from "../shared/dict";
 
 export default class Token

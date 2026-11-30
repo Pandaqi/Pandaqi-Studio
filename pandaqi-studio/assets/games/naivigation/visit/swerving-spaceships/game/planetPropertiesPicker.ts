@@ -2,7 +2,7 @@ import { PLANET_PROPERTIES, PlanetProperty } from "../shared/dict";
 import Card from "./card";
 import { CardType } from "games/naivigation/shared/dictShared";
 import { CONFIG } from "../shared/config";
-import { getSetting, shuffle } from "lib/pq-games";
+import { getSetting, shuffle } from "@pandaqi/pq-game-material";
 
 export const planetPropertiesPicker = () : Card[] =>
 {

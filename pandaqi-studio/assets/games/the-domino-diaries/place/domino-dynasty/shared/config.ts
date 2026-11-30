@@ -1,5 +1,5 @@
 
-import { SettingType, TextConfig, TextWeight, TextStyle, Vector2, MapperPreset, CVal } from "lib/pq-games"
+import { SettingType, TextConfig, TextWeight, TextStyle, Vector2, MapperPreset, CVal } from "@pandaqi/pq-game-material"
 import { dominoPicker } from "../game/dominoPicker"
 
 export const CONFIG = 

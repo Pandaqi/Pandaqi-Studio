@@ -1,4 +1,4 @@
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, getRectangleCornersWithOffset, TextConfig, ResourceText, Vector2, DropShadowEffect, StrokeAlign, ResourceShape, Circle, getPositionsCenteredAround, rand } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, getRectangleCornersWithOffset, TextConfig, ResourceText, Vector2, DropShadowEffect, StrokeAlign, ResourceShape, Circle, getPositionsCenteredAround, rand } from "@pandaqi/pq-game-material";
 import { TEMPLATES, SPECIAL_CARDS } from "../shared/dict";
 
 const NUMBERS_WRITTEN = ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen", "Twenty"];

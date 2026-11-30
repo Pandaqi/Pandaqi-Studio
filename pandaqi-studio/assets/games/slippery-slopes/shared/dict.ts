@@ -1,4 +1,4 @@
-import { Circle, Rectangle, Polygon, Star, LShape } from "lib/pq-games"
+import { Circle, Rectangle, Polygon, Star, LShape } from "@pandaqi/pq-game-material"
 
 
 interface ActionData

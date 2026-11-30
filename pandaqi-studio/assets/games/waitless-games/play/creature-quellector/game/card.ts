@@ -1,10 +1,10 @@
 
-import { rand } from "lib/pq-games";
+import { rand } from "@pandaqi/pq-game-material";
 import { CATEGORIES, ELEMENTS } from "../shared/dict"
 import { CONFIG } from "../shared/config"
 import ElementIcon from "./elementIcon"
 import { cacheVisualizerData } from "./caching"
-import { Vector2, MaterialVisualizer, createContext, rangeInteger, DropShadowEffect, fromArray, ResourceImage, fillCanvas, LayoutOperation, GrayScaleEffect, getPositionsCenteredAround, ResourceShape, Rectangle, TextConfig, ResourceText, Path, LayoutEffect } from "lib/pq-games"
+import { Vector2, MaterialVisualizer, createContext, rangeInteger, DropShadowEffect, fromArray, ResourceImage, fillCanvas, LayoutOperation, GrayScaleEffect, getPositionsCenteredAround, ResourceShape, Rectangle, TextConfig, ResourceText, Path, LayoutEffect } from "@pandaqi/pq-game-material"
 
 export default class Card 
 {

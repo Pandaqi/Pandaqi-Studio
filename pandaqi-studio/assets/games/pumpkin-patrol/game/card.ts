@@ -1,4 +1,4 @@
-import { MaterialVisualizer, createContext, Vector2, LayoutOperation, convertCanvasToImage, ResourceImage, fillCanvas, ResourceGradient, ColorStop, Color, DropShadowEffect, TextConfig, TextAlign, ResourceText, ResourceShape, Rectangle, getPositionsCenteredAround, TintEffect, Path, movePath, Line, strokeCanvas, colorDarken, getSettingDefault, GradientType } from "lib/pq-games";
+import { MaterialVisualizer, createContext, Vector2, LayoutOperation, convertCanvasToImage, ResourceImage, fillCanvas, ResourceGradient, ColorStop, Color, DropShadowEffect, TextConfig, TextAlign, ResourceText, ResourceShape, Rectangle, getPositionsCenteredAround, TintEffect, Path, movePath, Line, strokeCanvas, colorDarken, getSettingDefault, GradientType } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { COLORS, MISC, Type } from "../shared/dict";
 import RequirementData from "./requirementData";

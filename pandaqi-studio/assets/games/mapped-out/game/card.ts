@@ -1,5 +1,5 @@
 
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TextConfig, ResourceText, fromArray, TextStyle, shuffle, DropShadowEffect, getRectangleCornersWithOffset, StrokeAlign, rand } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, Vector2, TextConfig, ResourceText, fromArray, TextStyle, shuffle, DropShadowEffect, getRectangleCornersWithOffset, StrokeAlign, rand } from "@pandaqi/pq-game-material";
 import { CardMovement, CardType, FishType, MAP_SPECIAL, MISC, MOVEMENT_CARDS, MOVEMENT_SPECIAL, TILE_ACTIONS, TileAction } from "../shared/dict";
 
 export default class Card

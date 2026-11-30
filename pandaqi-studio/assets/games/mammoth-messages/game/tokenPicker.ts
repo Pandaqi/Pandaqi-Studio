@@ -1,5 +1,5 @@
 
-import { getSetting, initNumberRange, rand } from "lib/pq-games";
+import { getSetting, initNumberRange, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { COLORS } from "../shared/dict";
 import Token from "./token";

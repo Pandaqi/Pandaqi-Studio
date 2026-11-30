@@ -1,5 +1,5 @@
 
-import { getSetting, toTextDrawerImageStrings, shuffle } from "lib/pq-games";
+import { getSetting, toTextDrawerImageStrings, shuffle } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CONTRACTS, CardType, DYNAMIC_OPTIONS, NUMBERS, SPECIAL_CARDS, SUITS } from "../shared/dict";
 import Card from "./card";

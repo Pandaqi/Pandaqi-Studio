@@ -5,7 +5,7 @@ import Card from "./card";
 import Tile from "./tile";
 import { CardType, TerrainType, TileType } from "games/naivigation/shared/dictShared";
 import MaterialNaivigation from "games/naivigation/shared/materialNaivigation";
-import { shuffle, fromArray, getSetting, rand } from "lib/pq-games";
+import { shuffle, fromArray, getSetting, rand } from "@pandaqi/pq-game-material";
 
 // special card types that need some modification
 const cardCustomCallback = (key, data) =>

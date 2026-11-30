@@ -1,7 +1,7 @@
 
 import { SUITS } from "./dict"
 import { cardPicker } from "../game/cardPicker"
-import { SettingType, TextConfig, TextStyle, TextWeight, Vector2, Bounds, MapperPreset, CVal } from "lib/pq-games"
+import { SettingType, TextConfig, TextStyle, TextWeight, Vector2, Bounds, MapperPreset, CVal } from "@pandaqi/pq-game-material"
 
 export const CONFIG = 
 {

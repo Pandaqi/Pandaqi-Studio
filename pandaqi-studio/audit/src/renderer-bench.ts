@@ -51,21 +51,8 @@ const buildBundle = async () =>
     rmSync(siteDir, { recursive: true, force: true });
     mkdirSync(siteDir, { recursive: true });
 
-    // The games import the library as "lib/pq-games" (the site's assets/ baseUrl). Bun.build has
-    // no tsconfig paths here, so resolve that prefix to assets/lib/pq-games ourselves.
-    const libDir = join(studioDir, "assets", "lib", "pq-games");
-    const pqGamesAlias = {
-        name: "pq-games-alias",
-        setup(build:any)
-        {
-            build.onResolve({ filter: /^lib\/pq-games($|\/)/ }, (args:any) =>
-            {
-                const sub = args.path.slice("lib/pq-games".length).replace(/^\//, "");
-                if(!sub) { return { path: join(libDir, "index.ts") }; }
-                return { path: join(libDir, sub.endsWith(".ts") ? sub : `${sub}.ts`) };
-            });
-        },
-    };
+    // `@pandaqi/pq-game-material` is a normal dependency now, so Bun resolves it from
+    // pandaqi-studio/node_modules; the old source-folder alias is gone.
 
     const result = await Bun.build({
         entrypoints: [join(auditDir, "bench", "rendererBenchEntry.ts")],
@@ -75,7 +62,6 @@ const buildBundle = async () =>
         format: "iife",
         minify: false,
         sourcemap: "none",
-        plugins: [pqGamesAlias],
     });
 
     if(!result.success)
@@ -98,9 +84,9 @@ const buildBundle = async () =>
     cpSync(assetsFrom, join(siteDir, "one-pizza-the-puzzle", "assets"), { recursive: true });
 
     // RendererPixi fetches Pixi at runtime (the site does not bundle it), so the harness has to serve
-    // the same two modules the real site publishes under /lib/pq-games/renderers/pixi/.
-    const pixiFrom = join(studioDir, "assets", "lib", "pq-games", "renderers", "pixi");
-    const pixiTo = join(siteDir, "lib", "pq-games", "renderers", "pixi");
+    // the same two modules the real site publishes under /lib/pq-game-material/renderers/pixi/.
+    const pixiFrom = join(studioDir, "node_modules", "@pandaqi", "pq-game-material", "dist", "renderers", "pixi");
+    const pixiTo = join(siteDir, "lib", "pq-game-material", "renderers", "pixi");
     mkdirSync(pixiTo, { recursive: true });
     for(const file of ["pixi.mjs", "pixi-filters.mjs"]) {
         cpSync(join(pixiFrom, file), join(pixiTo, file));
@@ -266,7 +252,7 @@ Measured by \`bun run renderer-bench\` (${generatedAt}). This file is regenerate
 
 - **Game:** One Pizza The Puzzle, the \`board\` material generator (one A4 board per draw)
 - **Renderer A:** \`RendererPixi\` (what the game ships with today)
-- **Renderer B:** \`RendererPandaqi\` (the canvas renderer, the pq-games default)
+- **Renderer B:** \`RendererPandaqi\` (the canvas renderer, the pq-game-material default)
 - **Setup:** ${info?.itemSize ? `${info.itemSize.x}×${info.itemSize.y} px board` : "unknown size"}, seed \`${SEED}\`, same resources and settings
 - **Runs:** ${REPS} draws per round × ${ROUNDS} round(s), one discarded warm-up per renderer, order alternated per round
 - **Machine/browser:** this workstation, ${HEADED ? "headed" : "headless"} Chrome, Bun ${Bun.version}

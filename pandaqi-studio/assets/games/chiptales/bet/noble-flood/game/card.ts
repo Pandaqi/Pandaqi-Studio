@@ -1,4 +1,4 @@
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, fillResourceGroup, LayoutOperation, TextConfig, ResourceText, Vector2, LayoutEffect, DropShadowEffect, TextStyle, Rectangle, BlurEffect, ResourceShape } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, fillResourceGroup, LayoutOperation, TextConfig, ResourceText, Vector2, LayoutEffect, DropShadowEffect, TextStyle, Rectangle, BlurEffect, ResourceShape } from "@pandaqi/pq-game-material";
 import { CardType, NUMBERS_AS_STRINGS, CONTRACTS, CARD_TEMPLATES, SUITS, ICON_ARRANGEMENTS, SPECIAL_CARDS, MISC, DYNAMIC_OPTIONS } from "../shared/dict";
 import drawDynamicContract from "./drawDynamicContract";
 

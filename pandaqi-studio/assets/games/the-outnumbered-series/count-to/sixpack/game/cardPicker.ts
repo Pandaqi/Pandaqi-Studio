@@ -3,7 +3,7 @@ import { CONFIG } from "../shared/config";
 import { PACKS } from "../shared/dict";
 import Pack from "./pack";
 import Card from "./card";
-import { getSetting, shuffle, rangeInteger } from "lib/pq-games";
+import { getSetting, shuffle, rangeInteger } from "@pandaqi/pq-game-material";
 
 export const cardPicker = () : Card[] =>
 {

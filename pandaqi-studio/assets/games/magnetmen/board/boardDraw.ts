@@ -1,5 +1,5 @@
 
-import { Vector2, MaterialVisualizer, ResourceGroup, fillResourceGroup, getPositionsCenteredAround, Rectangle, LayoutOperation, ResourceShape, Color, TextConfig, TextAlign, RectangleRounded, fromArray, ResourceText, colorDarken, rand, getSetting } from "lib/pq-games";
+import { Vector2, MaterialVisualizer, ResourceGroup, fillResourceGroup, getPositionsCenteredAround, Rectangle, LayoutOperation, ResourceShape, Color, TextConfig, TextAlign, RectangleRounded, fromArray, ResourceText, colorDarken, rand, getSetting } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { MISC } from "../shared/dict";
 import BoardState from "./boardState";

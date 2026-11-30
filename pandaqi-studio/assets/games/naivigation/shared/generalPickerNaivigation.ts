@@ -1,6 +1,6 @@
 import { CardType, MaterialNaivigationData, MaterialNaivigationType, NetworkType, TerrainType, TileType } from "games/naivigation/shared/dictShared";
 import MaterialNaivigation from "./materialNaivigation";
-import { shuffle, fromArray, getSetting, rand } from "lib/pq-games";
+import { shuffle, fromArray, getSetting, rand } from "@pandaqi/pq-game-material";
 
 interface DictData
 {

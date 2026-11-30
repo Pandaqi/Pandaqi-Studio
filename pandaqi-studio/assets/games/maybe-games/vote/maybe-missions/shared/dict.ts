@@ -1,4 +1,4 @@
-import { toTextDrawerImageStrings } from "lib/pq-games"
+import { toTextDrawerImageStrings } from "@pandaqi/pq-game-material"
 
 export interface CardResource
 {

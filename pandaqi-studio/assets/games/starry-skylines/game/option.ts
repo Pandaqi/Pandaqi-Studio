@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";import Component from "./component"
+import { rand } from "@pandaqi/pq-game-material";import Component from "./component"
 
 export default class Option
 {

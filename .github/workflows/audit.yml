@@ -5,8 +5,10 @@ name: Audit gate
 #   2. the sources type check (js.Build never does)
 #   3. the static checks (SC-1..SC-8) report no errors, including the asset-folder check (R-9): a moved
 #      `_resources.base` or markdown image is invisible until a page renders blank
-#   4. the library unit tests (the V2 defaults) pass
-#   5. the audit runs on the projects this PR touches
+#   4. the audit runs on the projects this PR touches
+#
+# The library's own tests, type checks and benchmarks live with the library (@pandaqi/pq-game-material),
+# not here: this gate only checks the site.
 # Everything the audit wrote is uploaded when a step fails.
 #
 # The same commands run locally (MIGRATION.md §5.1); this file is the only place that runs them
@@ -38,6 +40,13 @@ jobs:
         with:
           bun-version: latest
 
+      # The site's libraries are npm packages (@pandaqi/pq-game-material, @pandaqi/pq-rulebook): the
+      # Hugo build resolves them from node_modules and mounts them into assets/lib, so they must be
+      # installed before anything that types or builds the site.
+      - name: Install site dependencies
+        working-directory: pandaqi-studio
+        run: bun install
+
       - name: Install audit dependencies
         working-directory: pandaqi-studio/audit
         run: bun install --frozen-lockfile
@@ -56,10 +65,6 @@ jobs:
       - name: Static checks (SC-1..SC-8)
         working-directory: pandaqi-studio/audit
         run: bun run static
-
-      - name: Library unit tests
-        working-directory: pandaqi-studio/audit
-        run: bun run test
 
       - name: Which projects changed
         run: |

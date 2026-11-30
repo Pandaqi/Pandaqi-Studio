@@ -1,5 +1,5 @@
-import { fromArray, Vector2, assignGridNeighbors, GridNeighborType, rangeInteger, shuffle, createContext, Rectangle, LayoutOperation, ResourceShape, Line, isApprox, Bounds, getMaterialDataForRulebook, rand } from "lib/pq-games";
-import { InteractiveExampleSimulator, loadRulebook } from "lib/pq-rulebook";
+import { fromArray, Vector2, assignGridNeighbors, GridNeighborType, rangeInteger, shuffle, createContext, Rectangle, LayoutOperation, ResourceShape, Line, isApprox, Bounds, getMaterialDataForRulebook, rand } from "@pandaqi/pq-game-material";
+import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
 import Cell from "../board/cell";
 import { CONFIG } from "../shared/config";
 import { ActionSet, SETS } from "../shared/dict";

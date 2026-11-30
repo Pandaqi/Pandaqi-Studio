@@ -1,4 +1,4 @@
-import { getSetting } from "lib/pq-games";
+import { getSetting } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import createRandomSet from "../shared/createRandomSet";
 import { SETS } from "../shared/dict";

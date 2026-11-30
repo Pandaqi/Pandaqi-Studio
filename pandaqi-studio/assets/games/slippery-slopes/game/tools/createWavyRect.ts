@@ -1,4 +1,4 @@
-import { Vector2, Path, ResourceShape } from "lib/pq-games";
+import { Vector2, Path, ResourceShape } from "@pandaqi/pq-game-material";
 
 export default (size:Vector2, amplitude:number, frequency:number, stepSize:number) =>
 {

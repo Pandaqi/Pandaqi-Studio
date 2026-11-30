@@ -1,4 +1,4 @@
-import { loadRulebook } from "lib/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook";
 import { CONFIG } from "../shared/config";
 import { ActionSet, SETS } from "../shared/dict";
 

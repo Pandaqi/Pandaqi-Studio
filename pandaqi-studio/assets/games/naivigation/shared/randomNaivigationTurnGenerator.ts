@@ -1,8 +1,8 @@
 
 import MaterialNaivigation from "./materialNaivigation";
 import { CardType } from "./dictShared";
-import { MaterialVisualizer, rangeInteger, shuffle, createContext, fillCanvas, convertCanvasToImage } from "lib/pq-games";
-import { InteractiveExample } from "lib/pq-rulebook";
+import { MaterialVisualizer, rangeInteger, shuffle, createContext, fillCanvas, convertCanvasToImage } from "@pandaqi/pq-game-material";
+import { InteractiveExample } from "@pandaqi/pq-rulebook";
 import RandomNaivigationSetupGenerator from "./randomNaivigationSetupGenerator";
 
 interface NaivigationTurnParams

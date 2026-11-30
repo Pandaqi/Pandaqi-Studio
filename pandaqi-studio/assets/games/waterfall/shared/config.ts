@@ -1,5 +1,5 @@
 
-import { SettingType, TextConfig, TextWeight, TextStyle, Vector2, Bounds, CVal } from "lib/pq-games"
+import { SettingType, TextConfig, TextWeight, TextStyle, Vector2, Bounds, CVal } from "@pandaqi/pq-game-material"
 import { tilePicker } from "../game/tilePicker"
 
 export const CONFIG = 

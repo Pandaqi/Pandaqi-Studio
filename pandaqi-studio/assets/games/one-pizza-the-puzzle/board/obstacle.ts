@@ -1,4 +1,4 @@
-import { Line, Vector2 } from "lib/pq-games"
+import { Line, Vector2 } from "@pandaqi/pq-game-material"
 
 export default class Obstacle
 {

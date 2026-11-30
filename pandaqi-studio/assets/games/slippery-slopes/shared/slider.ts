@@ -3,7 +3,7 @@ import { CONFIG } from "./config";
 import equidistantColorsBetweenOpposites from "../game/tools/equidistantColorsBetweenOpposites";
 import createWavyRect from "../game/tools/createWavyRect";
 import { ACTIONS, PROPERTIES, RANDOM_SHAPE_LIST, SLIDERS } from "./dict";
-import { Rectangle, ResourceShape, getWeighted, MaterialVisualizer, createContext, Vector2, Color, LayoutOperation, RectangleRounded, TextConfig, ResourceText, shuffle, TextAlign, rangeInteger, Dims, range, scalePath, fitPath, Path, GrayScaleEffect, ResourceImage, colorDarken, getColorContrastHighest, createRandomShape, rand } from "lib/pq-games";
+import { Rectangle, ResourceShape, getWeighted, MaterialVisualizer, createContext, Vector2, Color, LayoutOperation, RectangleRounded, TextConfig, ResourceText, shuffle, TextAlign, rangeInteger, Dims, range, scalePath, fitPath, Path, GrayScaleEffect, ResourceImage, colorDarken, getColorContrastHighest, createRandomShape, rand } from "@pandaqi/pq-game-material";
 
 export default class Slider
 {

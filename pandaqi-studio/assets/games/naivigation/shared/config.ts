@@ -1,5 +1,5 @@
 
-import { SettingType, Vector2, CVal, mergeObjects } from "lib/pq-games";
+import { SettingType, Vector2, CVal, mergeObjects } from "@pandaqi/pq-game-material";
 import { CONFIG_NAIVIGATION_SHARED } from "./configShared"
 import { cardPicker } from "../game/cardPicker";
 

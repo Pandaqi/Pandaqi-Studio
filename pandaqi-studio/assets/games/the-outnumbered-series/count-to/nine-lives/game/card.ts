@@ -1,6 +1,6 @@
 
 import { CATS, MISC, Type } from "../shared/dict";
-import { MaterialVisualizer, DropShadowEffect, createContext, fillCanvas, Vector2, GrayScaleEffect, LayoutOperation, getRectangleCornersWithOffset, Rectangle, bevelCorners, Path, ResourceShape, LayoutEffect, TextConfig, TextAlign, ResourceText, ColorLike, StrokeAlign, Color, strokeCanvas, patternizeGrid } from "lib/pq-games";
+import { MaterialVisualizer, DropShadowEffect, createContext, fillCanvas, Vector2, GrayScaleEffect, LayoutOperation, getRectangleCornersWithOffset, Rectangle, bevelCorners, Path, ResourceShape, LayoutEffect, TextConfig, TextAlign, ResourceText, ColorLike, StrokeAlign, Color, strokeCanvas, patternizeGrid } from "@pandaqi/pq-game-material";
 
 const cacheVisualizerData = async (vis:MaterialVisualizer) =>
 {  

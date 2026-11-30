@@ -1,5 +1,5 @@
 
-import { SettingType, Vector2, MapperPreset, Color } from "lib/pq-games";
+import { SettingType, Vector2, MapperPreset, Color } from "@pandaqi/pq-game-material";
 import { cardPicker } from "../game/cardPicker";
 
 export const CONFIG =

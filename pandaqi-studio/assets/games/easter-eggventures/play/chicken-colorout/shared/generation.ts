@@ -1,4 +1,4 @@
-import { Bounds, Vector2 } from "lib/pq-games";
+import { Bounds, Vector2 } from "@pandaqi/pq-game-material";
 
 // Lives outside config.ts so shared/dict.ts can read it: config imports the pickers, the pickers import
 // the dict, and the dict used to import config back (a cycle in which CONFIG was still undefined).

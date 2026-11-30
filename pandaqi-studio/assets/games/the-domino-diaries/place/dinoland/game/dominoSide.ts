@@ -1,7 +1,7 @@
 
 import { TerrainType, DinoType, TERRAINS, DINOS, MISC } from "../shared/dict"
 import { CONFIG } from "../shared/config";
-import { getSetting, MaterialVisualizer, ResourceGroup, LayoutOperation, Vector2, DropShadowEffect, TextConfig, TextStyle, ResourceText, drawBlurryRectangle, rand } from "lib/pq-games";
+import { getSetting, MaterialVisualizer, ResourceGroup, LayoutOperation, Vector2, DropShadowEffect, TextConfig, TextStyle, ResourceText, drawBlurryRectangle, rand } from "@pandaqi/pq-game-material";
 
 export default class DominoSide
 {

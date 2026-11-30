@@ -1,5 +1,5 @@
 import Cauldron from "./cauldron";
-import { rand } from "lib/pq-games";
+import { rand } from "@pandaqi/pq-game-material";
 import { EFFECT_DICT } from "../shared/dict"
 
 export default class PotionEvaluator 

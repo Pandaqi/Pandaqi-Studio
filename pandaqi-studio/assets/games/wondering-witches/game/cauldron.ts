@@ -1,5 +1,5 @@
 import Ingredient from "./ingredient";
-import { rand } from "lib/pq-games";
+import { rand } from "@pandaqi/pq-game-material";
 
 // holds the ingredients + seeds currently input by player
 export default class Cauldron 

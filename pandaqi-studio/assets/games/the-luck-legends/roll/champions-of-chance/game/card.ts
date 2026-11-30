@@ -1,4 +1,4 @@
-import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, TintEffect, getRectangleCornersWithOffset, TextConfig, ResourceText, Vector2, DropShadowEffect, getPositionsCenteredAround, rand } from "lib/pq-games";
+import { MaterialVisualizer, createContext, fillCanvas, ResourceGroup, LayoutOperation, TintEffect, getRectangleCornersWithOffset, TextConfig, ResourceText, Vector2, DropShadowEffect, getPositionsCenteredAround, rand } from "@pandaqi/pq-game-material";
 import { MISC, SPECIAL_CARDS, TEMPLATES } from "../shared/dict";
 
 export default class Card

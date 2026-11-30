@@ -1,5 +1,5 @@
 
-import { Vector2, Path, movePath, rangeInteger, Line, range, subdividePath, ResourceGroup, ResourceShape, LayoutOperation, rand, MaterialVisualizer } from "lib/pq-games";
+import { Vector2, Path, movePath, rangeInteger, Line, range, subdividePath, ResourceGroup, ResourceShape, LayoutOperation, rand, MaterialVisualizer } from "@pandaqi/pq-game-material";
 
 export default class WonkyRectangle
 {

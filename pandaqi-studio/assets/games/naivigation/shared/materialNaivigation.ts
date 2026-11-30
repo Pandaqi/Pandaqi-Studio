@@ -1,7 +1,7 @@
 import { TEMPLATES } from "./dict";
 import { MaterialNaivigationType, NetworkType, TERRAINS, TerrainType } from "./dictShared";
 import { TileData } from "./randomNaivigationSetupGenerator";
-import { rand } from "lib/pq-games";
+import { rand } from "@pandaqi/pq-game-material";
 
 export default class MaterialNaivigation
 {

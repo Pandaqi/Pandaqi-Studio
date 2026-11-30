@@ -1,5 +1,5 @@
 
-import { rand } from "lib/pq-games";const messages = 
+import { rand } from "@pandaqi/pq-game-material";const messages = 
 {
 	welcome: `<p>Welcome to a new treasure hunt!</p>
 	<p><strong>Step 1:</strong> grab some papers and pens.</p>

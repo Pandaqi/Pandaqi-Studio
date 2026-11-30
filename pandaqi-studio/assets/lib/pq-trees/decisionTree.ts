@@ -1,4 +1,4 @@
-import { Vector2, convertCanvasToImage } from "lib/pq-games";
+import { Vector2, convertCanvasToImage } from "@pandaqi/pq-game-material";
 import { DecisionNode } from "./decisionNode";
 import { DecisionNodeTree } from "./decisionNodeTree";
 import { loadFile } from "./loader";

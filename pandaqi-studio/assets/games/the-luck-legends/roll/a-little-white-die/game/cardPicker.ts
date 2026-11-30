@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, Bounds, getWeighted } from "lib/pq-games";
+import { getSetting, shuffle, Bounds, getWeighted } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { POWER_CARDS } from "../shared/dict";
 import Card from "./card";

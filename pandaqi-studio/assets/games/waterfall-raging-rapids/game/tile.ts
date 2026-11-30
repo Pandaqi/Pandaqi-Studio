@@ -1,5 +1,5 @@
 
-import { getSetting, MaterialVisualizer, ResourceGroup, LayoutOperation, TextConfig, ResourceText, Vector2, StrokeAlign, Rectangle, Line, shuffle, fromArray, ResourceShape, Circle, rand } from "lib/pq-games";
+import { getSetting, MaterialVisualizer, ResourceGroup, LayoutOperation, TextConfig, ResourceText, Vector2, StrokeAlign, Rectangle, Line, shuffle, fromArray, ResourceShape, Circle, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ACTIONS, DECORATION, GATES, GEMSTONES, MISC, TileType, WaterFlow } from "../shared/dict";
 

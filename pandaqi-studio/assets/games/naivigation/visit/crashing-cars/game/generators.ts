@@ -5,7 +5,7 @@ import { MATERIAL, PASSENGER_BONUSES, PASSENGER_CURSES } from "../shared/dict";
 import Card from "./card";
 import Tile from "./tile";
 import MaterialNaivigation from "games/naivigation/shared/materialNaivigation";
-import { shuffle, fromArray, getSetting, rand } from "lib/pq-games";
+import { shuffle, fromArray, getSetting, rand } from "@pandaqi/pq-game-material";
 
 export const cardPicker = () : MaterialNaivigation[] =>
 {

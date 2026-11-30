@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, fromArray, getWeighted, rand } from "lib/pq-games";
+import { getSetting, shuffle, fromArray, getWeighted, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ANIMALS, CAMPAIGN_MISSIONS, CAMPAIGN_RULES, CampDiff, CampType, DominoType, ITEMS, ItemType, OBJECTS, RuleVibe, STALLS, TERRAINS, TerrainType } from "../shared/dict";
 import Domino from "./domino";

@@ -1,5 +1,5 @@
 
-import { getSetting, BalancedFrequencyPickerWithMargin, shuffle, fromArray, getWeighted, rand } from "lib/pq-games";
+import { getSetting, BalancedFrequencyPickerWithMargin, shuffle, fromArray, getWeighted, rand } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { ACTIONS, FOOD, GeneralData, MaterialType, Recipe, RecipeList, RecipeRewardType, VICTIMS } from "../shared/dict";
 import Card from "./card";

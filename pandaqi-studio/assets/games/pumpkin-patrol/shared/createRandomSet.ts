@@ -1,4 +1,4 @@
-import { shuffle } from "lib/pq-games";
+import { shuffle } from "@pandaqi/pq-game-material";
 import { CONFIG } from "./config";
 import { CardData, SETS, Type } from "./dict";
 

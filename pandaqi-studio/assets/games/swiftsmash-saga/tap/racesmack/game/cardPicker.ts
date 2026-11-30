@@ -1,5 +1,5 @@
 
-import { getSetting, shuffle, fromArray, getWeighted } from "lib/pq-games";
+import { getSetting, shuffle, fromArray, getWeighted } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { CardDisplayType, CardType, ColorType, FINISH_REQUIREMENTS, RULE_CARDS, ShapeType } from "../shared/dict";
 import Card from "./card";

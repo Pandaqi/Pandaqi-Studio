@@ -7,9 +7,9 @@ import {
     LayoutOperation, Line, MaterialVisualizer, Rectangle, RendererPandaqi, ResourceGroup,
     ResourceLoader, ResourceShape, ResourceText, StrokeAlign, TextConfig, Vector2,
     createGridMapperFromConfig, ensureConfigProperties, setSeed,
-} from "lib/pq-games";
+} from "@pandaqi/pq-game-material";
 // not part of the barrel any more: nothing on the site uses it, only this comparison does
-import { RendererPixi } from "lib/pq-games/renderers/pixi/rendererPixi";
+import { RendererPixi } from "@pandaqi/pq-game-material/renderers/pixi/rendererPixi";
 import { CONFIG } from "../../assets/games/one-pizza-the-puzzle/shared/config";
 import { boardPicker } from "../../assets/games/one-pizza-the-puzzle/board/boardPicker";
 

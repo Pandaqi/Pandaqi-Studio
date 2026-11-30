@@ -1,4 +1,4 @@
-import { getSetting } from "lib/pq-games";
+import { getSetting } from "@pandaqi/pq-game-material";
 import { PandaqiWords } from "lib/pq-words";
 import { CONFIG } from "../shared/config";
 import Card from "./card";

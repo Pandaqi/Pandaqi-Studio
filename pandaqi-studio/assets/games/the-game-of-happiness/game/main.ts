@@ -1,4 +1,4 @@
-import { defaultGameCallback, getSetting, loadSettings } from "lib/pq-games";
+import { defaultGameCallback, getSetting, loadSettings } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import Game from "./game/game";
 

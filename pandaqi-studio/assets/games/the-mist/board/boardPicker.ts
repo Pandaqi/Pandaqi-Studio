@@ -1,5 +1,5 @@
 
-import { Vector2, shuffle, BalancedDictionaryPicker, fromArray, Bounds, assignGridNeighbors, GridNeighborType, initNumberRange, floodFill, getSetting } from "lib/pq-games";
+import { Vector2, shuffle, BalancedDictionaryPicker, fromArray, Bounds, assignGridNeighbors, GridNeighborType, initNumberRange, floodFill, getSetting } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { SETS } from "../shared/dict";
 import BoardDraw from "./boardDraw";

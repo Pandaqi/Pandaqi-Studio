@@ -1,5 +1,5 @@
 
-import { Vector2 } from "lib/pq-games"
+import { Vector2 } from "@pandaqi/pq-game-material"
 
 // lives here (not on CONFIG) so this dictionary can be imported by the config without a cycle
 export const MAX_NUM_PLAYERS = 5;

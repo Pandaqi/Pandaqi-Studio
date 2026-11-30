@@ -1,7 +1,7 @@
 import Map from "./map"
 import { DISCRETE_LISTS } from "./dict"
 import { CONFIG } from "../shared/config";
-import { Vector2 } from "lib/pq-games";
+import { Vector2 } from "@pandaqi/pq-game-material";
 
 export default 
 {

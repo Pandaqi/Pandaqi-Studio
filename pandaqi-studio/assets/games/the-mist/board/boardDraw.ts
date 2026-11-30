@@ -1,5 +1,5 @@
 
-import { Vector2, LayoutEffect, MaterialVisualizer, GrayScaleEffect, ResourceGroup, fillResourceGroup, LayoutOperation, Color, closePath, Path, ResourceShape, Rectangle, Circle, rangeInteger, fromArray, TextConfig, TextAlign, RectangleRounded, ResourceText, DropShadowEffect, getPositionsCenteredAround, colorDarken, rand, fitTextSizeToBox, getSetting } from "lib/pq-games";
+import { Vector2, LayoutEffect, MaterialVisualizer, GrayScaleEffect, ResourceGroup, fillResourceGroup, LayoutOperation, Color, closePath, Path, ResourceShape, Rectangle, Circle, rangeInteger, fromArray, TextConfig, TextAlign, RectangleRounded, ResourceText, DropShadowEffect, getPositionsCenteredAround, colorDarken, rand, fitTextSizeToBox, getSetting } from "@pandaqi/pq-game-material";
 import { CONFIG } from "../shared/config";
 import { COLORS, MISC } from "../shared/dict";
 import BoardState from "./boardState";
