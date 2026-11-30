@@ -6,8 +6,8 @@
 &lt;/ul&gt;
 &lt;div class="codemirror-editor" data-lang="html" data-keepbase="false" data-nopreview="false" data-deftab="" data-content="&amp;lt;figure&amp;gt;
  &amp;lt;video controls&amp;gt;
- &amp;lt;source src=&amp;#34;video.webm&amp;#34; type=&amp;#34;video/webm&amp;#34;&amp;gt;
- &amp;lt;source src=&amp;#34;video.mp4&amp;#34; type=&amp;#34;video/mp4&amp;#34;&amp;gt;
+ &amp;lt;source src=&amp;#34;/tutorials/videos/example.webm&amp;#34; type=&amp;#34;video/webm&amp;#34;&amp;gt;
+ &amp;lt;source src=&amp;#34;/tutorials/videos/example.mp4&amp;#34; type=&amp;#34;video/mp4&amp;#34;&amp;gt;
  Sorry, could not load this video.
  &amp;lt;/video&amp;gt;
 &amp;lt;/figure&amp;gt;" data-height="500"&gt;
