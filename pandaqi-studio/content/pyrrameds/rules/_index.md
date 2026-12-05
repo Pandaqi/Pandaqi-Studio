@@ -35,7 +35,7 @@ From start player, take clockwise turns until done. On your turn, either **PLACE
 * Place cards _between_ those from the previous layer.
 * Each layer contains one fewer card than the previous one.
 
-{{< rules/rules-image src="action_place.webp" alt="Example of how to resolve a Place action, differentiating MEDICINE and PATIENT cards." >}}
+{{< rules/rules-image src="action-place.webp" alt="Example of how to resolve a Place action, differentiating MEDICINE and PATIENT cards." >}}
 
 A **MEDICINE** card can only be placed if the numbers are right.
 
@@ -55,7 +55,7 @@ Playing a patient is hard! And so you are rewarded.
 
 ### Swap
 
-{{< rules/rules-image-sidebar src="action_swap.webp" alt="Example of how to do a Swap action." >}}
+{{< rules/rules-image-sidebar src="action-swap.webp" alt="Example of how to do a Swap action." >}}
 
 **Swap** two cards that are already in the pyramid. 
 

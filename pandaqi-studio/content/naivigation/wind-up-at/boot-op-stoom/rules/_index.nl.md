@@ -40,7 +40,7 @@ Normaal gesproken leg je jouw kaart **gedekt** (geheim). Als de positie een oogj
 
 De ronde eindigt zodra de hele Stoomrij gevuld is.
 
-{{< rules/rules-image src="gameplay_instructions.webp" alt="Voorbeeld van hoe de ronde begint met één voor één instructies spelen, totdat de hele Stoomrij vol zit." >}}
+{{< rules/rules-image src="gameplay-instructions.webp" alt="Voorbeeld van hoe de ronde begint met één voor één instructies spelen, totdat de hele Stoomrij vol zit." >}}
 
 Dan gaat de Stoomboot **varen**! Eén voor één, van links naar rechts,
 
@@ -50,7 +50,7 @@ Dan gaat de Stoomboot **varen**! Eén voor één, van links naar rechts,
 
 Leg aan het einde van de ronde één van de gespeelde kaarten opzij. Dit vormt de zogenaamde **Kalenderstapel**. Zodra deze stapel 10 kaarten heeft, is Pakjesavond voorbij, en **verlies** je dus het spel.
 
-{{< rules/rules-image src="gameplay_execute.webp" alt="Voorbeeld van hoe de ronde eindigt met het één voor één afhandelen van alle instructies. En dan de Kalender vooruit laten gaan." >}}
+{{< rules/rules-image src="gameplay-execute.webp" alt="Voorbeeld van hoe de ronde eindigt met het één voor één afhandelen van alle instructies. En dan de Kalender vooruit laten gaan." >}}
 
 Iedereen trekt nieuwe kaarten (van de 3 open stapels) totdat ze weer 5 kaarten in de hand hebben.
 
@@ -71,7 +71,7 @@ Het spel heeft 3 soorten kaarten.
   * Als deze specifieke kaart niet _aansluit_ op de Stoomrij, moet je kiezen voor _korter maken_.
 * PAKJES: Deze kaarten zijn nodig om het spel te winnen.
 
-{{< rules/rules-image src="card_types.webp" alt="Voorbeeld van de drie kaartsoorten en hoe ze werken." >}}
+{{< rules/rules-image src="card-types.webp" alt="Voorbeeld van de drie kaartsoorten en hoe ze werken." >}}
 
 Want hoe bezorg je een pakje?
 
@@ -103,7 +103,7 @@ Het spel **eindigt** nu (in verlies) als deze stapel **op is**.
 
 Deze uitbreiding bevat bijzondere pakjeskaarten. Ze bevatten tekst met een speciale actie of vaardigheid, die altijd ingaat zodra de kaart succesvol wordt **bezorgd**.
 
-{{< rules/rules-image-sidebar src="expansion_pakjes.webp" alt="Voorbeeld van de nieuwe pakjes- en vaarkaarten." >}}
+{{< rules/rules-image-sidebar src="expansion-pakjes.webp" alt="Voorbeeld van de nieuwe pakjes- en vaarkaarten." >}}
 
 * **Joker**: deze pakjes hebben een regenboogkleur en laten een vraagteken zien. Ze stellen elke pakje voor dat je maar wilt!
 * **Dubbelcadeau**: deze pakjes laten twee soorten zien. Als je deze gebruikt, mag je ter plekke kiezen welke van de twee het is.
@@ -124,7 +124,7 @@ Deze uitbreiding bevat speciale tegels voor de kaart. Schud deze met de rest van
 
 <div data-rulebook-table="pepernoot-plekken"></div>
 
-{{< rules/rules-image-sidebar src="expansion_plekken.webp" alt="Voorbeeld van wat de boot schade doet en de gevolgen daarvan ( = Stoomrij korter)." >}}
+{{< rules/rules-image-sidebar src="expansion-plekken.webp" alt="Voorbeeld van wat de boot schade doet en de gevolgen daarvan ( = Stoomrij korter)." >}}
 
 Ook kan je Stoomboot nu **schade** oplopen.
 

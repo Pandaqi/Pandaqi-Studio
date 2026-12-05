@@ -42,7 +42,7 @@ Play a tile from your hand. It must be next to an existing tile.
 
 If this already **isn't true** for a sequence (which the expansions can cause), you can't add a tile to that sequence.
 
-{{< rules/rules-image src="action_play.webp" alt="Examples of a tile placement that is or isn't allowed." >}}
+{{< rules/rules-image src="action-play.webp" alt="Examples of a tile placement that is or isn't allowed." >}}
 
 
 ### Sleigh
@@ -57,7 +57,7 @@ If you ended on a **house**, and the tiles you removed satisfy the **wishes of t
 
 That's it! Have fun.
 
-{{< rules/rules-image src="action_sleigh.webp" alt="Examples of what the sleigh can and can't do, plus how this leads to scoring houses!" >}}
+{{< rules/rules-image src="action-sleigh.webp" alt="Examples of what the sleigh can and can't do, plus how this leads to scoring houses!" >}}
 
 
 
@@ -101,7 +101,7 @@ Then,
 
 When moving a tile this way, you **don't have to follow** the placement rules from the PLAY action (ascending / descending number)!
 
-{{< rules/rules-image src="action_reindeer.webp" alt="Example of Reindeer Way action and what is or isn't allowed." >}}
+{{< rules/rules-image src="action-reindeer.webp" alt="Example of Reindeer Way action and what is or isn't allowed." >}}
 
 It also adds **double presents**: cards that show _two_ types. When delivering, you pick the one type it represents. (It's not both types at once.)
 
@@ -110,7 +110,7 @@ Finally, it adds new houses (that wish for a reindeer, somehow).
 
 ### Tough Trees
 
-{{< rules/rules-image-sidebar src="expansion_tough_trees.webp" alt="Example of using a Christmas Tree tile." >}}
+{{< rules/rules-image-sidebar src="expansion-tough-trees.webp" alt="Example of using a Christmas Tree tile." >}}
 
 This expansion adds the **Christmas Tree** tile.
 * It is **not removed** when doing the sleigh action. (Unless it's part of a house's wishes.)

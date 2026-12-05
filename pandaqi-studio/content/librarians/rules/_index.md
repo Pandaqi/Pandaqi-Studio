@@ -31,7 +31,7 @@ Over time, the shelves might be messed up. That's why alphabetical order is simp
 
 > The letter must appear in the alphabet AFTER the first letter before it (to the left), and BEFORE the first letter after it (to the right). Identical letters are allowed.
 
-{{< rules/rules-image src="gameplay_play.webp" alt="Example of a turn: play 2 cards in alphabetical order." >}}
+{{< rules/rules-image src="gameplay-play.webp" alt="Example of a turn: play 2 cards in alphabetical order." >}}
 
 If you create **4 in a row** of the same **genre** (horizontal, vertical, or diagonal), you "complete the genre".
 * Remove all cards used for matching from the board.
@@ -43,7 +43,7 @@ The library must always be **fully connected** at the _end_ of your turn. That i
 
 Finally, draw back up to the hand limit (which is 4 cards by default).
 
-{{< rules/rules-image src="gameplay_genrematch.webp" alt="Example of how to match or complete a genre, with a 4 in a row." >}}
+{{< rules/rules-image src="gameplay-genrematch.webp" alt="Example of how to match or complete a genre, with a 4 in a row." >}}
 
 {{% rules/rules-remark %}}
 The RED cards are the only exception: their powers trigger instantly upon completing the genre.
@@ -122,7 +122,7 @@ All the expansions below can be played with the base material, except for the la
 
 ### Adventure of the Author
 
-{{< rules/rules-image-sidebar src="expansion_author.webp" alt="Examples of completing an author, similar to completing a genre." >}}
+{{< rules/rules-image-sidebar src="expansion-author.webp" alt="Examples of completing an author, similar to completing a genre." >}}
 
 All books also have an author, and a number telling you how many books that author wrote.
 
@@ -136,7 +136,7 @@ In other words, you can "complete an author" just as you can "complete a genre".
 
 ### Story for the Ages
 
-{{< rules/rules-image-sidebar src="expansion_ages.webp" alt="Example of which placement for target audience is and isn't allowed." >}}
+{{< rules/rules-image-sidebar src="expansion-ages.webp" alt="Example of which placement for target audience is and isn't allowed." >}}
 
 Many books also have a target audience or age range. 
 
@@ -148,7 +148,7 @@ The following rule must now be followed.
 
 ### "Song of the Sequels
 
-{{< rules/rules-image-sidebar src="expansion_sequels.webp" alt="Example of how books within the same series must be connected and in numerical order." >}}
+{{< rules/rules-image-sidebar src="expansion-sequels.webp" alt="Example of how books within the same series must be connected and in numerical order." >}}
 
 Some of the books represent a series. This means their titles are the same, except that they end in different numbers.
 
@@ -175,7 +175,7 @@ EXAMPLE: The left side of the shelf has 3 stacks. The right side has 2 stacks. T
 
 _If this proves too hard for your group, you can make any of these 3 added rules optional, especially the vertical sorting._
 
-{{< rules/rules-image src="expansion_shelves.webp" alt="Example of the three newly added rules and how they work." >}}
+{{< rules/rules-image src="expansion-shelves.webp" alt="Example of the three newly added rules and how they work." >}}
 
 
 ### Turns full of Thrills

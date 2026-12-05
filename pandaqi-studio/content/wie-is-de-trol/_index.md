@@ -22,7 +22,7 @@ playtime: 60-120
 playercount: [3,4,5,6,7,8,9,10]
 ages: everyone
 
-media: [assets/wieisdetrol_inaction_1, assets/wieisdetrol_inaction_2, assets/wieisdetrol_inaction_3]
+media: [assets/wieisdetrol-inaction-1, assets/wieisdetrol-inaction-2, assets/wieisdetrol-inaction-3]
 
 ---
 
@@ -50,7 +50,7 @@ Everyone holds cards. Every assignment uses these cards _in some way_ to create 
 
 In one assignment you play poker. In another you have to decipher each other's codes in groups. Next time you have to get five cards of the same kind on the table together.
 
-{{< content/figure src="assets/wieisdetrol_tutorial_1" alt="How a typical assignment works. (Image from the rulebook.)" >}}
+{{< content/figure src="assets/wieisdetrol-tutorial-1" alt="How a typical assignment works. (Image from the rulebook.)" >}}
 
 ## What do I need?
 

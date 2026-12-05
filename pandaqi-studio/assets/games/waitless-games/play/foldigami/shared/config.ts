@@ -67,7 +67,7 @@ export const CONFIG =
 
             scroll_grayscale:
             {
-                path: "scroll_grayscale.webp"
+                path: "scroll-grayscale.webp"
             }
         },
     },

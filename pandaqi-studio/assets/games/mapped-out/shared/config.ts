@@ -79,13 +79,13 @@ export const CONFIG =
 
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(2,1)
             },
 
             tile_templates:
             {
-                path: "tile_templates.webp",
+                path: "tile-templates.webp",
                 frames: new Vector2(2,1)
             },
 

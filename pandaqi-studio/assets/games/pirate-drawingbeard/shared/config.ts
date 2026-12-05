@@ -103,13 +103,13 @@ export const CONFIG =
 		{
 			tile_types:
 			{
-				path: "tile_types.webp",
+				path: "tile-types.webp",
 				frames: new Vector2(8,2)
 			},
 		
 			tile_types_inkfriendly:
 			{
-				path: "tile_types_inkfriendly.webp",
+				path: "tile-types-inkfriendly.webp",
 				frames: new Vector2(8,2)
 			},
 		
@@ -121,74 +121,74 @@ export const CONFIG =
 		
 			symbols_inkfriendly:
 			{
-				path: "symbols_inkfriendly.webp",
+				path: "symbols-inkfriendly.webp",
 				frames: new Vector2(4,1)
 			},
 		
 			hint_cards:
 			{
-				path: "hint_cards.webp",
+				path: "hint-cards.webp",
 				frames: new Vector2(2,1)
 			},
 		
 			// @TODO: the assets below are ALSO used by hint visualizer, but they grab it through the phaser instance---this will BREAK DOWN once I remove the Phaser dependency entirely!!!
 			hint_base:
 			{
-				path: "hint_base.webp",
+				path: "hint-base.webp",
 				frames: new Vector2(8,8)
 			},
 		
 			hint_base_inkfriendly:
 			{
-				path: "hint_base_inkfriendly.webp",
+				path: "hint-base-inkfriendly.webp",
 				frames: new Vector2(8,8)
 			},
 		
 			hint_tile_type:
 			{
-				path: "hint_tile_type.webp",
+				path: "hint-tile-type.webp",
 				frames: new Vector2(8,2)
 			},
 		
 			hint_tile_type_inkfriendly:
 			{
-				path: "hint_tile_type_inkfriendly.webp",
+				path: "hint-tile-type-inkfriendly.webp",
 				frames: new Vector2(8,2)
 			},
 		
 			hint_quadrant:
 			{
-				path: "hint_quadrant.webp",
+				path: "hint-quadrant.webp",
 				frames: new Vector2(4,1)
 			},
 		
 			hint_quadrant_inkfriendly:
 			{
-				path: "hint_quadrant_inkfriendly.webp",
+				path: "hint-quadrant-inkfriendly.webp",
 				frames: new Vector2(4,1)
 			},
 		
 			hint_bearings:
 			{
-				path: "hint_bearings.webp",
+				path: "hint-bearings.webp",
 				frames: new Vector2(4,1)
 			},
 		
 			hint_bearings_inkfriendly:
 			{
-				path: "hint_bearings_inkfriendly.webp",
+				path: "hint-bearings-inkfriendly.webp",
 				frames: new Vector2(4,1)
 			},
 		
 			hint_symbols:
 			{
-				path: "hint_symbols.webp",
+				path: "hint-symbols.webp",
 				frames: new Vector2(4,1)
 			},
 		
 			hint_symbols_inkfriendly:
 			{
-				path: "hint_symbols_inkfriendly.webp",
+				path: "hint-symbols-inkfriendly.webp",
 				frames: new Vector2(4,1)
 			},
 		},

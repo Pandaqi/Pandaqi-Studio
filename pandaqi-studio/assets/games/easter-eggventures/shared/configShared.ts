@@ -31,7 +31,7 @@ export const CONFIG_SHARED =
 
             eggs_backgrounds:
             {
-                path: "/easter-eggventures/assets/images/eggs_backgrounds.webp",
+                path: "/easter-eggventures/assets/images/eggs-backgrounds.webp",
                 useAbsolutePath: true,
                 frames: new Vector2(8,1),
             },

@@ -32,7 +32,7 @@ Then, everyone **picks what they want** (simultaneously).
 Of course, it's important that players really point at the same time and don't (sneakily or not) change their mind later.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="gameplay_piles.webp" alt="Example of how to start a round: draw cards, create piles, point." >}}
+{{< rules/rules-image src="gameplay-piles.webp" alt="Example of how to start a round: draw cards, create piles, point." >}}
 
 Now resolve **who gets what**.
 
@@ -46,7 +46,7 @@ Now resolve **who gets what**.
 
 If only a **single player** tapped **empty space** this round, they score _all_ cards that would otherwise be discarded. Otherwise they just get nothing.
 
-{{< rules/rules-image src="gameplay_resolve.webp" alt="Example of how to resolve who gets what after pointing." >}}
+{{< rules/rules-image src="gameplay-resolve.webp" alt="Example of how to resolve who gets what after pointing." >}}
 
 Cards scored are simply placed **faceup in front of you**, in a row that grows longer and longer. The final card in this row is always your "last card scored"; this is especially important for the expansions.
 
@@ -73,7 +73,7 @@ For a **harder** game (that requires a better **memory**), keep the scored cards
 
 ### Expansion: Point-a-Police
 
-{{< rules/rules-image-sidebar src="expansion_police.webp" alt="Example of what Rule Cards look like and how to use them." >}}
+{{< rules/rules-image-sidebar src="expansion-police.webp" alt="Example of what Rule Cards look like and how to use them." >}}
 
 This expansion adds new material: **Rule Cards**. They contain a rule stating which piles someone is allowed to point at in the first place.
 
@@ -89,7 +89,7 @@ If you point at an invalid pile, according to this rule, you are out of the roun
 
 ### Expansion: Complete-a-Mission
 
-{{< rules/rules-image-sidebar src="expansion_mission.webp" alt="Example of what Mission Cards look like and how to use them." >}}
+{{< rules/rules-image-sidebar src="expansion-mission.webp" alt="Example of what Mission Cards look like and how to use them." >}}
 
 This expansion adds new material: **Mission Cards**.
 
@@ -101,7 +101,7 @@ The game ends when a player reveals they've won (according to their personal mis
 
 ### Expansion: Dont-a-Touchme
 
-{{< rules/rules-image-sidebar src="expansion_touch.webp" alt="Example of what Shy Cards look like and how to use them." >}}
+{{< rules/rules-image-sidebar src="expansion-touch.webp" alt="Example of what Shy Cards look like and how to use them." >}}
 
 This expansion adds new material: **Shy Cards**. They have a rule about who may (not) tap them.
 
@@ -113,7 +113,7 @@ There must always be at least **1 pile without a Shy card** on top.
 
 ### Expansion: Wait-a-Minute
 
-{{< rules/rules-image-sidebar src="expansion_action.webp" alt="Example of what Action Cards look like and how to use them." >}}
+{{< rules/rules-image-sidebar src="expansion-action.webp" alt="Example of what Action Cards look like and how to use them." >}}
 
 This expansion adds new material: **Action Cards**.
 

@@ -38,7 +38,7 @@ If you're ever out of cards, immediately take any 3 cards from Evidence into you
 
 ### Guess
 
-{{< rules/rules-image-sidebar src="gameplay_guess.webp" alt="Example of the guessing action; guessing and potentially getting a player's highest or lowest card." >}}
+{{< rules/rules-image-sidebar src="gameplay-guess.webp" alt="Example of the guessing action; guessing and potentially getting a player's highest or lowest card." >}}
 
 This action is the simplest, but don't underestimate its power.
 
@@ -56,7 +56,7 @@ Play a set of 1, 2 or 3 cards faceup to Evidence.
 * **2 cards?** If they combine to the "Midnumber" (if the numbers are added or subtracted), take 2 cards from Evidence.
 * **3 cards?** If they're three of a kind ( = "all of the same number"), look at 1 of the murder cards.
 
-{{< rules/rules-image src="gameplay_combo.webp" alt="Examples of the three possible combos (1 card, 2 card, 3 cards) you can play." >}}
+{{< rules/rules-image src="gameplay-combo.webp" alt="Examples of the three possible combos (1 card, 2 card, 3 cards) you can play." >}}
 
 
 

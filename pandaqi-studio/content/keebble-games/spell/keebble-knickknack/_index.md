@@ -4,7 +4,7 @@ type: "project"
 title: "Keebble: Knickknack"
 blurb: "A Scrabble-like party game played with one blank sheet of paper and one phone with internet."
 # blurb: "A word game like Scrabble, but faster, simpler and more exciting. A hybrid (board game + video game) version of the [Keebble Games](/keebble-games/) idea."
-gamebuddy: "/game-buddy/template/keebble-games/"
+gamebuddy: "https://buddy.pandaqi.com/template/keebble-games/"
 blurbProject: "The same as Keebble, but now digital, played using a single smartphone. This allows more depth, variation, and random setup."
 weightProject: 20
 
@@ -40,7 +40,7 @@ You can start completely blank. Or you can use the [board generator](board) to g
 
 ## That's Not A word!
 
-Having discussions about whether something is a word? Use my [dictionary](/game-buddy/) as your judge.
+Having discussions about whether something is a word? Use my [dictionary](https://buddy.pandaqi.com/) as your judge.
 
 It only contains more common or popular words. Using it will solve this issue for groups endlessly debating what is a valid word!
 

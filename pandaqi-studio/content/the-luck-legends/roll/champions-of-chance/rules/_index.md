@@ -44,7 +44,7 @@ If it's a **tie**, both players discard 1 card of choice and draw a new one from
 
 That's all! Have fun!
 
-{{< rules/rules-image src="gameplay_play.webp" alt="Example of how to play a turn: picking a battle and resolving it." >}}
+{{< rules/rules-image src="gameplay-play.webp" alt="Example of how to play a turn: picking a battle and resolving it." >}}
 
 
 ## Upgrades
@@ -75,7 +75,7 @@ The following **objective** rules change.
 
 <!--- VARIANT: In case of a tie, check the number of dice icons on the cards, and apply the challenge to those? (Would require pretty major randomization on those icons, which is probably not great.) --->
 
-{{< rules/rules-image src="expansion_victory_dice.webp" alt="Example of how to count and use dice icons for this expansion." >}}
+{{< rules/rules-image src="expansion-victory-dice.webp" alt="Example of how to count and use dice icons for this expansion." >}}
 
 
 ### Wacky Numbers

@@ -35,7 +35,7 @@ You can also clear the board in a second way. Any time an entire _row_ or _colum
 
 ## Tiles
 
-{{< rules/rules-image-sidebar src="tile_anatomy.webp" alt="The layout of a tile with all important bits marked." >}}
+{{< rules/rules-image-sidebar src="tile-anatomy.webp" alt="The layout of a tile with all important bits marked." >}}
 
 Tiles have ...
 * A **type**: the big icon in the center.
@@ -63,7 +63,7 @@ Played the game a few times and ready for more challenge? You're in the right pl
 
 ### Sergeant Pattern
 
-{{< rules/rules-image-sidebar src="expansion_sergeant_pattern.webp" alt="Simple examples of what color matches mean and how to handle them." >}}
+{{< rules/rules-image-sidebar src="expansion-sergeant-pattern.webp" alt="Simple examples of what color matches mean and how to handle them." >}}
 
 You might have noticed that the tiles all have _colors_ as well. These come into play now.
 

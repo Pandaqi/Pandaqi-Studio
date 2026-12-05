@@ -31,7 +31,7 @@ Take clockwise turns until done. On your turn, **play a map tile**.
 * Add the tile from your hand to the shared map on the table.
 * Every tile also has a "place action" that triggers now.
 
-{{< rules/rules-image src="gameplay_playing.webp" alt="Example of playing a tile and the three possible actions that could be on it." >}}
+{{< rules/rules-image src="gameplay-playing.webp" alt="Example of playing a tile and the three possible actions that could be on it." >}}
 
 There are three possible place actions. Note that these actions can be applied to your _own_ Movement Cards ...  or someone else's.
 
@@ -54,7 +54,7 @@ In clockwise order, players simply walk the path before them, following their Mo
 
 This phase ends once everyone has walked the map and calculated their score. Highest score wins!
 
-{{< rules/rules-image src="gameplay_walking.webp" alt="Example of walking your final path over the map and scoring points." >}}
+{{< rules/rules-image src="gameplay-walking.webp" alt="Example of walking your final path over the map and scoring points." >}}
 
 
 
@@ -75,7 +75,7 @@ For a **harder game**: if you play a map tile with the REVEAL action, but your m
 
 This is a big upgrade to the core rules of the game, but requires no extra material. Instead of people moving their entire path, one after another, people follow their path _at the same time_ and can _interact_.
 
-{{< rules/rules-image src="gameplay_muddled_waters.webp" alt="Example of this major upgrade to the rules and how to walk and score now." >}}
+{{< rules/rules-image src="gameplay-muddled-waters.webp" alt="Example of this major upgrade to the rules and how to walk and score now." >}}
 
 When the **walk** phase starts, everyone reveals their entire row of Movement Cards _and_ their hand of map tiles.
 

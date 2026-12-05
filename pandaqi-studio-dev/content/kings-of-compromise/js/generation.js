@@ -14,7 +14,7 @@ const Generation = new Phaser.Class({
 
 		var base = 'assets/';
 
-		this.load.spritesheet('sprites', base + 'sprites.png', { frameWidth: 200, frameHeight: 200 });
+		this.load.spritesheet('sprites', base + 'sprites.webp', { frameWidth: 200, frameHeight: 200 });
     },
 
     create: function(config) {

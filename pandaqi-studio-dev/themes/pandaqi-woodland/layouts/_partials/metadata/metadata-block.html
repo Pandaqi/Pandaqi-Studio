@@ -1,0 +1,202 @@
+{{/* Metadata for a project, as a set of paper information sheets.
+
+     Everything here comes from front matter that already exists: the configured
+     taxonomies, then the info fields. Rows without a value are never rendered,
+     values link to their real term pages using the existing URL convention
+     (/%taxonomy%/%value%), and the summary is left out because the project
+     header already shows it. */}}
+{{- $page := . -}}
+{{- $T := partial "func/i18n.html" $page -}}
+{{- $has_categories := $page.Params.categories -}}
+{{- $has_tags := $page.Params.tags -}}
+{{- $has_labels := or $has_categories $has_tags -}}
+
+{{- $data_keys := slice "multiplayertype" "multiplayermode" "platform" "price" "language" "genres" "themes" "playtime" "playercount" "input" "ages" "difficulty" -}}
+{{- $data_icons := dict
+	"multiplayertype" "i-users"
+	"multiplayermode" "i-users"
+	"platform" "i-monitor"
+	"price" "i-shop"
+	"language" "i-globe"
+	"genres" "i-masks"
+	"themes" "i-leaf"
+	"playtime" "i-clock"
+	"playercount" "i-user"
+	"input" "i-controller"
+	"ages" "i-age"
+	"difficulty" "i-gauge"
+-}}
+{{- $field_keys := dict
+	"multiplayertype" "field_multiplayertype"
+	"multiplayermode" "field_multiplayermode"
+	"platform" "field_platform"
+	"price" "field_price"
+	"language" "field_language"
+	"genres" "field_genres"
+	"themes" "field_themes"
+	"playtime" "field_playtime"
+	"playercount" "field_playercount"
+	"input" "field_input"
+	"ages" "field_ages"
+	"difficulty" "field_difficulty"
+-}}
+
+{{- $has_data := false -}}
+{{- range $data_keys -}}
+	{{- $v := $page.Param . -}}
+	{{- if or $v (eq $v 0) -}}{{- $has_data = true -}}{{- end -}}
+{{- end -}}
+
+{{- /* Month names follow the interface language; the site itself is built as
+       one language, so Hugo's own date layouts cannot do this per page. */ -}}
+{{- $months := slice
+	$T.month_january $T.month_february $T.month_march $T.month_april
+	$T.month_may $T.month_june $T.month_july $T.month_august
+	$T.month_september $T.month_october $T.month_november $T.month_december -}}
+{{- $month := index $months (sub (int $page.Date.Month) 1) -}}
+{{- $date_text := replace (replace (replace $T.date_format "{month}" $month) "{day}" (string $page.Date.Day)) "{year}" (string $page.Date.Year) -}}
+
+<div class="pq-meta-groups">
+	{{- if $has_labels -}}
+	<section class="pq-panel">
+		<h2 class="pq-panel__title" data-pq-t="labels">{{ $T.labels }}</h2>
+		<ul class="pq-meta">
+			{{- with $has_categories -}}
+			<li class="pq-meta__row">
+				{{ partial "woodland/icon.html" (dict "name" "i-cards") }}
+				<div>
+					<span class="pq-meta__label" data-pq-t="categories">{{ $T.categories }}</span>
+					<div class="pq-meta__values">
+						{{- range . -}}
+							<a class="pq-chip" href="{{ printf "/categories/%s/" . | relLangURL }}">{{ . | humanize }}</a>
+						{{- end -}}
+					</div>
+				</div>
+			</li>
+			{{- end -}}
+			{{- with $has_tags -}}
+			<li class="pq-meta__row">
+				{{ partial "woodland/icon.html" (dict "name" "i-tag") }}
+				<div>
+					<span class="pq-meta__label" data-pq-t="tags">{{ $T.tags }}</span>
+					<div class="pq-meta__values">
+						{{- range . -}}
+							<a class="pq-chip" href="{{ printf "/tags/%s/" . | relLangURL }}">{{ . | humanize }}</a>
+						{{- end -}}
+					</div>
+				</div>
+			</li>
+			{{- end -}}
+		</ul>
+	</section>
+	{{- end -}}
+
+	{{- if $has_data -}}
+	<section class="pq-panel">
+		<h2 class="pq-panel__title" data-pq-t="metadata">{{ $T.metadata }}</h2>
+		<ul class="pq-meta">
+			{{- range $data_keys -}}
+				{{- $key := . -}}
+				{{- $val := $page.Param $key -}}
+				{{- if or $val (eq $val 0) -}}
+				{{- $label_key := index $field_keys $key -}}
+				{{- $label := index $T $label_key | default (title (humanize $key)) -}}
+				<li class="pq-meta__row">
+					{{ partial "woodland/icon.html" (dict "name" (index $data_icons $key)) }}
+					<div>
+						<span class="pq-meta__label"{{ if isset $T $label_key }} data-pq-t="{{ $label_key }}"{{ end }}>{{ $label }}</span>
+						<div class="pq-meta__values">
+							{{- if reflect.IsSlice $val -}}
+								{{- range $val -}}
+									{{- $text := title (humanize (string .)) -}}
+									{{- $slug := string . -}}
+									{{- if eq $key "playercount" -}}{{- $text = string . -}}{{- end -}}
+									{{- if eq $key "language" -}}
+										{{- $slug = lower $slug -}}{{- $text = upper $slug -}}
+									{{- end -}}
+									<a class="pq-chip" href="{{ printf "/%s/%s/" $key $slug | relLangURL }}">{{ $text }}</a>
+								{{- end -}}
+							{{- else -}}
+								{{- $text := title (humanize (string $val)) -}}
+								{{- $slug := string $val -}}
+								{{- if eq $key "playercount" -}}{{- $text = string $val -}}{{- end -}}
+								{{- $value_key := "" -}}
+								{{- $value_vars := "" -}}
+								{{- if eq $key "price" -}}
+									{{- if eq $val 0 -}}
+										{{- $text = $T.free -}}
+										{{- $value_key = "free" -}}
+									{{- else -}}
+										{{- $text = replace $T.euros "{n}" (string $val) -}}
+										{{- $value_key = "euros" -}}
+										{{- $value_vars = printf `{"n":"%s"}` (string $val) -}}
+									{{- end -}}
+								{{- end -}}
+								{{- if eq $key "playtime" -}}
+									{{- $text = replace $T.minutes "{n}" (string $val) -}}
+									{{- $value_key = "minutes" -}}
+									{{- $value_vars = printf `{"n":"%s"}` (string $val) -}}
+								{{- end -}}
+								{{- if eq $key "language" -}}
+									{{- $slug = lower $slug -}}{{- $text = upper $slug -}}
+								{{- end -}}
+								<a class="pq-chip" href="{{ printf "/%s/%s/" $key $slug | relLangURL }}"{{ if $value_key }} data-pq-t="{{ $value_key }}"{{ with $value_vars }} data-pq-vars='{{ . }}'{{ end }}{{ end }}>{{ $text }}</a>
+							{{- end -}}
+						</div>
+					</div>
+				</li>
+				{{- end -}}
+			{{- end -}}
+		</ul>
+	</section>
+	{{- end -}}
+
+	<section class="pq-panel">
+		<h2 class="pq-panel__title" data-pq-t="info">{{ $T.info }}</h2>
+		<ul class="pq-meta">
+			<li class="pq-meta__row">
+				{{ partial "woodland/icon.html" (dict "name" "i-calendar") }}
+				<div>
+					<span class="pq-meta__label" data-pq-t="date_published">{{ $T.date_published }}</span>
+					<time class="pq-meta__value" datetime="{{ $page.Date.Format "2006-01-02" }}" data-pq-date="{{ $page.Date.Format "2006-01-02" }}">{{ $date_text }}</time>
+				</div>
+			</li>
+			{{- with $page.Params.pressKit -}}
+			<li class="pq-meta__row">
+				{{ partial "woodland/icon.html" (dict "name" "i-book") }}
+				<div>
+					<span class="pq-meta__label" data-pq-t="press_kit">{{ $T.press_kit }}</span>
+					<a class="pq-meta__value" href="{{ . }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener"{{ end }} data-pq-t="go_press_kit">{{ $T.go_press_kit }}</a>
+				</div>
+			</li>
+			{{- end -}}
+			{{- with $page.Params.requirements -}}
+			<li class="pq-meta__row">
+				{{ partial "woodland/icon.html" (dict "name" "i-monitor") }}
+				<div>
+					<span class="pq-meta__label" data-pq-t="requirements">{{ $T.requirements }}</span>
+					<span class="pq-meta__value">{{ . | markdownify }}</span>
+				</div>
+			</li>
+			{{- end -}}
+			{{- with $page.Params.devlog -}}
+			<li class="pq-meta__row">
+				{{ partial "woodland/icon.html" (dict "name" "i-arrow-right") }}
+				<div>
+					<span class="pq-meta__label" data-pq-t="devlog">{{ $T.devlog }}</span>
+					<a class="pq-meta__value" href="{{ . }}" data-pq-t="go_devlog">{{ $T.go_devlog }}</a>
+				</div>
+			</li>
+			{{- end -}}
+			{{- with $page.Params.sourcecode -}}
+			<li class="pq-meta__row">
+				{{ partial "woodland/icon.html" (dict "name" "i-arrow-right") }}
+				<div>
+					<span class="pq-meta__label" data-pq-t="source_code">{{ $T.source_code }}</span>
+					<a class="pq-meta__value" href="{{ . }}" target="_blank" rel="noopener" data-pq-t="read_source_code">{{ $T.read_source_code }}</a>
+				</div>
+			</li>
+			{{- end -}}
+		</ul>
+	</section>
+</div>

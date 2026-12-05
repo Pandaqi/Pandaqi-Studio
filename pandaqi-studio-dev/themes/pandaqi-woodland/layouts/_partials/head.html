@@ -1,0 +1,169 @@
+<head>
+    {{- $ui_lang := partial "func/get-ui-lang.html" . -}}
+    {{- $T := partial "func/i18n.html" . -}}
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    {{/* Apply the stored colour choice before the first paint, and mark the
+         document as scripted so the mobile menu can rely on JavaScript. */}}
+    <script>
+    (function () {
+        var d = document.documentElement;
+        d.className = d.className.replace("no-js", "js");
+        var mode = "light";
+        try {
+            mode = localStorage.getItem("pandaqi-games-display-mode")
+                || (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        } catch (e) { }
+        d.dataset.displayMode = mode;
+        d.style.colorScheme = mode;
+    })();
+    </script>
+
+    {{/* The dictionary for the language this page is rendered in. theme.ts uses
+         it for the few strings it creates at runtime (search facets, dates,
+         the lightbox), in the same language the server already painted. */}}
+    {{ $dict := index site.Data.i18n $ui_lang | default site.Data.i18n.en }}
+    <script type="application/json" id="pq-i18n">{{ $dict | jsonify | safeJS }}</script>
+
+    {{/* The canvas, before the stylesheet arrives: without this the first paint of a cold load is
+         the browser's white (or a cream page in dark mode) rather than the page colour, which is
+         the flash people see on a slow connection. Nothing here affects layout. */}}
+    <style>
+    html { background-color: #FAF5EA; }
+    html[data-display-mode="dark"] { background-color: #1D2522; }
+    </style>
+
+    <!-- Basic metadata stuff -->
+    {{ $title := partial "func/get-page-title.html" . }}
+    {{ $description := partial "func/get-page-description.html" . }}
+    <title>{{ $title }}</title>
+    <meta name="description" content="{{ $description }}">
+
+    <!-- Indexing (the rule itself lives in one partial, so every head agrees on it) -->
+    <meta name="robots" content="{{ partial "func/get-robots.html" . }}">
+    <link rel="canonical" href="{{ .Permalink }}">
+
+    {{/* hreflang for every real translation, plus the early redirect for a
+         visitor who already chose a language. */}}
+    {{ partial "func/language-head.html" . }}
+
+    <!-- Social sharing (OpenGraph + Twitter): header image of the project, or the site banner otherwise -->
+    {{ $social_title := .Title }}
+    {{ if .IsHome }}
+        {{ $social_title = site.Title }}
+    {{ else if or (eq .Kind "taxonomy") (eq .Kind "term") }}
+        {{ $social_title = partial "func/get-taxonomy-label.html" . }}
+    {{ end }}
+
+    {{ $social := partial "func/get-social-image.html" . }}
+    {{ $social_image := $social.url }}
+
+    <meta property="og:type" content="{{ cond .IsHome "website" "article" }}">
+    <meta property="og:site_name" content="{{ site.Title }}">
+    <meta property="og:locale" content="{{ cond (eq $ui_lang "nl") "nl_NL" "en_US" }}">
+    <meta property="og:title" content="{{ $social_title }}">
+    <meta property="og:description" content="{{ $description }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:image" content="{{ $social_image }}">
+    <meta property="og:image:width" content="{{ $social.width }}">
+    <meta property="og:image:height" content="{{ $social.height }}">
+    <meta property="og:image:alt" content="{{ $social.alt }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ $social_title }}">
+    <meta name="twitter:description" content="{{ $description }}">
+    <meta name="twitter:image" content="{{ $social_image }}">
+    <meta name="twitter:image:alt" content="{{ $social.alt }}">
+
+    <!-- Browser/OS details -->
+    <meta name="author" content="Pandaqi">
+    <meta name="theme-color" content="#FAF5EA" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1D2522" media="(prefers-color-scheme: dark)">
+
+    <!-- Structured data, so search engines know what kind of thing this page describes -->
+    {{ $organisation := dict
+        "@type" "Organization"
+        "name" "Pandaqi Studio"
+        "url" site.Home.Permalink
+        "description" "Independent game studio making free print-and-play board games and local multiplayer video games."
+        "logo" ("/theme/webp/favicon.webp" | absURL)
+        "sameAs" (slice "https://pandaqi.itch.io" "https://www.youtube.com/channel/UCUegxnNkcycM67gvyeD4CEQ") }}
+    {{ $schema := false }}
+
+    {{ if .IsHome }}
+        {{ $schema = dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" site.Home.Permalink "description" $description "publisher" $organisation }}
+    {{ else if eq .Type "project" }}
+        {{ $schema_type := "Game" }}
+        {{ if in (.Params.categories | default slice) "video-game" }}{{ $schema_type = "VideoGame" }}{{ end }}
+        {{ $schema = dict "@context" "https://schema.org" "@type" $schema_type "name" .Title "url" .Permalink "description" $description "image" $social_image "datePublished" (.Date.Format "2006-01-02") "inLanguage" $ui_lang "author" $organisation "publisher" $organisation }}
+        {{ with .Params.genres }}{{ $schema = merge $schema (dict "genre" .) }}{{ end }}
+        {{ with .Params.platform }}{{ $schema = merge $schema (dict "gamePlatform" .) }}{{ end }}
+        {{ with .Params.playercount }}
+            {{ if reflect.IsSlice . }}
+                {{ $players := dict "@type" "QuantitativeValue" "minValue" (index . 0) "maxValue" (index . (sub (len .) 1)) }}
+                {{ $schema = merge $schema (dict "numberOfPlayers" $players) }}
+            {{ end }}
+        {{ end }}
+        {{ if isset .Params "price" }}
+            {{ $offer := dict "@type" "Offer" "price" (string .Params.price) "priceCurrency" "EUR" "availability" "https://schema.org/InStock" }}
+            {{ $schema = merge $schema (dict "offers" $offer) }}
+        {{ end }}
+    {{ else if or (eq .Kind "taxonomy") (eq .Kind "term") }}
+        {{ $schema = dict "@context" "https://schema.org" "@type" "CollectionPage" "name" $social_title "url" .Permalink "description" $description "isPartOf" (dict "@type" "WebSite" "name" site.Title "url" site.Home.Permalink) }}
+    {{ end }}
+
+    {{ with $schema }}
+        <script type="application/ld+json">{{ . | jsonify | safeJS }}</script>
+    {{ end }}
+
+    {{/* Breadcrumbs already exist on the page; this is the same trail in the form search engines show
+         instead of a bare URL in the result. */}}
+    {{ if not .IsHome }}
+        {{- $crumbs := slice -}}
+        {{- range $i, $crumb := .Ancestors.Reverse -}}
+            {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add $i 1) "name" (cond $crumb.IsHome $T.home $crumb.Title) "item" $crumb.Permalink) -}}
+        {{- end -}}
+        {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add (len $crumbs) 1) "name" .Title "item" .Permalink) -}}
+        {{- $breadcrumb := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs -}}
+        <script type="application/ld+json">{{ $breadcrumb | jsonify | safeJS }}</script>
+    {{ end }}
+
+    <!-- RSS Feed -->
+    {{ with .OutputFormats.Get "rss" -}}
+        {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
+    {{ end }}
+
+    <!-- Load the theme stylesheet: one bundle, fingerprinted, still one request -->
+    {{ $options := (dict "targetPath" "css/woodland.css" "outputStyle" "compressed" "transpiler" "dartsass") }}
+    {{ $style := resources.Get "sass/woodland.scss" | css.Sass $options | fingerprint }}
+    {{/* A plain stylesheet link, not the preload/onload trick: the async version
+         painted an unstyled page on every navigation. One file, one request. */}}
+    <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+
+    <!-- The page's own stylesheet (tools keep one next to their content), after the theme so its rules
+         win, but still in <head> so it never arrives after the page has been painted -->
+    {{ partial "func/load-page-styles.html" . }}
+
+    <!-- Preload the fonts the first screen actually uses. All three families are `font-display: swap`,
+         so a font that is not there yet is painted in a fallback and then swaps—most visible on the
+         big Elsie titles, which look nothing like their fallback. Requesting them up front means they
+         arrive before the first text does, instead of halfway through reading it. -->
+    <link rel="preload" href="/theme/fonts/Raleway-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/theme/fonts/ElsieSwashCaps-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/theme/fonts/Dosis-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+
+    <!-- Site behaviour (shared with the previous theme): gallery, media, random project, back to top -->
+    {{ $output_url := "/lib/pq-games-functionality.js" }}
+    {{ $opts := dict "minify" (not hugo.IsDevelopment) "sourceMap" (cond hugo.IsDevelopment "external" "") "targetPath" $output_url "target" "es2019" }}
+    {{ $js := resources.Get "/lib/functionality.ts" | js.Build $opts | fingerprint }}
+    <script defer src="{{ $js.RelPermalink }}"></script>
+
+    <!-- Woodland shell behaviour: colour mode, mobile menu, random shortcut -->
+    {{ $theme_opts := dict "minify" (not hugo.IsDevelopment) "targetPath" "/lib/woodland-theme.js" "target" "es2019" }}
+    {{ $js_theme := resources.Get "js/woodland/theme.ts" | js.Build $theme_opts | fingerprint }}
+    <script defer src="{{ $js_theme.RelPermalink }}"></script>
+
+    <!-- Favicon (use default one on regular pages, unique one for game pages) -->
+    {{ $favicon := partial "func/get-favicon.html" . }}
+    <link rel="icon"  type="image/webp" href="{{ $favicon }}">
+</head>

@@ -74,25 +74,25 @@ export const CONFIG =
 
             general_spritesheet:
             {
-                path: "general_spritesheet.webp",
+                path: "general-spritesheet.webp",
                 frames: new Vector2(8,1),
             },
 
             cell_types:
             {
-                path: "cell_types.webp",
+                path: "cell-types.webp",
                 frames: new Vector2(8,4),
             },
 
             cell_types_simplified:
             {
-                path: "cell_types_simplified.webp",
+                path: "cell-types-simplified.webp",
                 frames: new Vector2(8,4),
             },
 
             sidebar_tutorial:
             {
-                path: "sidebar_tutorial.webp",
+                path: "sidebar-tutorial.webp",
             }
         },
     },

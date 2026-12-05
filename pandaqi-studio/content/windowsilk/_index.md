@@ -35,7 +35,7 @@ input: ["controller", "keyboard"]
 devlog: "/blog/videogames/game-jams/devlog-windowsilk/"
 source: https://github.com/Pandaqi/Windowsilk
 
-media: [https://www.youtube.com/embed/AUpIi8ksarQ, assets/ws_sc_1, assets/ws_sc_2, assets/ws_sc_3, assets/ws_sc_4, assets/ws_sc_5, assets/ws_sc_6, assets/ws_sc_7, assets/ws_sc_8, assets/windowsilk-header-narrow]
+media: [https://www.youtube.com/embed/AUpIi8ksarQ, assets/ws-sc-1, assets/ws-sc-2, assets/ws-sc-3, assets/ws-sc-4, assets/ws-sc-5, assets/ws-sc-6, assets/ws-sc-7, assets/ws-sc-8, assets/windowsilk-header-narrow]
 
 ---
 

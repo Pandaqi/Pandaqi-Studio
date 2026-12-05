@@ -45,7 +45,7 @@ Everything in this game happens by executing a tile's action (when you fall thro
 
 The main actions are ADD, DRAW and SCORE. Others are explained on the tile itself.
 
-{{< rules/rules-image src="tile_actions.webp" alt="Examples of the three main actions: ADD, DRAW and SCORE." >}}
+{{< rules/rules-image src="tile-actions.webp" alt="Examples of the three main actions: ADD, DRAW and SCORE." >}}
 
 When you do an **ADD** action,
 * Place a tile from your hand in the waterfall. 

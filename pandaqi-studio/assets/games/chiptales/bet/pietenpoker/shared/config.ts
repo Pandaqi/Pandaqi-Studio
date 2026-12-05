@@ -74,7 +74,7 @@ export const CONFIG =
 
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(2,1)
             },
 
@@ -86,7 +86,7 @@ export const CONFIG =
 
             action_icons:
             {
-                path: "action_icons.webp",
+                path: "action-icons.webp",
                 frames: new Vector2(4,5),
                 loadIf: ["sets.pietjePrecies", "sets.actiepiet"]
             }

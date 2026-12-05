@@ -1,0 +1,32 @@
+{{/* Readable display name of one taxonomy value, in the page's language.
+
+     Examples: difficulty/simple => "Simple" / "Simpel",
+     language/en => "English" / "Engels", ages/everyone => "Everyone" /
+     "Iedereen". Numeric values (players, minutes, prices) stay numeric; the
+     final "Games" sentence is added by get-taxonomy-label. */}}
+{{- $T := partial "func/i18n.html" . -}}
+{{- $plural := .Data.Plural -}}
+{{- $term := .Data.Term -}}
+{{- $slug := replace $term "-" "_" -}}
+{{- $name := "" -}}
+
+{{- if eq $plural "categories" -}}
+	{{- $key := printf "category_%s" $slug -}}
+	{{- $name = index $T $key | default (title (replace $term "-" " ")) -}}
+{{- else if eq $plural "difficulty" -}}
+	{{- $key := printf "difficulty_%s" $slug -}}
+	{{- $title_key := printf "difficulty_%s_title" $slug -}}
+	{{- $name = index $T $title_key | default (index $T $key) | default (title (replace $term "-" " ")) -}}
+{{- else if eq $plural "language" -}}
+	{{- $key := printf "language_%s" (lower $term) -}}
+	{{- $name = index $T $key | default (upper $term) -}}
+{{- else if eq $plural "ages" -}}
+	{{- $key := printf "age_%s" $slug -}}
+	{{- $name = index $T $key | default (title (replace $term "-" " ")) -}}
+{{- else if eq $plural "price" -}}
+	{{- $name = cond (eq $term "0") $T.free $term -}}
+{{- else -}}
+	{{- $name = title (replace $term "-" " ") -}}
+{{- end -}}
+
+{{- return $name -}}

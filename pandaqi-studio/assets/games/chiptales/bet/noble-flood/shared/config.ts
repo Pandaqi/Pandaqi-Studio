@@ -101,13 +101,13 @@ export const CONFIG =
 
             custom_illustrations:
             {
-                path: "custom_illustrations.webp",
+                path: "custom-illustrations.webp",
                 frames: new Vector2(8,2)
             },
 
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(3,1)
             },
 

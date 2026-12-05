@@ -4,7 +4,7 @@ type: "project"
 title: "Keebble: Domino"
 blurb: "A Scrabble-like party game played with dominoes and a font where every letter is also several other letters."
 # blurb: "A word game like Scrabble, but played using letters that change when viewed from different directions. A domino-based entry in the [Keebble Games](/keebble-games/)"
-gamebuddy: "/game-buddy/template/keebble-games/"
+gamebuddy: "https://buddy.pandaqi.com/template/keebble-games/"
 blurbProject: "A 'traditional' game played with dominoes that look like different letters from different sides. Print and cut once, play however often you want."
 weightProject: 30
 
@@ -31,7 +31,7 @@ media: [assets/screenshots/generated-game-page-001, assets/screenshots/generated
 
 ## That's Not A Word!
 
-Having discussions about whether something is a word? Use my [dictionary](/game-buddy/) as your judge.
+Having discussions about whether something is a word? Use my [dictionary](https://buddy.pandaqi.com/) as your judge.
 
 It only contains more common or popular words. Using it will solve this issue for groups endlessly debating what is a valid word!
 

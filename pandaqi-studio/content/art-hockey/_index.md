@@ -32,7 +32,7 @@ playtime: 5
 playercount: [1,2,3,4]
 input: ["touch", "mouse"]
 
-media: [https://www.youtube.com/embed/EnU19uRTz_M, assets/arthockey_1, assets/arthockey_2, assets/arthockey_3, assets/arthockey_4, assets/arthockey_5, assets/arthockey_6, assets/arthockey_7, assets/arthockey_8]
+media: [https://www.youtube.com/embed/EnU19uRTz_M, assets/arthockey-1, assets/arthockey-2, assets/arthockey-3, assets/arthockey-4, assets/arthockey-5, assets/arthockey-6, assets/arthockey-7, assets/arthockey-8]
 
 ---
 
@@ -70,7 +70,7 @@ Defend against attacks from all sides, grab the powerups you need, and deflect t
 
 In case you've forgotten what a powerup does, or want a glimpse of what you can unlock, I present **The Great Library of Powerups!**
 
-{{< content/figure src="assets/powerup_overview" alt="The full library of powerups" >}} 
+{{< content/figure src="assets/powerup-overview" alt="The full library of powerups" >}} 
 
 ## Why Free?
 

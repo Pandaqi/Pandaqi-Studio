@@ -4,7 +4,7 @@ type: "rules"
 
 ## Setup
 
-{{< rules/rules-image-sidebar src="starting_setup_1.webp" alt="Example of starting setup for 4 players. (Deal cards, pick Loyalty, prepare Thronecard and Tell/Discard.)" >}}
+{{< rules/rules-image-sidebar src="starting-setup-1.webp" alt="Example of starting setup for 4 players. (Deal cards, pick Loyalty, prepare Thronecard and Tell/Discard.)" >}}
 
 First, prepare the deck and Player hands.
 
@@ -46,7 +46,7 @@ Then,
 
 All winning cards go into the Tell.
 
-{{< rules/rules-image src="gameplay_1.webp" alt="Example of Voting, deciding which Seeker won, and handling those winning cards." >}}
+{{< rules/rules-image src="gameplay-1.webp" alt="Example of Voting, deciding which Seeker won, and handling those winning cards." >}}
 
 Now handle all remaining cards. (Do so starting from Kaizerseat again, going in the **direction** picked, until no cards are left.)
 
@@ -56,7 +56,7 @@ Now handle all remaining cards. (Do so starting from Kaizerseat again, going in 
 
 That's it! Next round!
 
-{{< rules/rules-image src="gameplay_2.webp" alt="Example of handling the remaining (losing) cards; do its action, or swap places if the action did nothing." >}}
+{{< rules/rules-image src="gameplay-2.webp" alt="Example of handling the remaining (losing) cards; do its action, or swap places if the action did nothing." >}}
 
 {{< rules/rules-example id="turn-kaizerseat" >}}
 

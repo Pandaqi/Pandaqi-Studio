@@ -4,7 +4,7 @@ type: "rules"
 
 ## Setup
 
-{{< rules/rules-image src="starting_setup_1.webp" alt="Example starting setup (for four players)." class="float-right" >}}
+{{< rules/rules-image src="starting-setup-1.webp" alt="Example starting setup (for four players)." class="float-right" >}}
 
 Pick as many Princesses as the number of players. Add all of them to the deck, shuffle, and deal fairly.
 
@@ -32,7 +32,7 @@ Each round,
 
 The Queen gets 1 card of choice (as a **public** card). All winning voters may pick who receives their card, which can be themselves (**public**).
 
-{{< rules/rules-image src="gameplay_1.webp" alt="Example of voting in a round, then checking who won and handling their cards." >}}
+{{< rules/rules-image src="gameplay-1.webp" alt="Example of voting in a round, then checking who won and handling their cards." >}}
 
 For each remaining card, the player must make a choice. (Handle this from the Queenseat again, in clockwise order, until all cards are gone.)
 
@@ -45,7 +45,7 @@ The Queen decides who receives your card (**public**), but they can't pick thems
 Remember that Queenseat is a **position**. Whoever sits there, is currently Queen. As such, when they swap places, they do not remain Queen.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="gameplay_2.webp" alt="Example of how to handle the losing votes, both execute/swap and to whom the card is discarded." >}}
+{{< rules/rules-image src="gameplay-2.webp" alt="Example of how to handle the losing votes, both execute/swap and to whom the card is discarded." >}}
 
 There are, however, two wrinkles.
 
@@ -54,7 +54,7 @@ There are, however, two wrinkles.
 
 That's it! Have fun!
 
-{{< rules/rules-image src="gameplay_3.webp" alt="Examples of the two rules (for voting and swapping) that are always active." >}}
+{{< rules/rules-image src="gameplay-3.webp" alt="Examples of the two rules (for voting and swapping) that are always active." >}}
 
 {{< rules/rules-example id="turn-queenseat" >}}
 

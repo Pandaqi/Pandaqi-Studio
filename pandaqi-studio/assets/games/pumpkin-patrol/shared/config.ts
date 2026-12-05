@@ -89,56 +89,56 @@ export const CONFIG =
 
             people_starter:
             {
-                path: "people_starter.webp",
+                path: "people-starter.webp",
                 frames: new Vector2(8,1),
                 cardSet: true
             },
 
             people_beginner:
             {
-                path: "people_beginner.webp",
+                path: "people-beginner.webp",
                 frames: new Vector2(8,1),
                 cardSet: true
             },
 
             people_advanced:
             {
-                path: "people_advanced.webp",
+                path: "people-advanced.webp",
                 frames: new Vector2(8,1),
                 cardSet: true
             },
 
             people_expert:
             {
-                path: "people_expert.webp",
+                path: "people-expert.webp",
                 frames: new Vector2(8,1),
                 cardSet: true
             },
 
             decorations_starter:
             {
-                path: "decorations_starter.webp",
+                path: "decorations-starter.webp",
                 frames: new Vector2(4,1),
                 cardSet: true
             },
 
             decorations_beginner:
             {
-                path: "decorations_beginner.webp",
+                path: "decorations-beginner.webp",
                 frames: new Vector2(4,1),
                 cardSet: true
             },
 
             treats_starter:
             {
-                path: "treats_starter.webp",
+                path: "treats-starter.webp",
                 frames: new Vector2(4,1),
                 cardSet: true
             },
 
             treats_beginner:
             {
-                path: "treats_beginner.webp",
+                path: "treats-beginner.webp",
                 frames: new Vector2(4,1),
                 cardSet: true
             },

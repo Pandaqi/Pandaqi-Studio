@@ -1,8 +1,51 @@
-baseURL         = "https://pandaqi.com"
-theme           = "pandaqi"
-title       	= "Pandaqi Games | Development Environment"
+baseURL         = "http://localhost:1313/"
+theme           = "pandaqi-woodland"
+title           = "Pandaqi Games | Dev"
 languageCode    = "en-US"
+summaryLength   = 18
 SectionPagesMenu = "main"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 5
+
+# The two frameworks this site is built on are npm packages. Hugo can only
+# `resources.Get` / `js.Build` files inside its own component folders, so their
+# published `dist` folders are mounted into assets/lib: the URLs stay
+# `/lib/pq-game-material/...`, while the code itself only exists in node_modules.
+# Run `bun install` in this folder before `hugo`.
+[module]
+  [[module.mounts]]
+    source = "archetypes"
+    target = "archetypes"
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "node_modules/@pandaqi/pq-game-material/dist"
+    target = "assets/lib/pq-game-material"
+  [[module.mounts]]
+    source = "node_modules/@pandaqi/pq-rulebook/dist"
+    target = "assets/lib/pq-rulebook"
+
+[outputs]
+  home = ["HTML", "RSS", "LLMS"]
+
+[outputFormats.LLMS]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[imaging]
+  resampleFilter = "box"
+  quality = 75
 
 [markup]
   [markup.goldmark]
@@ -13,8 +56,6 @@ SectionPagesMenu = "main"
 [permalinks]
   post = "/:slug/"
 
-# SOURCE: https://discourse.gohugo.io/t/jsconfig-json-clarification/46386
-# SOURCE: https://code.visualstudio.com/docs/languages/jsconfig
 [build]
   noJSConfigInAssets = true
 
@@ -23,23 +64,29 @@ SectionPagesMenu = "main"
   enableGameJS = true
   enableRulesJS = true
 
+  simpleBanners = false
   heroImage = true
-  title = "Pandaqi"
-  subtitle = "Board & Video Game Developer"
+
+  title       = "Pandaqi"
+  subtitle    = "Indie Game Developer"
 
   favicon     = "theme/favicon.png"
 
   description = "The official website of game studio Pandaqi"
   metaDescription = "The official website of game studio Pandaqi"
-  
+
   pageNotFoundTitle = "404 - Page not found"
 
+  num_masks   = 8
+  all_colors  = ["red", "blue", "green", "yellow", "orange", "turquoise", "beige", "purple", "pink", "darkblue", "brown", "white", "black"]
+  slogans     = ["No, the game will not have online multiplayer", "Creating local multiplayer games until someone tells me to stop", "Creator of friendships, destroyer of friendships", "Couch co-op for everyone (who has a couch)", "Helping gamers and non-gamers connect", "Different games for a different experience"]
+
 [taxonomies]
-  category = 'categories'
-  tag = 'tags'
+  categories = 'categories'
+  tags = 'tags'
   platform = 'platform'
-  genre = 'genres'
-  theme = 'themes'
+  genres = 'genres'
+  themes = 'themes'
   language = 'language'
   playtime = 'playtime'
   playercount = 'playercount'

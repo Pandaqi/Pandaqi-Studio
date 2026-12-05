@@ -29,7 +29,7 @@ First, the Liar **states a number** greater than 1.
 
 Then everyone rolls their dice: shuffle every pile and secretly look at the card on top.
 
-{{< rules/rules-image src="gameplay_dicebreak.webp" alt="Example of stating a number and then breaking your deck into that many dice." >}}
+{{< rules/rules-image src="gameplay-dicebreak.webp" alt="Example of stating a number and then breaking your deck into that many dice." >}}
 
 Starting from the Liar, in clockwise turns, players must now **guess** what's on the table. This includes _all_ dice, not just their own.
 
@@ -46,7 +46,7 @@ The loser of a round **discards** all the cards from one of their dice. They bec
 
 That's it, have fun!
 
-{{< rules/rules-image src="gameplay_guess.webp" alt="Example of guessing (higher) in turn until someone challenges and someone loses." >}}
+{{< rules/rules-image src="gameplay-guess.webp" alt="Example of guessing (higher) in turn until someone challenges and someone loses." >}}
 
 
 ## Upgrades
@@ -68,7 +68,7 @@ You might need the expansions to have enough cards for this, if you have a high 
 
 ### Wildcards
 
-{{< rules/rules-image-sidebar src="expansion_wildcards.webp" alt="Example of how wildcards work." >}}
+{{< rules/rules-image-sidebar src="expansion-wildcards.webp" alt="Example of how wildcards work." >}}
 
 This expansion adds a tiny bit of extra material: Wildcards. 
 
@@ -90,7 +90,7 @@ During setup, create piles (of regular and power cards combined) per number (1 t
 It's fine to only include a few power cards---not all---if your group thinks there are too many special actions.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="expansion_powercards.webp" alt="Example of how power cards work and how to guess around them." >}}
+{{< rules/rules-image src="expansion-powercards.webp" alt="Example of how power cards work and how to guess around them." >}}
 
 How do Power Cards work?
 

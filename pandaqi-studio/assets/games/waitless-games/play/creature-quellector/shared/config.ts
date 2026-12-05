@@ -76,61 +76,61 @@ export const CONFIG =
         {
             creatures_1: 
             {
-                path: "quellector_creatures_1.webp",
+                path: "quellector-creatures-1.webp",
                 frames: new Vector2(8,2),
                 enableCaching: true,
             },
 
             creatures_2: 
             {
-                path: "quellector_creatures_2.webp",
+                path: "quellector-creatures-2.webp",
                 frames: new Vector2(8,2),
                 enableCaching: true,
             },
 
             creatures_3: 
             {
-                path: "quellector_creatures_3.webp",
+                path: "quellector-creatures-3.webp",
                 frames: new Vector2(8,2),
                 enableCaching: true,
             },
 
             backgrounds_1: 
             {
-                path: "quellector_backgrounds_1.webp",
+                path: "quellector-backgrounds-1.webp",
                 frames: new Vector2(8,2),
                 enableCaching: true,
             },
 
             backgrounds_2: 
             {
-                path: "quellector_backgrounds_2.webp",
+                path: "quellector-backgrounds-2.webp",
                 frames: new Vector2(8,2),
                 enableCaching: true,
             },
 
             backgrounds_3: 
             {
-                path: "quellector_backgrounds_3.webp",
+                path: "quellector-backgrounds-3.webp",
                 frames: new Vector2(8,2),
                 enableCaching: true,
             },
 
             icons: 
             {
-                path: "quellector_types.webp",
+                path: "quellector-types.webp",
                 frames: new Vector2(8,2)
             },
 
             icons_actions: 
             {
-                path: "quellector_actions.webp",
+                path: "quellector-actions.webp",
                 frames: new Vector2(8,2)
             },
 
             counter_icon: 
             {
-                path: "counter_icon.webp",
+                path: "counter-icon.webp",
             },
 
             comica: 

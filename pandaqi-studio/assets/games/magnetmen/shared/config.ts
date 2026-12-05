@@ -112,7 +112,7 @@ export const CONFIG =
 
             base_simplified:
             {
-                path: "base_simplified.webp",
+                path: "base-simplified.webp",
                 frames: new Vector2(8,1),
                 set: true
             },
@@ -126,7 +126,7 @@ export const CONFIG =
 
             advanced_simplified:
             {
-                path: "advanced_simplified.webp",
+                path: "advanced-simplified.webp",
                 frames: new Vector2(8,1),
                 set: true
             },
@@ -140,7 +140,7 @@ export const CONFIG =
 
             expert_simplified:
             {
-                path: "expert_simplified.webp",
+                path: "expert-simplified.webp",
                 frames: new Vector2(8,1),
                 set: true
             },

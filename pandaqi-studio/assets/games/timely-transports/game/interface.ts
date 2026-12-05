@@ -49,7 +49,7 @@ export default class Interface {
             planesAndTrainsDisabled: true,
             cityNames: [],
             difficultyIndex: 0,
-            upgradeButtonPath: CONFIG._resources.base + "upgrade_button.webp",
+            upgradeButtonPath: CONFIG._resources.base + "upgrade-button.webp",
             addGlobalTimer: false,
             eventsEnabled: false,
 		}
@@ -113,7 +113,7 @@ export default class Interface {
         const shouldPlay = (this.config.playerRank == 1);
         if(!shouldPlay) { return; }
 
-        this.ambienceSound = this.game.audio.play("jungle_ambience_2", { loop: true, volume: 0.68 });
+        this.ambienceSound = this.game.audio.play("jungle-ambience-2", { loop: true, volume: 0.68 });
     }
 
     stopAmbienceSound()

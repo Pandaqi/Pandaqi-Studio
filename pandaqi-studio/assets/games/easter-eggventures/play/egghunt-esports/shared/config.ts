@@ -60,7 +60,7 @@ export const CONFIG:Record<string,any> =
         {
             special_eggs:
             {
-                path: "special_eggs.webp",
+                path: "special-eggs.webp",
                 frames: new Vector2(8,2),
                 loadIf: ["sets.specialEggs"],
             },

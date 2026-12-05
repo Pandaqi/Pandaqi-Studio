@@ -61,7 +61,7 @@ export const CONFIG:Record<string,any> =
 
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(5,1)
             },
 

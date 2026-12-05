@@ -94,13 +94,13 @@ export const CONFIG : WonderingWitchesConfig =
 
             ingredient_spritesheet:
             {
-                path: "ingredient_spritesheet.webp",
+                path: "ingredient-spritesheet.webp",
                 frames: new Vector2(10,1)
             },
 
             special_cell_spritesheet:
             {
-                path: "special_cell_spritesheet.webp",
+                path: "special-cell-spritesheet.webp",
                 frames: new Vector2(8,1)
             }
         }

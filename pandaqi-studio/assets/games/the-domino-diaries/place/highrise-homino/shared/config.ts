@@ -121,7 +121,7 @@ export const CONFIG =
 
             mission_tiles:
             {
-                path: "mission_tiles.webp",
+                path: "mission-tiles.webp",
                 frames: new Vector2(2,1),
             },
 

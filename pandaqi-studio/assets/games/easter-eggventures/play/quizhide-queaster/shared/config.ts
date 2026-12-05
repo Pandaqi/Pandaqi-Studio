@@ -49,7 +49,7 @@ export const CONFIG:Record<string,any> =
         {
             clue_cards:
             {
-                path: "clue_cards.webp",
+                path: "clue-cards.webp",
                 frames: new Vector2(11,8),
             },
 

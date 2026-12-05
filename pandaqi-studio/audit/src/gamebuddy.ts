@@ -18,8 +18,9 @@ const studioDir = resolve(auditDir, "..");
 const contentDir = join(studioDir, "content");
 const defaultManifest = resolve(studioDir, "..", "..", "..", "Shared", "pq-game-buddy", "dist", "templates.json");
 
-// `/game-buddy/template/<id>/` is the canonical link; the hash form still resolves in the app.
-const LINK = /^\/game-buddy\/(?:template\/([a-z0-9-]+)\/|#\/template\/([a-z0-9-]+))$/;
+// `https://buddy.pandaqi.com/template/<id>/` is the canonical link since Game Buddy moved to its
+// own subdomain. The old pandaqi.com paths still redirect there, so they are accepted too.
+const LINK = /^(?:https:\/\/buddy\.pandaqi\.com\/template\/([a-z0-9-]+)\/|\/game-buddy\/(?:template\/([a-z0-9-]+)\/|#\/template\/([a-z0-9-]+)))$/;
 
 const args = process.argv.slice(2);
 const strict = args.includes("--strict");
@@ -75,11 +76,11 @@ for(const file of walk(contentDir))
     const line = lineOf(text, (match.index as number) ?? 0);
     const value = match[1];
     const parsed = value.match(LINK);
-    const id = parsed?.[1] ?? parsed?.[2] ?? "";
+    const id = parsed?.[1] ?? parsed?.[2] ?? parsed?.[3] ?? "";
 
     if(!id)
     {
-        findings.push({ severity: "error", file: rel, line, message: `"${value}" is not a template link (expected /game-buddy/template/<id>/)` });
+        findings.push({ severity: "error", file: rel, line, message: `"${value}" is not a template link (expected https://buddy.pandaqi.com/template/<id>/)` });
         continue;
     }
     used.add(id);

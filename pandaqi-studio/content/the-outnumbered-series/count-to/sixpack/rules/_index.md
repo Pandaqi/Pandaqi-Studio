@@ -4,7 +4,7 @@ type: "rules"
 
 ## Setup
 
-{{< rules/rules-image src="starting_setup.webp" alt="Example starting setup (for three players)." class="float-right" >}}
+{{< rules/rules-image src="starting-setup.webp" alt="Example starting setup (for three players)." class="float-right" >}}
 
 Each player picks their favorite pack: 6 cards with the same icon. (See [Packs](#packs) for what they do and recommendations.)
 
@@ -36,18 +36,18 @@ With 2 players, each player picks **two** cards from their hand (if possible).
 
 Any **duplicate** cards are removed. Then handle the cards from **lowest** to **highest**.
 
-{{< rules/rules-image src="gameplay_1_reveal_and_remove.webp" alt="Start of a round: pick, reveal, remove duplicates." >}}
+{{< rules/rules-image src="gameplay-1-reveal-and-remove.webp" alt="Start of a round: pick, reveal, remove duplicates." >}}
 
 Each card is placed on the pile with the closest number _below_ it.
 
 * Such a **pile doesn't exist**? Claim any pile you want. If a pile exists with the _same number_, however, take the card back into your hand instead.
 * You **played the extreme card** (6)? Claim that pile.
 
-**Claiming** a pile means that the pile is removed. Any cards that show a hand icon (<span style="display: inline-block; width: 32px; height: 32px;"><img src="../assets/hand_icon.webp" style="width:32px; height:32px; margin-bottom: -8px;"></span>) go into your hand. The card you played starts a new pile in its place.
+**Claiming** a pile means that the pile is removed. Any cards that show a hand icon (<span style="display: inline-block; width: 32px; height: 32px;"><img src="../assets/hand-icon.webp" style="width:32px; height:32px; margin-bottom: -8px;"></span>) go into your hand. The card you played starts a new pile in its place.
 
 That's it! Have fun!
 
-{{< rules/rules-image src="gameplay_2_place_or_claim.webp" alt="End of a round: handle cards from low to high. Place, claim, or take back." >}}
+{{< rules/rules-image src="gameplay-2-place-or-claim.webp" alt="End of a round: handle cards from low to high. Place, claim, or take back." >}}
 
 {{< rules/rules-example id="turn" >}}
 
@@ -71,7 +71,7 @@ Before handling each card, count the number of (visible) reverse cards. If **odd
 
 When claiming a pile, hands are also reversed. (A card with no hand, now counts as a hand. A card with a hand icon does not.)
 
-{{< rules/rules-image src="pack_reverse.webp" alt="Example of a turn with the reverse active." >}}
+{{< rules/rules-image src="pack-reverse.webp" alt="Example of a turn with the reverse active." >}}
 
 {{< rules/rules-example id="turn-with-reverse" >}}
 
@@ -97,7 +97,7 @@ This might mean that you don't pick cards simultaneously anymore!
 * If any players revealed cards, they must pick a card _first_. Go in order of their lowest revealed card (from low to high).
 * If multiple players have the _same_ lowest revealed card, they _must_ play that one.
 
-{{< rules/rules-image src="pack_seethrough.webp" alt="Examples of the (three) rules of seethrough cards." >}}
+{{< rules/rules-image src="pack-seethrough.webp" alt="Examples of the (three) rules of seethrough cards." >}}
 
 
 ### Late Arrival
@@ -117,7 +117,7 @@ While visible, the sheriff's number becomes the **new extreme**.
 If multiple sheriffs are visible, all their numbers count as an extreme with which you can claim a pile.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="pack_sheriff.webp" alt="Examples of the (three) rules of sheriff cards." >}}
+{{< rules/rules-image src="pack-sheriff.webp" alt="Examples of the (three) rules of sheriff cards." >}}
 
 
 ### Veto
@@ -138,7 +138,7 @@ Has **two numbers**.
 * If multiple supernumbers are played, they _all_ count as "duplicates" of each other. (They go away before checking any other duplicates.)
 * When on top of a pile, both numbers are true at once.
 
-{{< rules/rules-image src="pack_supernumber.webp" alt="Example of using the supernumber card (when playing, and when on top of a pile)." >}}
+{{< rules/rules-image src="pack-supernumber.webp" alt="Example of using the supernumber card (when playing, and when on top of a pile)." >}}
 
 
 ### Biting Hand
@@ -176,7 +176,7 @@ When played, grab **part of its pile** and place it **on top of another**. Do th
 
 If you grab the _whole_ pile, leave this card to start a new one. (There must always be exactly three piles on the table.) 
 
-{{< rules/rules-image src="pack_piledriver.webp" alt="Example of using the piledriver card." >}}
+{{< rules/rules-image src="pack-piledriver.webp" alt="Example of using the piledriver card." >}}
 
 
 ### Copycat
@@ -198,6 +198,6 @@ If play is reversed, it **subtracts** its number. (Any number below 1, is rounde
 
 Additionally, you may attach any number of Calculator cards to the actual card you play. These change its number in the same way. (When placed on the pile, place all attached calculator cards first, then the regular card on top.)
 
-{{< rules/rules-image src="pack_calculator.webp" alt="Example of using the Calculator card (in different ways)" >}}
+{{< rules/rules-image src="pack-calculator.webp" alt="Example of using the Calculator card (in different ways)" >}}
 
 

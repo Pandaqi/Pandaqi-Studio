@@ -30,7 +30,7 @@ Je mag nooit een ronde beginnen met meer of minder dan 6 handkaarten.
 
 _Bijvoorbeeld: aan het begin van het spel heeft nog niemand iets gescoord natuurlijk. Dus slaat iedereen die eerste stap over en krijgt gewoon 6 handkaarten van de stapel._
 
-{{< rules/rules-image src="gameplay_round.webp" alt="Voorbeeld van hoe een ronde in het algemeen verloopt." >}}
+{{< rules/rules-image src="gameplay-round.webp" alt="Voorbeeld van hoe een ronde in het algemeen verloopt." >}}
 
 Herhaal dan onderstaande 3 keer.
 
@@ -59,7 +59,7 @@ Dit spel kent maar **twee mogelijke combinaties**.
 * Zoveel mogelijk kaarten van dezelfde kleur.
 * Of zoveel mogelijk kaarten met hetzelfde getal.
 
-{{< rules/rules-image src="gameplay_scoring.webp" alt="Voorbeeld van welke combinaties wel of niet scoren, en hoe je zo de ronde afhandelt." >}}
+{{< rules/rules-image src="gameplay-scoring.webp" alt="Voorbeeld van welke combinaties wel of niet scoren, en hoe je zo de ronde afhandelt." >}}
 
 Hierbij winnen _meer kaarten_ dus van _minder kaarten_. Bij gelijkspel winnen _getallen_ van _kleuren_, en _hoger getal_ van _lager getal_. 
 
@@ -77,7 +77,7 @@ Heb je het basisspel onder de knie en ben je op zoek naar meer? Probeer dan deze
 
 ### Surprises!
 
-{{< rules/rules-image-sidebar src="variant_surprise.webp" alt="Voorbeeld van icoontje voor surprise op kaarten." >}}
+{{< rules/rules-image-sidebar src="variant-surprise.webp" alt="Voorbeeld van icoontje voor surprise op kaarten." >}}
 
 Er zijn eigenlijk drie manieren om dit spel te gebruiken voor een **volledige surpriseavond**.
 
@@ -113,7 +113,7 @@ Elke regel is optioneel en staat op zichzelf. Je hoeft ze zeker niet allemaal _t
 * Aan het eind van elke ronde mag men nu _kiezen_ of ze hun handkaarten willen behouden, of allemaal weggooien (voor nieuwe kaarten volgende ronde).
 * Als deze handlimiet is genoemd, dan hoef je _niet_ te stoppen als je bod te laag is maar je zit aan je maximale kaartlimiet.
 
-{{< rules/rules-image-sidebar src="variant_biedregel.webp" alt="Visualisatie van de Biedregel en Remiseregel." >}}
+{{< rules/rules-image-sidebar src="variant-biedregel.webp" alt="Visualisatie van de Biedregel en Remiseregel." >}}
 
 **Biedregel:** als je een kaart inzet met geldicoontje, heb je een keuze: "meer inzet" of "meer handkaarten".
 
@@ -126,7 +126,7 @@ Elke regel is optioneel en staat op zichzelf. Je hoeft ze zeker niet allemaal _t
 
 ### Uitbreiding: Actiepiet
 
-{{< rules/rules-image-sidebar src="uitbreiding_actiekaarten.webp" alt="Voorbeeld van een actiekaart en hoe je die gebruikt." >}}
+{{< rules/rules-image-sidebar src="uitbreiding-actiekaarten.webp" alt="Voorbeeld van een actiekaart en hoe je die gebruikt." >}}
 
 Deze uitbreiding voegt speciale kaarten toe met een _actie_ erop. Dit staat op de kaart zelf geschreven. 
 
@@ -138,7 +138,7 @@ Je kan er zo veel of zo weinig toevoegen aan je spel als gewenst. Sommige zijn m
 
 ### Uitbreiding: Pietje Precies
 
-{{< rules/rules-image-sidebar src="uitbreiding_pietjeprecies.webp" alt="Voorbeeld van mogelijke combinaties en hoe Pietje Precies dit beïnvloedt." >}}
+{{< rules/rules-image-sidebar src="uitbreiding-pietjeprecies.webp" alt="Voorbeeld van mogelijke combinaties en hoe Pietje Precies dit beïnvloedt." >}}
 
 Deze uitbreiding heeft één cruciale nieuwe regel: 
 

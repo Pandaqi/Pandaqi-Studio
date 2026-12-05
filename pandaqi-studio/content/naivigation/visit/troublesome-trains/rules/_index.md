@@ -74,7 +74,7 @@ You incur **1 damage** in any of the following situations.
 * A train tries to **leave the map**.
 * Two trains **collide** ( = a train enters a tile that already has another train).
 
-{{< rules/rules-image src="gameplay_moving_visiting.webp" alt="How to move and deliver trains, how to do it badly and take damage, and how to change the map over time." >}}
+{{< rules/rules-image src="gameplay-moving-visiting.webp" alt="How to move and deliver trains, how to do it badly and take damage, and how to change the map over time." >}}
 
 When moving trains, the **Switch Tile** is crucial. 
 
@@ -99,7 +99,7 @@ The following vehicle cards are available.
 * **Switch**: rotate the Switch Tile.
 * **Map**: rotate 1 map tile; or replace 1 map tile from deck.
 
-{{< rules/rules-image src="vehicle_cards.webp" alt="Examples for the Vehicle Cards present in the base game." >}}
+{{< rules/rules-image src="vehicle-cards.webp" alt="Examples for the Vehicle Cards present in the base game." >}}
 
 Because all the vehicle cards allow _choice_ when executing, there's a single major change from the core Naivigation rules: **whoever played the card makes the decisions for it**. (Instead of the start player deciding for all.)
 
@@ -118,7 +118,7 @@ During **setup**, pick any one train to become the **Leading Train**.
 * If the Leading Train moves, it takes all trains on the same tile with it.
 * A train attached to the Leading Train can't move independently anymore. The only way to cut the connection is by playing a Disengage card (see below).
 
-{{< rules/rules-image src="expansion_leaders_followers.webp" alt="Example of how to pick and use a Leading Train, as well as the new Vehicle Cards helping with that." >}}
+{{< rules/rules-image src="expansion-leaders-followers.webp" alt="Example of how to pick and use a Leading Train, as well as the new Vehicle Cards helping with that." >}}
 
 
 ### Animals & Crossings
@@ -133,12 +133,12 @@ During **gameplay**,
 * If a train _collides_ with an animal, remove the animal and take **2 damage**.
 * If a new crossing is added, place a new animal on it.
 
-{{< rules/rules-image src="expansion_animals_crossings.webp" alt="Examples of how to place and move Animals, and how to deal with (almost) hitting them." >}}
+{{< rules/rules-image src="expansion-animals-crossings.webp" alt="Examples of how to place and move Animals, and how to deal with (almost) hitting them." >}}
 
 
 ### Rails & Fails
 
-{{< rules/rules-image-sidebar src="expansion_rails_fails.webp" alt="All different rail types explained." >}}
+{{< rules/rules-image-sidebar src="expansion-rails-fails.webp" alt="All different rail types explained." >}}
 
 This expansion adds tiles with different **types of rails**. Their special powers apply to trains moving over them.
 
@@ -160,7 +160,7 @@ If playing with a Leading Train, just make the 1st Train Tile the lead.
 
 When **moving** a train, you only consider the Switch Symbols when the track splits (3-way or 4-way split). Otherwise, the train follows its Train Tile.
 
-{{< rules/rules-image src="expansion_direction_delay.webp" alt="Examples of the Train Tiles and how they modify movement on simple rails, as well as the new Vehicle Card that controls this." >}}
+{{< rules/rules-image src="expansion-direction-delay.webp" alt="Examples of the Train Tiles and how they modify movement on simple rails, as well as the new Vehicle Card that controls this." >}}
 
 For an even bigger challenge (_optional_): even on split tracks, "forward" and "backward" still matter! For example, if you choose the "Square" direction, but your Train Tile is set to Backward, then you actually move in the _opposite_ direction.
 

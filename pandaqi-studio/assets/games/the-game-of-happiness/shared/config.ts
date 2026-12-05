@@ -84,7 +84,7 @@ export const CONFIG =
 
             tintable_templates:
             {
-                path: "tintable_templates.webp",
+                path: "tintable-templates.webp",
                 frames: new Vector2(2,1)
             }
         },

@@ -33,7 +33,7 @@ themes: ["pixel-art"]
 			<p>Start the game on a computer, connect all smartphone(s), and play begins!</p>
 		</div>
 		<div class="right-side image-side">
-			<img src="webp/peerfulProject.webp" />
+			<img src="assets/peerfulProject.webp" alt="A computer screen showing the game, with three smartphones below it acting as controllers." />
 		</div>
 	</div>
 </section>
@@ -41,7 +41,7 @@ themes: ["pixel-art"]
 <section>
 	<div class="two-sided-container">
 		<div class="left-side image-side">
-			<img src="webp/peerfulProject-largerFavicon.webp" />
+			<img src="assets/peerfulProject-largerFavicon.webp" alt="The Peerful Project logo: two pink pixel-art characters on a green hill." />
 		</div>
 		<div class="right-side">
 			<h2>No installation, no controllers</h2>
@@ -51,7 +51,7 @@ themes: ["pixel-art"]
 	</div>
 </section>
 
-<section class="hero-image" style="background-position: center top; background-image: linear-gradient(rgba(69, 9, 32, 0.75), rgba(69, 9, 32, 0.75)), url(webp/peerfulProject-headerGames.webp);">
+<section class="hero-image" style="background-position: center top; background-image: linear-gradient(rgba(69, 9, 32, 0.75), rgba(69, 9, 32, 0.75)), url(assets/peerfulProject-headerGames.webp);">
 	<div class="center-text">
 		<a name="gamelist" class="pageAnchor"></a>
 		<h1>Games</h1>

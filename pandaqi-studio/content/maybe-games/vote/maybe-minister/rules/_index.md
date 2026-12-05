@@ -32,7 +32,7 @@ From start player, take clockwise turns. Each turn has three simple phases: _pro
 
 ### Propose
 
-{{< rules/rules-image-sidebar src="gameplay_propose.webp" alt="Example of how make a new proposal on your turn." >}}
+{{< rules/rules-image-sidebar src="gameplay-propose.webp" alt="Example of how make a new proposal on your turn." >}}
 
 On your turn, **make a proposal**.
 * Place 2--5 cards from your hand faceup on the table.
@@ -60,12 +60,12 @@ On cards you've won, only the side pointing up ( = away from you) is the one tha
 The term "flipping" a card means rotating it so the other side is up.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="gameplay_vote.webp" alt="Example of how to vote on the proposal, then handle REJECTED or ACCEPTED result." >}}
+{{< rules/rules-image src="gameplay-vote.webp" alt="Example of how to vote on the proposal, then handle REJECTED or ACCEPTED result." >}}
 
 
 ### Collect
 
-{{< rules/rules-image-sidebar src="gameplay_collect.webp" alt="Example of how to collect (and store) your new Votes at the end of each round." >}}
+{{< rules/rules-image-sidebar src="gameplay-collect.webp" alt="Example of how to collect (and store) your new Votes at the end of each round." >}}
 
 Everyone collects **new votes**. 
 * Sum the number of icons on your **support** cards. If above 0, draw that number of Votes. If below 0, you lose that number of Votes.
@@ -102,7 +102,7 @@ This basic rule, of course, can change when certain Laws are passed.
 
 ### Undecided Voters
 
-{{< rules/rules-image-sidebar src="undecided_voters.webp" alt="Examples of the newly added 4th phase: Move Votes (and the two ways to do it)." >}}
+{{< rules/rules-image-sidebar src="undecided-voters.webp" alt="Examples of the newly added 4th phase: Move Votes (and the two ways to do it)." >}}
 
 This expansion needs no extra material. (You _can_ add Law cards that specifically target this mechanic.)
 

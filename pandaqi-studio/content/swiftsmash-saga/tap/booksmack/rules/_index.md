@@ -65,14 +65,14 @@ Below are the changes for this variant.
 * If it's currently the "lowest card", steal a card from another player. (Either blindly from their hand, or the latest card they played in front of them.)
 * If you spell a word, you win all cards played: they go into your Library.
 
-{{< rules/rules-image src="variant_turn_based.webp" alt="Example of how to play the turn-based variant and how to score at the end." >}}
+{{< rules/rules-image src="variant-turn-based.webp" alt="Example of how to play the turn-based variant and how to score at the end." >}}
 
 
 ### Expansion: Power Punctuation
 
 This expansion adds **punctuation cards**. Their powers are also written on the cards.
 
-{{< rules/rules-image src="expansion_punctuation.webp" alt="Examples of the powers of all punctuation cards (period, question mark, exclamation mark)." >}}
+{{< rules/rules-image src="expansion-punctuation.webp" alt="Examples of the powers of all punctuation cards (period, question mark, exclamation mark)." >}}
 
 
 ### Expansion: Nifty Numbers
@@ -90,7 +90,7 @@ For example, the number "E" is at position 5 of the alphabet. Any number card of
 
 This expansion adds more **uncommon glyphs and symbols**. Their actions are simple and explained on the card. The image below merely clarifies the hardest ones.
 
-{{< rules/rules-image src="expansion_glyphs.webp" alt="Examples of how to use some of the harder special glyph powers." >}}
+{{< rules/rules-image src="expansion-glyphs.webp" alt="Examples of how to use some of the harder special glyph powers." >}}
 
 
 ### Expansion: Cursed Critics

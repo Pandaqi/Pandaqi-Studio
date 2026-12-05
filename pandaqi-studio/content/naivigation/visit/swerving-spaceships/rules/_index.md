@@ -75,7 +75,7 @@ The map **wraps around**: flying off of one side makes you reappear on the other
 
 Whenever you move **diagonally**, you must choose which of the two directions (horizontally or vertically) you want to take. Actual diagonal movement doesn't exist.
 
-{{< rules/rules-image src="gameplay_moving_visiting.webp" alt="Example of the rules around collecting planets and moving through space." >}}
+{{< rules/rules-image src="gameplay-moving-visiting.webp" alt="Example of the rules around collecting planets and moving through space." >}}
 
 
 
@@ -90,7 +90,7 @@ The following vehicle cards are in the base game.
   * Find the closest planet. (If tied, pick one.)
   * Move one tile closer to that planet.
 
-{{< rules/rules-image src="vehicle_cards.webp" alt="Examples of how to execute the three possible movement cards." >}}
+{{< rules/rules-image src="vehicle-cards.webp" alt="Examples of how to execute the three possible movement cards." >}}
 
 
 ## Upgrades
@@ -99,7 +99,7 @@ It's recommended to add these expansions in order, as they get progressively har
 
 ### Shields & Asteroids
 
-{{< rules/rules-image-sidebar src="expansion_shields_asteroids.webp" alt="Examples of how to use all the new tiles/cards in the Shields expansion." >}}
+{{< rules/rules-image-sidebar src="expansion-shields-asteroids.webp" alt="Examples of how to use all the new tiles/cards in the Shields expansion." >}}
 
 Add the following map tiles.
 * **Asteroids:** if you fly into this tile, take 1 damage.
@@ -126,7 +126,7 @@ Add the following vehicle card.
   * If this is a planet, you immediately lost the game! 
   * If this tile contained another spaceship (when playing with two teams), they take 2 damage.
 
-{{< rules/rules-image src="expansion_weapons_aliens.webp" alt="Examples of how to use all the new tiles/cards in the Weapons expansion." >}}
+{{< rules/rules-image src="expansion-weapons-aliens.webp" alt="Examples of how to use all the new tiles/cards in the Weapons expansion." >}}
 
 
 ### Trade & Technology
@@ -148,6 +148,6 @@ If you have a planet property requiring a resource, make sure that resource is a
 Add the following vehicle cards
 * **Hyper**: move to one edge of the map ( = one end of your row or column)
 
-{{< rules/rules-image src="expansion_trade_tech.webp" alt="Examples of how to use all the new tiles/cards in the Trade expansion." >}}
+{{< rules/rules-image src="expansion-trade-tech.webp" alt="Examples of how to use all the new tiles/cards in the Trade expansion." >}}
 
 

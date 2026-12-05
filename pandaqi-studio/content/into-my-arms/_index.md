@@ -34,7 +34,7 @@ playercount: [1,2]
 input: ["keyboard", "touch"]
 source: https://github.com/Pandaqi/Into-My-Arms
 
-media: [https://www.youtube.com/embed/L3HQCfPT7n8, assets/ima_1, assets/ima_2, assets/ima_3, assets/ima_4, assets/ima_5, assets/ima_6, assets/ima_7, assets/video/intomyarms_video]
+media: [https://www.youtube.com/embed/L3HQCfPT7n8, assets/ima-1, assets/ima-2, assets/ima-3, assets/ima-4, assets/ima-5, assets/ima-6, assets/ima-7, assets/video/intomyarms-video]
 
 ---
 

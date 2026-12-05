@@ -16,7 +16,7 @@ tags: ["cooperative", "hybrid"]
 <button id="refreshClickOff">Stop Alarm</button>
 <button id="startGameBtn">Start Game</button>
 
-<audio muted="true" loop="true" id="alarmSound" src="gamesites/clouds-and-babies/alarm_sound.mp3" preload="auto"></audio>
+<audio muted="true" loop="true" id="alarmSound" src="gamesites/clouds-and-babies/alarm-sound.mp3" preload="auto"></audio>
 
 <script>
 	var startTime = 5*60;

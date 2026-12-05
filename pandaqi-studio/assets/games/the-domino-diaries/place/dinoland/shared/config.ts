@@ -113,14 +113,14 @@ export const CONFIG =
             // To prevent me from having to load this entire image when I don't need 99% of it; this is just the sprites needed for the expansion
             asteroid_tiles:
             {
-                path: "asteroid_tiles.webp",
+                path: "asteroid-tiles.webp",
                 frames: new Vector2(4,4),
                 loadIf: ["sets.asteroid"]
             },
 
             impact_tiles:
             {
-                path: "impact_tiles.webp",
+                path: "impact-tiles.webp",
                 frames: new Vector2(4,4),
                 loadIf: ["sets.impact"]
             },

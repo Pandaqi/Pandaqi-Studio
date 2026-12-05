@@ -36,7 +36,7 @@ Now take clockwise turns from the Dealer picking contracts. Continue until all p
 * Everyone else **may** pick one on their turn.
 * When you're satisfied with your contract(s), say "pass" and you get no more turns this phase.
 
-{{< rules/rules-image src="action_deal.webp" alt="Example of the DEAL phase: lay out cards, pick wildcard, pick contracts." >}}
+{{< rules/rules-image src="action-deal.webp" alt="Example of the DEAL phase: lay out cards, pick wildcard, pick contracts." >}}
 
 
 ### Play
@@ -55,7 +55,7 @@ There are a few exceptions to this.
 * The maximum map size is 5 by 5 cards.
 * If you can't legally play a card, reveal a card from your hand and discard it.
 
-{{< rules/rules-image src="action_play.webp" alt="Example of the PLAY phase: play valid cards (depending on neighbors), or discard if you can't." >}}
+{{< rules/rules-image src="action-play.webp" alt="Example of the PLAY phase: play valid cards (depending on neighbors), or discard if you can't." >}}
 
 
 ### Score
@@ -76,7 +76,7 @@ Finally, a few clarifications on terminology in the contracts:
 
 The Dealer moves one player clockwise. Next round!
 
-{{< rules/rules-image src="action_score.webp" alt="Example of the SCORE phase: what exactly is meant by some of the harder contracts, and how this impacts scoring (at the end)." >}}
+{{< rules/rules-image src="action-score.webp" alt="Example of the SCORE phase: what exactly is meant by some of the harder contracts, and how this impacts scoring (at the end)." >}}
 
 
 

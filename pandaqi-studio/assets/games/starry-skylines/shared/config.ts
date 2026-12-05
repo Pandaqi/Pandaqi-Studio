@@ -31,7 +31,7 @@ export const CONFIG =
             // the nine major planets for this game
             starry_planets:
             {
-                path: "starry_planets.webp",
+                path: "starry-planets.webp",
                 frames: new Vector2(9,1),
             },
 
@@ -102,7 +102,7 @@ export const CONFIG =
 
             flower_icon:
             {
-                path: "flower_icon.webp"
+                path: "flower-icon.webp"
             },
         }
     },

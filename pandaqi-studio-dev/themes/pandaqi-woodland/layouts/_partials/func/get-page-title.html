@@ -1,0 +1,26 @@
+{{- $T := partial "func/i18n.html" . -}}
+{{ $title := .Title }}
+{{ $is_taxonomy_page := or (eq .Kind "taxonomy") (eq .Kind "term") }}
+{{ $is_404 := eq .Kind "404" }}
+
+{{/* The homepage title is the one title you write for search engines, not for the page itself */}}
+{{ if .IsHome }}
+    {{ $title = printf "%s - %s" (or .Site.Params.title .Site.Title) $T.home_title_suffix }}
+{{ else if $is_taxonomy_page }}
+    {{ $title = partial "func/get-taxonomy-label.html" . }}
+{{ else if $is_404 }}
+    {{ $title = or $T.not_found_title .Site.Params.pageNotFoundTitle }}
+{{ else if eq .Type "game" }}
+    {{ $title = printf "%s | %s" .Parent.Title $T.game_generator }}
+{{ else if eq .Type "board" }}
+    {{ $title = printf "%s | %s" .Parent.Title $T.board_generator }}
+{{ else if eq .Type "rules" }}
+    {{ $title = printf "%s | %s" .Parent.Title $T.rulebook }}
+{{ end }}
+
+{{/* Nothing gets the site name twice */}}
+{{ if not .IsHome }}
+    {{ $title = printf "%s | %s" $title .Site.Title }}
+{{ end }}
+
+{{ return $title }}

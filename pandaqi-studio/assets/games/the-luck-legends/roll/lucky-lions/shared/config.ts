@@ -85,7 +85,7 @@ export const CONFIG =
 
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(3,1)
             },
 

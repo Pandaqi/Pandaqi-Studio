@@ -35,7 +35,7 @@ Once you've bid, you can't change your mind.
 
 If the final card has been given, and you still haven't bid, then you must do so now.
 
-{{< rules/rules-image src="gameplay_dealing.webp" alt="Example of the Dealing phase: a cycle where you deal 1 card and players may bid at any time." >}}
+{{< rules/rules-image src="gameplay-dealing.webp" alt="Example of the Dealing phase: a cycle where you deal 1 card and players may bid at any time." >}}
 
 ### Playing
 
@@ -54,7 +54,7 @@ Repeat the following cycle until all players are out of cards.
 
 If you won the challenge, place the cards before you as a separate facedown pile. This helps easily track how many challenges you've won.
 
-{{< rules/rules-image src="gameplay_playing.webp" alt="Example of how to play challenges (together or in-turn) with your cards and who wins them." >}}
+{{< rules/rules-image src="gameplay-playing.webp" alt="Example of how to play challenges (together or in-turn) with your cards and who wins them." >}}
 
 You become the next Dealer.
 
@@ -76,4 +76,4 @@ Once all challenges have been played, all players calculate their score!
 
 For exmaple, someone bid 4 and won 3 tricks. They're off by one, so worth 50 points. They made their bid when they had 5 cards, so their score for this round is 50 / 5 = 10 points.
 
-{{< rules/rules-image src="gameplay_scoring.webp" alt="Example of how to score your final result against the bid you made earlier." >}}
+{{< rules/rules-image src="gameplay-scoring.webp" alt="Example of how to score your final result against the bid you made earlier." >}}

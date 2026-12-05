@@ -4,7 +4,7 @@ type: "rules"
 
 ## Setup
 
-{{< rules/rules-image-sidebar src="starting_setup.webp" alt="Examples of a starting setup (3 players, 2 sides)." >}}
+{{< rules/rules-image-sidebar src="starting-setup.webp" alt="Examples of a starting setup (3 players, 2 sides)." >}}
 
 All players pick a clear side at which they sit: left, right, top or bottom. This is important! It determines how you must _read_ the letters on the board.
 
@@ -30,7 +30,7 @@ The "+" symbol is a _wildcard_. It can be any letter you want. Some symbols have
 Empty cells are just empty, not a wildcard. Regard them as if it's an empty unfilled space on the board.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="how_it_works.webp" alt="Example of rotating dominoes for other letters, and wildcards." >}}
+{{< rules/rules-image src="how-it-works.webp" alt="Example of rotating dominoes for other letters, and wildcards." >}}
 
 ## Gameplay
 
@@ -48,9 +48,9 @@ You're also allowed to _overlap_ existing dominoes. However, you may not fully o
 If you lack table space, enable a "maximum board size": the playing area is at most 10 cells horizontally and vertically.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="word_placement_right.webp" alt="Examples of correct domino placements" >}}
+{{< rules/rules-image src="word-placement-right.webp" alt="Examples of correct domino placements" >}}
 
-{{< rules/rules-image src="word_placement_wrong.webp" alt="Examples of wrong domino placements" >}}
+{{< rules/rules-image src="word-placement-wrong.webp" alt="Examples of wrong domino placements" >}}
 
 ### Score
 
@@ -74,7 +74,7 @@ Instead of a letter, a domino space can now contain a special _action_ (or cell 
 
 However, when you _overlap_ this space with another domino, the action is triggered. 
 
-{{< rules/rules-image src="special_cell_placement.webp" alt="Example of how to use special cells." >}}
+{{< rules/rules-image src="special-cell-placement.webp" alt="Example of how to use special cells." >}}
 
 Below are all options.
 
@@ -86,4 +86,4 @@ Ah, our favorite Keebble element again! Walls can now be baked into dominoes, at
 
 It allows breaking up words or creating words where you otherwise couldn't. But beware, because they also increase the likelihood of negative points for invalid words created!
 
-{{< rules/rules-image src="wall_placement.webp" alt="Examples of (in)valid wall usage." >}}
+{{< rules/rules-image src="wall-placement.webp" alt="Examples of (in)valid wall usage." >}}

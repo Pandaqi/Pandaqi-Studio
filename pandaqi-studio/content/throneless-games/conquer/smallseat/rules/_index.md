@@ -26,7 +26,7 @@ Whenever you receive cards and it's not specified how to hold them (secret or pu
 
 During the game, whoever sits at the Smallseat position is called the **Boss**.
 
-{{< rules/rules-image src="starting_setup.webp" alt="Example of setup for 4 players." >}}
+{{< rules/rules-image src="starting-setup.webp" alt="Example of setup for 4 players." >}}
 
 
 ## Objective
@@ -55,7 +55,7 @@ When done, reveal all votes.
 * The Animal with the **most votes** wins.
 * **Tied?** The one closest to Smallseat, in clockwise direction, wins.
 
-{{< rules/rules-image src="gameplay_1.webp" alt="Example of voting in a round, then handling who won the vote." >}}
+{{< rules/rules-image src="gameplay-1.webp" alt="Example of voting in a round, then handling who won the vote." >}}
 
 All votes for this winning animal go into the **Teller's hand** (secret).
 
@@ -72,7 +72,7 @@ That's it!
 Remember that Smallseat is a **position**. Whoever sits there, is currently Boss. As such, when they swap places, they do not remain Boss.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="gameplay_2.webp" alt="Example of handling the remaining (non-winning) cards." >}}
+{{< rules/rules-image src="gameplay-2.webp" alt="Example of handling the remaining (non-winning) cards." >}}
 
 {{< rules/rules-example id="turn-smallseat" >}}
 

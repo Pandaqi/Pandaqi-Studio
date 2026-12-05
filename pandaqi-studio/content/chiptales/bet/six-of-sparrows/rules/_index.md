@@ -27,7 +27,7 @@ Every round has three simple phases: **preparing**, **dealing** and **scoring**.
 
 ### Preparing
 
-{{< rules/rules-image-sidebar src="gameplay_preparing.webp" alt="How to prepare for a new round." >}}
+{{< rules/rules-image-sidebar src="gameplay-preparing.webp" alt="How to prepare for a new round." >}}
 
 Draw **Bid Cards** from the deck until there are 6 faceup bids on the table. They should be easy to reach and read for all players.
 
@@ -53,7 +53,7 @@ Repeat the following cycle until all players have 6 cards.
 Every Bid Token number only appears once for this reason.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="gameplay_dealing.webp" alt="Example of how to deal cards and take bids." >}}
+{{< rules/rules-image src="gameplay-dealing.webp" alt="Example of how to deal cards and take bids." >}}
 
 
 ### Scoring
@@ -66,7 +66,7 @@ Once all cards have been given, players score themselves.
 
 Write down the scores on the paper. Next round!
 
-{{< rules/rules-image src="gameplay_scoring.webp" alt="Example of how to score the final bids and results of players in a round." >}}
+{{< rules/rules-image src="gameplay-scoring.webp" alt="Example of how to score the final bids and results of players in a round." >}}
 
 
 

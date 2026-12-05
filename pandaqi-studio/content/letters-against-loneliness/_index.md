@@ -30,7 +30,7 @@ playtime: 5
 playercount: [1]
 input: ["mouse", "touch"]
 
-media: [https://www.youtube.com/embed/RFmb-sz5Ox0, assets/video/intro_sequence, assets/screenshot1, assets/screenshot2, assets/screenshot3, assets/screenshot4, assets/screenshot5, assets/screenshot6, assets/screenshot7, assets/screenshot8]
+media: [https://www.youtube.com/embed/RFmb-sz5Ox0, assets/video/intro-sequence, assets/screenshot1, assets/screenshot2, assets/screenshot3, assets/screenshot4, assets/screenshot5, assets/screenshot6, assets/screenshot7, assets/screenshot8]
 
 ---
 

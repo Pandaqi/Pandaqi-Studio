@@ -5,23 +5,23 @@
     "description": "Pandaqi | Free (hybrid) boardgames and videogames",
     "icons": [
         {
-            "src": "/pwa_icons/favicon-192.png",
+            "src": "/pwa-icons/favicon-192.png",
             "type": "image/png",
             "sizes": "192x192"
         },
         {
-            "src": "/pwa_icons/maskable-favicon-192.png",
+            "src": "/pwa-icons/maskable-favicon-192.png",
             "type": "image/png",
             "sizes": "192x192",
             "purpose": "maskable"
         },
         {
-            "src": "/pwa_icons/favicon-512.png",
+            "src": "/pwa-icons/favicon-512.png",
             "type": "image/png",
             "sizes": "512x512"
         },
         {
-            "src": "/pwa_icons/maskable-favicon-512.png",
+            "src": "/pwa-icons/maskable-favicon-512.png",
             "type": "image/png",
             "sizes": "512x512",
             "purpose": "maskable"

@@ -25,7 +25,7 @@ Each round ...
 * The treasure is split (*Split Treasure*).
 * Start player advances clockwise.
 
-{{< rules/rules-image src="round_overview.webp" alt="Overview of how to play a single round." >}}
+{{< rules/rules-image src="round-overview.webp" alt="Overview of how to play a single round." >}}
 
 Each individual step should be simple and fast. They're all explained below.
 
@@ -65,7 +65,7 @@ The hand limit is 8 cards. If you can't fit all new cards into your hand, you mu
 
 <!--- @TODO: Optional rule? "You can't win your own treasure with Mutiny." (Or you can, but you don't get back your own bid in this case.) --->
 
-{{< rules/rules-image src="split_treasure.webp" alt="Explanation of the two ways a treasure can be split." >}}
+{{< rules/rules-image src="split-treasure.webp" alt="Explanation of the two ways a treasure can be split." >}}
 
 
 

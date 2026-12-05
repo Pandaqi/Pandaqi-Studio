@@ -157,7 +157,7 @@ const CONFIG_RULEBOOK =
             {
                 config:
                 {
-                    sheetURL: "special_cells.webp",
+                    sheetURL: "special-cells.webp",
                     sheetWidth: 8,
                     base: "/keebble-games/spell/keebble/assets/"
                 }
@@ -178,7 +178,7 @@ const CONFIG_RULEBOOK =
             {
                 config:
                 {
-                    sheetURL: "special_cells.webp",
+                    sheetURL: "special-cells.webp",
                     sheetWidth: 8,
                     base: "/keebble-games/spell/keebble/assets/"
                 }

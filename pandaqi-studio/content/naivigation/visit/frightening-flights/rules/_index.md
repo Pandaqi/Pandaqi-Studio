@@ -74,13 +74,13 @@ There is only one exception: **landing**.
 
 The map **wraps around**: flying off of one side makes you reappear on the other. Doing this, however, incurs 1 damage.
 
-{{< rules/rules-image src="gameplay_moving_visiting.webp" alt="How to fly around and land on/collect airports." >}}
+{{< rules/rules-image src="gameplay-moving-visiting.webp" alt="How to fly around and land on/collect airports." >}}
 
 
 
 ## Vehicle Cards
 
-{{< rules/rules-image src="vehicle_cards.webp" alt="Examples of the 4 basic vehicle cards in the game, as well as elevation extremes being bad." >}}
+{{< rules/rules-image src="vehicle-cards.webp" alt="Examples of the 4 basic vehicle cards in the game, as well as elevation extremes being bad." >}}
 
 The following vehicle cards are in the base game.
 
@@ -126,14 +126,14 @@ If you **run out of fuel** ( = fuel deck is empty), you enter "free fall".
 * The Fly and Elevate cards don't work anymore. (You will mostly be steering and hoping for a refuel.)
 * At the end of each round, you automatically move forward 1 tile and drop 1 elevation level. (Take these two steps in the order that suits you.)
 
-{{< rules/rules-image src="expansion_fuel_falling.webp" alt="Example of tracking fuel, freefall when you run out, and how to refuel in time." >}}
+{{< rules/rules-image src="expansion-fuel-falling.webp" alt="Example of tracking fuel, freefall when you run out, and how to refuel in time." >}}
 
 
 ### Repairs & Racing
 
 This expansion adds three new Vehicle Cards: **Repair, Backflip** and **Fly**.
 
-{{< rules/rules-image src="expansion_repairs_racing.webp" alt="Examples of the 3 new vehicle cards in this expansion." >}}
+{{< rules/rules-image src="expansion-repairs-racing.webp" alt="Examples of the 3 new vehicle cards in this expansion." >}}
 
 
 ### Timezones & Tomorrow
@@ -160,7 +160,7 @@ Crucially, the clock now determines if you can visit a specific airport at all.
 
 > An airport can only be collected if you reach it when the Clock is _lower_ than its indicated time.
 
-{{< rules/rules-image src="expansion_timezones_tomorrow.webp" alt="Example of how to track the Clock and timezones, and use that to land on airports in time." >}}
+{{< rules/rules-image src="expansion-timezones-tomorrow.webp" alt="Example of how to track the Clock and timezones, and use that to land on airports in time." >}}
 
 
 ### Birds & Bumps
@@ -181,12 +181,12 @@ During **gameplay**,
 
 When you _hit_ an obstacle, there are consequences. These depend on what you hit.
 
-{{< rules/rules-image src="expansion_birds_bumps.webp" alt="Example of how to place and move obstacle pawns, including their special power when you collide with them." >}}
+{{< rules/rules-image src="expansion-birds-bumps.webp" alt="Example of how to place and move obstacle pawns, including their special power when you collide with them." >}}
 
 
 ### Passengers & Planes
 
-{{< rules/rules-image-sidebar src="expansion_passengers_planes.webp" alt="Example of passengers and how to read/use them." >}}
+{{< rules/rules-image-sidebar src="expansion-passengers-planes.webp" alt="Example of passengers and how to read/use them." >}}
 
 This expansion adds extra material: **Passenger Tiles**.
 

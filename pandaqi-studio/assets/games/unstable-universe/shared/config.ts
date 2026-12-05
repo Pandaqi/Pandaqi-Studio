@@ -121,42 +121,42 @@ export const CONFIG =
 
             fault_line:
             {
-                path: "fault_line.png"
+                path: "fault-line.png"
             },
 
             node_outlines:
             {
-                path: "node_outlines.png",
+                path: "node-outlines.png",
                 frames: new Vector2(10,1)
             },
 
             mission_nodes:
             {
-                path: "mission_nodes.png",
+                path: "mission-nodes.png",
                 frames: new Vector2(10,1)
             },
 
             regular_nodes:
             {
-                path: "regular_nodes.png",
+                path: "regular-nodes.png",
                 frames: new Vector2(10,4)
             },
 
             expedition_nodes:
             {
-                path: "expedition_nodes.png",
+                path: "expedition-nodes.png",
                 frames: new Vector2(8,1)
             },
 
             tiny_nodes:
             {
-                path: "tiny_nodes.png",
+                path: "tiny-nodes.png",
                 frames: new Vector2(5,1)
             },
 
             natural_resources:
             {
-                path: "natural_resources.png",
+                path: "natural-resources.png",
                 frames: new Vector2(5,1)
             },
 
@@ -168,7 +168,7 @@ export const CONFIG =
 
             daynight_icons:
             {
-                path: "daynight_icons.png",
+                path: "daynight-icons.png",
                 frames: new Vector2(2,1)
             }
         }

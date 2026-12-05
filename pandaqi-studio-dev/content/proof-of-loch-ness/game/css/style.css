@@ -255,7 +255,7 @@ button.cancel:hover {
 }
 
 .weather-icon {
-	background-image: url(../assets/weather_icons.png);
+	background-image: url(../assets/weather-icons.png);
 	width: 64px;
 	height: 64px;
 	display: inline-block;
@@ -368,7 +368,7 @@ button.cancel:hover {
  * PLAYER ROLE ICONS
  */
 .role-icon {
-	background-image: url(../assets/role_icons.png);
+	background-image: url(../assets/role-icons.png);
 	width: 64px;
 	height: 64px;
 	display: inline-block;

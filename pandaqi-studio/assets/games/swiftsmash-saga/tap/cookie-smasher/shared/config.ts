@@ -64,7 +64,7 @@ export const CONFIG =
 
             types_tinted:
             {
-                path: "types_tinted.webp",
+                path: "types-tinted.webp",
                 frames: new Vector2(5,1)
             },
 

@@ -110,7 +110,7 @@ export const CONFIG =
         {
             icons_special:
             {
-                path: "icons_special.webp",
+                path: "icons-special.webp",
                 frames: new Vector2(8,1)
             },
 
@@ -118,28 +118,28 @@ export const CONFIG =
             // ink-friendly mode came out blank; use the normal sheet until the art exists
             icons_special_inkfriendly:
             {
-                path: "icons_special.webp",
+                path: "icons-special.webp",
                 frames: new Vector2(8,1)
             },
 
             bubbly_cloud:
             {
-                path: "bubbly_cloud.webp"
+                path: "bubbly-cloud.webp"
             },
 
             guess_sign:
             {
-                path: "guess_sign.webp"
+                path: "guess-sign.webp"
             },
 
             bg:
             {
-                path: "background_word_card.webp"
+                path: "background-word-card.webp"
             },
 
             bg_inkfriendly:
             {
-                path: "background_word_card_inkfriendly.webp"
+                path: "background-word-card-inkfriendly.webp"
             },
 
             icons:
@@ -150,7 +150,7 @@ export const CONFIG =
 
             icons_pictures:
             {
-                path: "icons_pictures.webp",
+                path: "icons-pictures.webp",
                 frames: new Vector2(10,1)
             }
         }

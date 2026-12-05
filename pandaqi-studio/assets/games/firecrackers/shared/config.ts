@@ -72,7 +72,7 @@ export const CONFIG =
 
             types_bg:
             {
-                path: "types_bg.webp",
+                path: "types-bg.webp",
                 frames: new Vector2(4,1),
             },
         },

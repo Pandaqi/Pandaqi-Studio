@@ -54,20 +54,20 @@ export const CONFIG:Record<string,any> =
         {
             action_tiles:
             {
-                path: "action_tiles.webp",
+                path: "action-tiles.webp",
                 frames: new Vector2(8,2),
                 loadIf: ["sets.actionTiles"]
             },
 
             map_tiles:
             {
-                path: "map_tiles.webp",
+                path: "map-tiles.webp",
                 frames: new Vector2(8,1),
             },
 
             misc_unique:
             {
-                path: "misc_unique.webp",
+                path: "misc-unique.webp",
                 frames: new Vector2(6,1)
             },
         },

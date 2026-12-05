@@ -324,7 +324,7 @@ const CONFIG_RULEBOOK =
         {
             config:
             {
-                sheetURL: "card_types.webp",
+                sheetURL: "card-types.webp",
                 sheetWidth: 8,
                 base: "/the-outnumbered-series/count-to/sixpack/assets/",
             },

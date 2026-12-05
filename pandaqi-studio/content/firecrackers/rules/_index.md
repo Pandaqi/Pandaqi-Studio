@@ -55,7 +55,7 @@ If the card has a special action, execute it now. If you can't, or it's not rele
 
 Sum all numbers from revealed cards of the same **color**. If this total is 10 or higher, you **explode!** You're out of the round.
 
-{{< rules/rules-image src="action_reveal.webp" alt="How to take the reveal action and check for explosion." >}}
+{{< rules/rules-image src="action-reveal.webp" alt="How to take the reveal action and check for explosion." >}}
 
 
 ### Stop
@@ -70,7 +70,7 @@ Cards bought go to your _discard_ pile.
 
 That's it. Have fun!
 
-{{< rules/rules-image src="action_stop.webp" alt="How to take the stop action and buy new cards from the shop." >}}
+{{< rules/rules-image src="action-stop.webp" alt="How to take the stop action and buy new cards from the shop." >}}
 
 
 

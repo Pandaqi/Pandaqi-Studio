@@ -4,7 +4,7 @@ type: "rules"
 
 ## Setup
 
-{{< rules/rules-image src="starting_setup_1.webp" alt="Example starting setup (for four players)." class="float-right" >}}
+{{< rules/rules-image src="starting-setup-1.webp" alt="Example starting setup (for four players)." class="float-right" >}}
 
 Pick (at least) as many Princes as there are players. Add all their cards to the deck and shuffle. Now deal equally many cards to each player ( = their **Hand**). Any leftover cards are shown and go into the Tell.
 
@@ -16,7 +16,7 @@ Players exchange some cards to design the Hand they want.
 * Each player gives **two Hand cards** to the player on their left (simultaneously).
 * Each player picks **one Hand card** and puts it away somewhere safe. This is their secret **Loyalty**
 
-{{< rules/rules-image src="starting_setup_2.webp" alt="Example of last setup step (trade cards, then pick Loyalty)" >}}
+{{< rules/rules-image src="starting-setup-2.webp" alt="Example of last setup step (trade cards, then pick Loyalty)" >}}
 
 Finally, keep two piles of cards during the game.
 
@@ -46,7 +46,7 @@ Rounds are played _simultaneously_. They have two simple phases: **Give Cards** 
 
 All winning cards go into the Tell.
 
-{{< rules/rules-image src="gameplay_1.webp" alt="Example of step 1 of each round: vote, check, add winning votes to Tell." >}}
+{{< rules/rules-image src="gameplay-1.webp" alt="Example of step 1 of each round: vote, check, add winning votes to Tell." >}}
 
 For each remaining card, the player gets a choice. (Do this from Kingseat, clockwise, until all cards are gone.)
 
@@ -55,7 +55,7 @@ For each remaining card, the player gets a choice. (Do this from Kingseat, clock
 
 Either way, add the card to the Discard.
 
-{{< rules/rules-image src="gameplay_2.webp" alt="Example of step 2 of each round: non-winning players either execute their card action, or swap places." >}}
+{{< rules/rules-image src="gameplay-2.webp" alt="Example of step 2 of each round: non-winning players either execute their card action, or swap places." >}}
 
 {{% rules/rules-remark %}}
 Remember that Kingseat is a **position**. Whoever sits there, is currently king. As such, when they swap places, they do not remain king.

@@ -1,0 +1,85 @@
+{{/* A compact, deterministic set of real facts about a project.
+     Context: <page>. Returns a slice of (dict "icon" … "text" … "key" … "vars" …).
+
+     Only values that actually exist are returned, so a card never shows an
+     empty row. Player counts keep their individual values unless they are
+     consecutive, in which case they are shown as a range.
+
+     `key`/`vars` describe the same string to theme.ts, so switching language
+     on a rendered page can rewrite the fact without rebuilding the page. A
+     fact with an empty key (a genre name, an unknown difficulty) is content
+     and stays as it is. */}}
+{{- $facts := slice -}}
+{{- $page := . -}}
+{{- $T := partial "func/i18n.html" $page -}}
+
+{{- with $page.Params.playercount -}}
+	{{- $value := "" -}}
+	{{- if reflect.IsSlice . -}}
+		{{- $count := . -}}
+		{{- $n := len $count -}}
+		{{- if eq $n 1 -}}
+			{{- $value = printf "%v" (index $count 0) -}}
+		{{- else if gt $n 1 -}}
+			{{- $consecutive := true -}}
+			{{- range $i, $v := $count -}}
+				{{- if gt $i 0 -}}
+					{{- if ne $v (add (index $count (sub $i 1)) 1) -}}{{- $consecutive = false -}}{{- end -}}
+				{{- end -}}
+			{{- end -}}
+			{{- if $consecutive -}}
+				{{- $value = printf "%v–%v" (index $count 0) (index $count (sub $n 1)) -}}
+			{{- else -}}
+				{{- $parts := slice -}}
+				{{- range $count -}}{{- $parts = $parts | append (printf "%v" .) -}}{{- end -}}
+				{{- $value = delimit $parts ", " -}}
+			{{- end -}}
+		{{- end -}}
+	{{- else -}}
+		{{- $value = printf "%v" . -}}
+	{{- end -}}
+
+	{{- with $value -}}
+		{{- $key := "players_many" -}}
+		{{- $text := replace $T.players_many "{n}" . -}}
+		{{- $vars := printf `{"n":"%s"}` . -}}
+		{{- if eq . "1" -}}
+			{{- $key = "players_one" -}}
+			{{- $text = $T.players_one -}}
+			{{- $vars = "" -}}
+		{{- end -}}
+		{{- $facts = $facts | append (dict "icon" "i-users" "text" $text "key" $key "vars" $vars) -}}
+	{{- end -}}
+{{- end -}}
+
+{{- with $page.Params.playtime -}}
+	{{- $value := printf "%v" . -}}
+	{{- $facts = $facts | append (dict
+		"icon" "i-clock"
+		"text" (replace $T.minutes_short "{n}" $value)
+		"key" "minutes_short"
+		"vars" (printf `{"n":"%s"}` $value)) -}}
+{{- end -}}
+
+{{- with $page.Params.difficulty -}}
+	{{- $raw := string . -}}
+	{{- $key := printf "difficulty_%s" (replace $raw "-" "_") -}}
+	{{- $text := index $T $key -}}
+	{{- if not $text -}}
+		{{- $text = title (humanize $raw) -}}
+		{{- $key = "" -}}
+	{{- end -}}
+	{{- $facts = $facts | append (dict "icon" "i-gauge" "text" $text "key" $key "vars" "") -}}
+{{- end -}}
+
+{{- if lt (len $facts) 2 -}}
+	{{- with $page.Params.genres -}}
+		{{- $genre := . -}}
+		{{- if reflect.IsSlice $genre -}}{{- $genre = index $genre 0 -}}{{- end -}}
+		{{- with $genre -}}
+			{{- $facts = $facts | append (dict "icon" "i-masks" "text" (title (humanize (string .))) "key" "" "vars" "") -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
+
+{{- return $facts -}}

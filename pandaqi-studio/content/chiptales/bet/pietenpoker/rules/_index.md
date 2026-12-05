@@ -30,7 +30,7 @@ You may never start a round with more or fewer than 6 cards in hand.
 
 _For example: at the start of the game nobody has scored anything yet, of course. So everyone skips that first step and simply gets 6 cards from the deck._
 
-{{< rules/rules-image src="gameplay_round.webp" alt="Example of how a round generally runs." >}}
+{{< rules/rules-image src="gameplay-round.webp" alt="Example of how a round generally runs." >}}
 
 Then repeat the following 3 times.
 
@@ -59,7 +59,7 @@ This game has only **two possible combinations**.
 * As many cards of the same colour as possible.
 * Or as many cards with the same number as possible.
 
-{{< rules/rules-image src="gameplay_scoring.webp" alt="Example of which combinations do and do not score, and how you resolve the round." >}}
+{{< rules/rules-image src="gameplay-scoring.webp" alt="Example of which combinations do and do not score, and how you resolve the round." >}}
 
 Here _more cards_ beat _fewer cards_. On a tie, _numbers_ beat _colours_, and _higher number_ beats _lower number_.
 
@@ -77,7 +77,7 @@ Have you mastered the base game and are you looking for more? Try these variants
 
 ### Surprises!
 
-{{< rules/rules-image-sidebar src="variant_surprise.webp" alt="Example of the surprise icon on cards." >}}
+{{< rules/rules-image-sidebar src="variant-surprise.webp" alt="Example of the surprise icon on cards." >}}
 
 There are actually three ways to use this game for a **full surprise evening**.
 
@@ -113,7 +113,7 @@ Every rule is optional and stands on its own. You certainly don't have to introd
 * At the end of each round, people may now _choose_ whether to keep their hand cards or discard them all (for new cards next round).
 * If this hand limit has been named, you do _not_ have to stop when your bid is too low but you are at your maximum card limit.
 
-{{< rules/rules-image-sidebar src="variant_biedregel.webp" alt="Visualisation of the Bid rule and the Tie rule." >}}
+{{< rules/rules-image-sidebar src="variant-biedregel.webp" alt="Visualisation of the Bid rule and the Tie rule." >}}
 
 **Bid rule:** if you stake a card with a money icon, you have a choice: "more stake" or "more hand cards".
 
@@ -126,7 +126,7 @@ Every rule is optional and stands on its own. You certainly don't have to introd
 
 ### Expansion: Action Piet
 
-{{< rules/rules-image-sidebar src="uitbreiding_actiekaarten.webp" alt="Example of an action card and how to use it." >}}
+{{< rules/rules-image-sidebar src="uitbreiding-actiekaarten.webp" alt="Example of an action card and how to use it." >}}
 
 This expansion adds special cards with an _action_ on them. This is written on the card itself.
 
@@ -137,7 +137,7 @@ You can add as many or as few to your game as you like. Some are more strategic,
 
 ### Expansion: Pietje Precies
 
-{{< rules/rules-image-sidebar src="uitbreiding_pietjeprecies.webp" alt="Example of possible combinations and how Pietje Precies affects them." >}}
+{{< rules/rules-image-sidebar src="uitbreiding-pietjeprecies.webp" alt="Example of possible combinations and how Pietje Precies affects them." >}}
 
 This expansion has one crucial new rule:
 

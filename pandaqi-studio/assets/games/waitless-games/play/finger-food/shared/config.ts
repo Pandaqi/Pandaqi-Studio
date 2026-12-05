@@ -66,43 +66,43 @@ export const CONFIG =
 
             tutorials_spritesheet:
             {
-                path: "tutorials_spritesheet.webp",
+                path: "tutorials-spritesheet.webp",
                 frames: new Vector2(6,1)
             },
 
             custom_spritesheet:
             {
-                path: "custom_spritesheet.webp",
+                path: "custom-spritesheet.webp",
                 frames: new Vector2(8,1)
             },
 
             fixed_fingers_spritesheet:
             {
-                path: "fixed_fingers_spritesheet.webp",
+                path: "fixed-fingers-spritesheet.webp",
                 frames: new Vector2(6,1)
             },
 
             ingredient_tuts:
             {
-                path: "ingredient_tuts.webp",
+                path: "ingredient-tuts.webp",
                 frames: new Vector2(8,3)
             },
 
             ingredient_spritesheet:
             {
-                path: "ingredient_spritesheet.webp",
+                path: "ingredient-spritesheet.webp",
                 frames: new Vector2(8,3)
             },
 
             machine_spritesheet:
             {
-                path: "machine_spritesheet.webp",
+                path: "machine-spritesheet.webp",
                 frames: new Vector2(8,3)
             },
 
             machine_tuts:
             {
-                path: "machine_tuts.webp",
+                path: "machine-tuts.webp",
                 frames: new Vector2(8,3)
             },
         },

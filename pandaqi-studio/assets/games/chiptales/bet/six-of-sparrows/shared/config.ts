@@ -69,7 +69,7 @@ export const CONFIG =
 
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(4,1)
             },
 
@@ -81,7 +81,7 @@ export const CONFIG =
 
             bid_icons:
             {
-                path: "bid_icons.webp",
+                path: "bid-icons.webp",
                 frames: new Vector2(8,4),
             },
         },

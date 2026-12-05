@@ -20,7 +20,7 @@ export const CONFIG =
 
             special_cells:
             {
-                path: "special_cells.webp",
+                path: "special-cells.webp",
                 frames: new Vector2(8,2)
             }	
         },

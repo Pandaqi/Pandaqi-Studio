@@ -4,7 +4,7 @@ collection: "wind-up-at"
 
 title: "Naivigation"
 blurb: "Een universum van eenvoudige partyspellen waarin je samen één voertuig bestuurt—op hetzelfde moment, zonder al te veel te crashen."
-gamebuddy: "/game-buddy/template/naivigation/"
+gamebuddy: "https://buddy.pandaqi.com/template/naivigation/"
 
 driveLink: "https://drive.google.com/drive/folders/16g8Bjlk01tTCW7c9qQVd-LzrkwfBM_de"
 

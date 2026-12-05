@@ -64,13 +64,13 @@ export const CONFIG:Record<string,any> =
         {
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(2,1)
             },
 
             action_types:
             {
-                path: "action_types.webp",
+                path: "action-types.webp",
                 frames: new Vector2(5,1)
             }        
         },

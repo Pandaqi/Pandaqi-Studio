@@ -4,7 +4,7 @@ collection: "bet"
 
 title: "Chiptales"
 blurb: "Kaartspellen geïnspireerd op poker die de spanning houden en de delen weglaten die je nooit leuk vond."
-gamebuddy: "/game-buddy/template/chiptales/"
+gamebuddy: "https://buddy.pandaqi.com/template/chiptales/"
 
 driveLink: "https://drive.google.com/drive/folders/146uKZvbAPjaFnNVwQkz1Rwo3vGNJ1B1W"
 

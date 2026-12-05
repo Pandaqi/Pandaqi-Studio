@@ -34,14 +34,14 @@ export default class AudioLoader {
     async load(config:Record<string,any>)
     {
         const urlsToLoad = [
-            "alarm_1_short", "announcement_1", "timer_fail_1",
-            "score_success_1", "upgrade_1_short", "victory_1_short"
+            "alarm-1-short", "announcement-1", "timer-fail-1",
+            "score-success-1", "upgrade-1-short", "victory-1-short"
         ]
 
         const loadJungleAmbience = (config.playerRank == 1);
         if(loadJungleAmbience)
         {
-            urlsToLoad.push("jungle_ambience_2")
+            urlsToLoad.push("jungle-ambience-2")
         }
 
         const promises = [];

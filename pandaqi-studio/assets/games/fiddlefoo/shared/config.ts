@@ -75,7 +75,7 @@ export const CONFIG =
 
             special_cards:
             {
-                path: "special_cards.webp",
+                path: "special-cards.webp",
                 frames: new Vector2(6,4)
             },
 

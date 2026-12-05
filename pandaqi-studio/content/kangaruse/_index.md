@@ -23,12 +23,12 @@ playercount: [2,3,4,5]
 complexity: low
 ages: everyone
 devlog: "/blog/boardgames/kangaruse/"
-media: [assets/page/kangaruse_playtest_paper, assets/screenshots/kangaruse-page-001]
+media: [assets/page/kangaruse-playtest-paper, assets/screenshots/kangaruse-page-001]
 
 ---
 
 <!--- HEADING 1 --->
-{{< content/figure src="assets/page/page_heading_1" >}}
+{{< content/figure src="assets/page/page-heading-1" >}}
 
 Click the "Download" button to find a PDF I already generated for you. You can pick any single one.
 
@@ -37,12 +37,12 @@ Print and play!
 If you didn't add rules on the paper itself---or just want more clarification---read the short [playful rules](rules).
 
 <!--- HEADING 2 --->
-{{< content/figure src="assets/page/page_heading_2" >}}
+{{< content/figure src="assets/page/page-heading-2" >}}
 
 You can also [generate boards](board) on this website. This allows you to customize it to your liking. And, in the rare case you've played through _all_ existing boards, to get new ones to play with!
 
 <!--- HEADING 3 --->
-{{< content/figure src="assets/page/page_heading_3" >}}
+{{< content/figure src="assets/page/page-heading-3" >}}
 
 I've used the fonts **Mail Ray Stuff** (headings, thick) and **Poppins** (body, thin). The latter is freely available on Google Fonts, the first was received from 1001fonts.
 

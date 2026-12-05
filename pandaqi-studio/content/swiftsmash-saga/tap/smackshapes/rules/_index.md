@@ -59,7 +59,7 @@ This can lead to _multiple winning cards_. This is fine! Every player who was th
 
 It can also lead to _no winning cards_. In that case, you win if you're the first to slap empty space in the center of the table and yell: "Nothing to smack!"
 
-{{< rules/rules-image src="expansion_colorcracks.webp" alt="Example of using the new inversion rule, and possible multi/no win rounds." >}}
+{{< rules/rules-image src="expansion-colorcracks.webp" alt="Example of using the new inversion rule, and possible multi/no win rounds." >}}
 
 
 

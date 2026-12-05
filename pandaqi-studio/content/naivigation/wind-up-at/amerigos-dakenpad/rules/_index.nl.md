@@ -48,7 +48,7 @@ Want hoe "bezorg" je pakjes aan een huis?
 
 > Als Amerigo op een **huiskaart** komt, en diens gewenste pakjes zijn **ook gespeeld deze ronde**, dan bezorg je die! Draai de huiskaart om.
 
-{{< rules/rules-image src="gameplay_round.webp" alt="Voorbeeld van een ronde: speel tegelijk kaarten, sorteer, voer uit." >}}
+{{< rules/rules-image src="gameplay-round.webp" alt="Voorbeeld van een ronde: speel tegelijk kaarten, sorteer, voer uit." >}}
 
 Aan het **einde van elke ronde** moet je een _uiterste routekaart_ (meest links óf rechts) **weghalen**. Als hierdoor een huis verdwijnt (dat je nog niet had gescoord), plaats je deze aan het andere uiteinde, en moet je nóg een kaart weghalen. 
 
@@ -58,7 +58,7 @@ Als je ooit de kaart onder Amerigo moet weghalen, of je loopt zelf van de route 
 
 Iedereen vult diens hand weer aan tot 3 kaarten. Als een trekstapel op is, schudt je de aflegstapel en wordt dat de nieuwe trekstapel. Volgende ronde!
 
-{{< rules/rules-image src="gameplay_round_end.webp" alt="Voorbeeld van het einde van een ronde: kort de route in, verlies het spel als je daardoor van de daken valt." >}}
+{{< rules/rules-image src="gameplay-round-end.webp" alt="Voorbeeld van het einde van een ronde: kort de route in, verlies het spel als je daardoor van de daken valt." >}}
 
 
 ## Uitbreidingen

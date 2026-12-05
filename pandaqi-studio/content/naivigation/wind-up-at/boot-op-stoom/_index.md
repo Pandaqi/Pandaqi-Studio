@@ -3,7 +3,7 @@ type: "project"
 
 title: "Boot op Stoom"
 blurb: "Steer the steamboat together and make sure you don't run aground or deliver the presents to the wrong address."
-gamebuddy: "/game-buddy/template/naivigation/"
+gamebuddy: "https://buddy.pandaqi.com/template/naivigation/"
 
 weightProject: 20
 

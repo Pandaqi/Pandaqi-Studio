@@ -1,0 +1,93 @@
+{{- $T := partial "func/i18n.html" . -}}
+<header class="pq-header" data-open="false">
+	<a class="skip-link" href="#main-content" data-pq-t="skip_to_content">{{ $T.skip_to_content }}</a>
+
+	{{ partial "woodland/decor-image.html" (dict "name" "corner-branch-left" "w" 480 "class" "pq-header__branch pq-header__branch--left" "eager" true) }}
+	{{ partial "woodland/decor-image.html" (dict "name" "corner-branch-right" "w" 480 "class" "pq-header__branch pq-header__branch--right" "eager" true) }}
+
+	<div class="pq-wrap pq-header__inner">
+		<a class="pq-logo" href="{{ "/" | relLangURL }}">
+			{{ partial "woodland/logo-mark.html" . }}
+			<span class="pq-logo__word">Pandaqi</span>
+		</a>
+
+		{{- $page := . -}}
+		{{- $here := .RelPermalink -}}
+		{{- $cats := or .Params.categories slice -}}
+		{{/* Only link a category that actually has games in this language. The
+		     Dutch catalogue has no video games yet, so /nl/categories/video-game/
+		     would otherwise be a 404 in the header. */}}
+		{{- $nav := slice (dict "url" ("/" | relLangURL) "key" "home" "home" true) -}}
+		{{- with index site.Taxonomies.categories "board-game" -}}
+			{{- $nav = $nav | append (dict "url" ("/categories/board-game/" | relLangURL) "key" "board_games" "category" "board-game") -}}
+		{{- end -}}
+		{{- with index site.Taxonomies.categories "video-game" -}}
+			{{- $nav = $nav | append (dict "url" ("/categories/video-game/" | relLangURL) "key" "video_games" "category" "video-game") -}}
+		{{- end -}}
+		<nav class="pq-nav" id="pq-site-nav" aria-label="{{ $T.main_nav }}" data-pq-t-aria="main_nav">
+			<ul>
+				{{- range $nav -}}
+					{{- $active := false -}}
+					{{- if .home -}}
+						{{- $active = $page.IsHome -}}
+					{{- else if hasPrefix $here .url -}}
+						{{- $active = true -}}
+					{{- else if and .category $cats (in $cats .category) -}}
+						{{- $active = true -}}
+					{{- end -}}
+					<li><a class="pq-nav__link" href="{{ .url }}"{{ if $active }} aria-current="page"{{ end }} data-pq-t="{{ .key }}">{{ index $T .key }}</a></li>
+				{{- end -}}
+			</ul>
+		</nav>
+
+		<div class="pq-header__tools">
+			<a class="pq-icon-btn" href="{{ "/search/" | relLangURL }}" aria-label="{{ $T.search_games }}" data-pq-t-aria="search_games">
+				{{ partial "woodland/icon.html" (dict "name" "i-search" "class" "pq-ico") }}
+			</a>
+
+			{{/* The picker always shows the language currently in use. Its menu is
+			     built from site.Sites, so adding a language to config.toml adds it here
+			     without touching this template. */}}
+			{{- $current_lang := site.Language.Lang -}}
+			{{- $current_name := or site.Language.LanguageName (upper site.Language.Lang) -}}
+			<details class="pq-lang-picker" data-pq-lang-picker>
+				<summary class="pq-lang-picker__button">
+					<span class="sr-only">{{ $T.switch_language }}:</span>
+					{{ partial "woodland/icon.html" (dict "name" "i-globe" "class" "pq-ico pq-lang-picker__globe") }}
+					<span class="pq-lang-picker__current">{{ $current_name }}</span>
+					{{ partial "woodland/icon.html" (dict "name" "i-chevron-down" "class" "pq-ico pq-lang-picker__chevron") }}
+				</summary>
+				<ul class="pq-lang-picker__menu">
+					{{- range site.Sites -}}
+						{{- $lang := .Language -}}
+						{{- $name := or $lang.LanguageName (upper $lang.Lang) -}}
+						{{- if eq $lang.Lang $current_lang -}}
+							<li>
+								<span class="pq-lang-picker__option is-current" lang="{{ $lang.Lang }}" aria-current="true">
+									{{ partial "woodland/icon.html" (dict "name" "i-check" "class" "pq-ico pq-lang-picker__check") }}
+									<span>{{ $name }}</span>
+								</span>
+							</li>
+						{{- else -}}
+							{{- $url := partial "func/get-translation-url.html" (dict "context" $page "lang" $lang.Lang) -}}
+							<li>
+								<a class="pq-lang-picker__option" href="{{ $url }}" hreflang="{{ $lang.Lang }}" lang="{{ $lang.Lang }}" data-pq-lang-target="{{ $lang.Lang }}">{{ $name }}</a>
+							</li>
+						{{- end -}}
+					{{- end -}}
+				</ul>
+			</details>
+
+			<button type="button" class="pq-theme-toggle" data-pq-theme-toggle aria-pressed="false" aria-label="{{ $T.switch_to_dark }}">
+				{{ partial "woodland/icon.html" (dict "name" "i-sun" "class" "pq-ico pq-theme-toggle__icon pq-theme-toggle__sun") }}
+				{{ partial "woodland/icon.html" (dict "name" "i-moon" "class" "pq-ico pq-theme-toggle__icon pq-theme-toggle__moon") }}
+				<span class="pq-theme-toggle__label" data-pq-t="dark_mode">{{ $T.dark_mode }}</span>
+			</button>
+
+			<button type="button" class="pq-menu-toggle" data-pq-menu-toggle aria-expanded="false" aria-controls="pq-site-nav" aria-label="{{ $T.menu }}" data-pq-t-aria="menu">
+				{{ partial "woodland/icon.html" (dict "name" "i-menu" "class" "pq-ico pq-menu-toggle__open") }}
+				{{ partial "woodland/icon.html" (dict "name" "i-close" "class" "pq-ico pq-menu-toggle__close") }}
+			</button>
+		</div>
+	</div>
+</header>

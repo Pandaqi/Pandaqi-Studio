@@ -1,0 +1,7 @@
+{{/* The interface language is simply the language Hugo is rendering this page
+     in: English at the root, Dutch under /nl/. Because this is decided at build
+     time, the server sends the right words in the first response—there is no
+     client-side swap and therefore no flash of the other language.
+
+     A language without its own dictionary falls back to English in i18n.html. */}}
+{{- return .Site.Language.Lang -}}

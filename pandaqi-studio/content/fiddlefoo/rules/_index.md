@@ -44,7 +44,7 @@ Each Pair has two important properties.
 * **(Number) Range**: all numbers between its _lowest_ number and its _highest_. (Example: a 2-6 Pair has range 3, 4, and 5.)
 * **(Note) Difference**: subtract the _lowest_ number of notes from the _highest_. (Example: a 1-Note card and a 4-Note card have a difference of 3.)
 
-{{< rules/rules-image src="gameplay_pair.webp" alt="Example of valid card placement and the pair you create from it." >}}
+{{< rules/rules-image src="gameplay-pair.webp" alt="Example of valid card placement and the pair you create from it." >}}
 
 Now everyone _may_ **give you hand cards** that match these criteria:
 
@@ -57,7 +57,7 @@ Preferably, throwing happens while yelling "Fiddlefoo, a penalty card for you!" 
 
 Take all cards received into your hand. If you _end your turn_ without any cards, the game ends (and you win). Have fun!
 
-{{< rules/rules-image src="gameplay_penalty.webp" alt="Example of penalty cards others may throw at you for making a certain pair." >}}
+{{< rules/rules-image src="gameplay-penalty.webp" alt="Example of penalty cards others may throw at you for making a certain pair." >}}
 
 
 ## Upgrades
@@ -85,7 +85,7 @@ The following rules are _optional_.
 * **Toned Down**: if you create (at least) one Pair with distance 3(+), you may _choose_ what people are allowed to throw at you. (That is, they may only give cards based on _range_ OR _notes_ OR _distance_.)
 * **Dissonance:** people may also throw cards at you if their _number_ or _number of notes_ matches the _distance_ you created. This rule _only applies if_, otherwise, no possible throwable card exists. (That is, the Range and Note Difference are both 0.)
 
-{{< rules/rules-image src="variant_safesong.webp" alt="Example of the Distance property and the new rules it allows." >}}
+{{< rules/rules-image src="variant-safesong.webp" alt="Example of the Distance property and the new rules it allows." >}}
 
 
 ### Variant: Wildcard
@@ -109,7 +109,7 @@ What changes?
 * Instead of throwing a card at another player, you may also decide to _add_ it to such a pile. You may only do so, however, if your number is higher than the current number at the top of the pile.
 * The game ends when _all_ players have emptied their hand except one. You **win** if every faceup pile (next to the board) contains exactly 10 music notes.
 
-{{< rules/rules-image src="variant_cooperative.webp" alt="Example of how to setup and play the cooperative variant (with slight modifications to base game)." >}}
+{{< rules/rules-image src="variant-cooperative.webp" alt="Example of how to setup and play the cooperative variant (with slight modifications to base game)." >}}
 
 
 ### Expansion: Talkytoot

@@ -141,13 +141,13 @@ export const CONFIG =
 
             hint_icons:
             {
-                path: "hint_icons.png",
+                path: "hint-icons.png",
                 frames: new Vector2(15,1),
             },
         
             hint_card:
             {
-                path: "hint_card.png"
+                path: "hint-card.png"
             }
         }
     }

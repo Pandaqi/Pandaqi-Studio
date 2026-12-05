@@ -153,7 +153,7 @@ export const CONFIG =
 
             animal_passport:
             {
-                path: "animal_passport.webp",
+                path: "animal-passport.webp",
                 loadIf: ["sets.passports"]
             },
 
@@ -165,7 +165,7 @@ export const CONFIG =
 
             campaign_templates:
             {
-                path: "campaign_templates.webp",
+                path: "campaign-templates.webp",
                 frames: new Vector2(3,1),
                 loadIf: ["sets.zooperative"]
             }

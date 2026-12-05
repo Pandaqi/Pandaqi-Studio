@@ -78,19 +78,19 @@ export const CONFIG =
             
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(2,1)
             },
 
             finish_icons:
             {
-                path: "finish_icons.webp",
+                path: "finish-icons.webp",
                 frames: new Vector2(4,2)
             },
 
             rule_icons:
             {
-                path: "rule_icons.webp",
+                path: "rule-icons.webp",
                 frames: new Vector2(4,2)
             },
 

@@ -25,7 +25,7 @@ Begin with the start player, then take clockwise turns until done. On your turn,
 
 ### Add A Card
 
-{{< rules/rules-image-sidebar src="add_a_card.webp" alt="Example of the simple action of adding a card to the offer." >}}
+{{< rules/rules-image-sidebar src="add-a-card.webp" alt="Example of the simple action of adding a card to the offer." >}}
 
 Add a card from your hand to the **offer**. Place it next to the final offer card, building a row from left to right.
 
@@ -54,7 +54,7 @@ If it comes to the last player---the one with the worst bid---they _must_ accept
 
 The lowest bid starts the **next offer**. All other bids are discarded.
 
-{{< rules/rules-image src="declare_an_auction.webp" alt="Example of declaring an auction, sorting players, then handling it until somebody wins." >}}
+{{< rules/rules-image src="declare-an-auction.webp" alt="Example of declaring an auction, sorting players, then handling it until somebody wins." >}}
 
 
 

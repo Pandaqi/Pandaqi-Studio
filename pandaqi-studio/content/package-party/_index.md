@@ -27,7 +27,7 @@ playtime: 5
 playercount: [1,2,3,4]
 input: ["keyboard", "controller"]
 
-media: [https://www.youtube.com/embed/Fcyjk8app9w, assets/video/packageparty_1, assets/video/packageparty_2, assets/video/packageparty_5, assets/video/packageparty_6]
+media: [https://www.youtube.com/embed/Fcyjk8app9w, assets/video/packageparty-1, assets/video/packageparty-2, assets/video/packageparty-5, assets/video/packageparty-6]
 
 ---
 

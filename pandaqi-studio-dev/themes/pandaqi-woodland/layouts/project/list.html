@@ -1,0 +1,101 @@
+{{/* A project page.
+
+     Steam-inspired without copying Steam: wide banner, breadcrumbs, identity,
+     then a main column (gallery, content, support) and a quieter sidebar with
+     the real actions and metadata. The sidebar comes first in the DOM so that
+     on a phone the actions appear right after the title, exactly where a
+     thumb can reach them; CSS puts it on the right once both columns fit. */}}
+{{ define "main" }}
+
+{{- $T := partial "func/i18n.html" . -}}
+{{- $is_collection := or .Params.collection false -}}
+{{- $deprecated := or .Params.deprecated false -}}
+
+{{ if $deprecated }}
+<div class="maintenance-modal-container" onclick="this.remove();">
+	<div class="maintenance-modal-content" data-pq-t="deprecated_notice">
+		{{ $T.deprecated_notice }}
+	</div>
+</div>
+{{ end }}
+
+{{/* The banner is the largest thing above the fold, so it is the page's LCP image: load it eagerly
+     instead of making the browser discover it after layout. */}}
+{{ partial "woodland/banner.html" (dict "context" . "eager" true "alt" (printf "Cover artwork for %s" .Title)) }}
+
+<article class="pq-wrap">
+	{{ partial "navigation/breadcrumbs.html" . }}
+
+	<header class="pq-project__intro">
+		{{ partial "woodland/scatter.html" (dict "page" . "spot" "identity" "count" 1) }}
+		<div class="pq-identity">
+			<span class="pq-identity__favicon">{{ partial "woodland/thumb.html" (dict "page" . "size" 160) }}</span>
+			<div>
+				<h1 class="pq-identity__title">
+					{{ partial "woodland/heading-leaf.html" (dict "level" 1) }}
+					{{ .Title }}
+					{{ partial "woodland/emphasis.html" (dict "class" "pq-identity__emphasis") }}
+					{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "2.1s") }}
+				</h1>
+				{{- with .Params.blurb -}}<p class="pq-identity__blurb">{{ . | markdownify }}</p>{{- end -}}
+				{{- $facts := partial "woodland/facts.html" . -}}
+				{{- if gt (len $facts) 0 }}
+				<ul class="pq-identity__facts pq-facts">
+					{{- range $facts }}
+						{{- $fact := . -}}
+						<li>{{ partial "woodland/icon.html" (dict "name" $fact.icon) }}<span{{ with $fact.key }} data-pq-t="{{ . }}"{{ with $fact.vars }} data-pq-vars='{{ . }}'{{ end }}{{ end }}>{{ $fact.text }}</span></li>
+					{{- end }}
+				</ul>
+				{{- end }}
+			</div>
+		</div>
+	</header>
+
+	<div class="pq-project__grid">
+		<aside class="pq-project__side">
+			<div class="pq-panel pq-actions-panel">
+				<div class="pq-actions-panel__head">
+					{{ partial "woodland/badge.html" (dict "page" . "size" "lg") }}
+					<div>
+						<p class="pq-actions-panel__title">{{ .Title }}</p>
+						<p class="pq-actions-panel__sub">
+							{{- $cats := .Params.categories | default slice -}}
+							{{- if $cats -}}{{ delimit (apply $cats "humanize" ".") " · " }}{{- else -}}<span data-pq-t="pandaqi_game">{{ $T.pandaqi_game }}</span>{{- end -}}
+						</p>
+					</div>
+				</div>
+				{{- $actions := partial "woodland/actions.html" . -}}
+				{{- with $actions }}{{ . }}{{- end }}
+				{{ partial "woodland/icon.html" (dict "name" "i-fern" "class" "pq-actions-panel__decor") }}
+				{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm pq-actions-panel__spark" "delay" "4.2s") }}
+			</div>
+			{{ partial "metadata/metadata-block.html" . }}
+		</aside>
+
+		<div class="pq-project__main">
+			{{- if .Params.media }}
+				{{ partial "content/media-gallery.html" (dict "context" .) }}
+			{{- end }}
+
+			{{- $collection_params := dict "context" . "collection" .Params.collection -}}
+			{{- if gt (len (partial "func/get-collection-pages.html" $collection_params)) 0 }}
+				{{ partial "navigation/collection-list.html" $collection_params }}
+			{{- end }}
+
+			<div class="pq-prose add-leafs-to-headings">
+				{{- if $is_collection }}
+				<p class="text-italic" data-pq-t-html="collection_overview">{{ $T.collection_overview | safeHTML }}</p>
+				{{- end }}
+				{{ .Content }}
+			</div>
+
+			{{ partial "woodland/includes.html" . }}
+
+			<div class="pq-support">
+				{{ partial "content/support.html" . }}
+			</div>
+		</div>
+	</div>
+</article>
+
+{{ end }}

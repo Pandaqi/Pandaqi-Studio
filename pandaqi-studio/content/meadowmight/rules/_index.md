@@ -34,7 +34,7 @@ In other words, there can be no path between two different Sheeples with no fenc
 
 If your tile connects multiple meadows (owned by different players), a [conflict](#conflict) happens.
 
-{{< rules/rules-image src="action_play.webp" alt="Examples of how (not) to play a tile." >}}
+{{< rules/rules-image src="action-play.webp" alt="Examples of how (not) to play a tile." >}}
 
 
 ### Change
@@ -46,7 +46,7 @@ Discard **2 tiles** from your hand to **rotate** an existing tile.
 
 If this change connects multiple meadows (owned by different players), a [conflict](#conflict) happens.
 
-{{< rules/rules-image src="action_change.webp" alt="Explanation of how (not) to rotate an existing tile." >}}
+{{< rules/rules-image src="action-change.webp" alt="Explanation of how (not) to rotate an existing tile." >}}
 
 {{% rules/rules-remark %}}
 Yes, this permanently reduces your hand size by 1.
@@ -63,7 +63,7 @@ The _biggest_ meadow wins. All Sheeple inside the losing meadow(s) are turned _f
 
 There can never be a single meadow claimed by multiple players. If the tile that caused the conflict contains a Sheeple of the wrong color, it's also turned facedown.
 
-{{< rules/rules-image src="action_conflict.webp" alt="Example of when conflicts occur and how to resolve them." >}}
+{{< rules/rules-image src="action-conflict.webp" alt="Example of when conflicts occur and how to resolve them." >}}
 
 
 
@@ -110,7 +110,7 @@ As usual, all losing Sheeple are turned facedown, even if they belong to the win
 * They move one step, to an adjacent tile. (Yes, this overlaps existing tiles.)
 * They _cannot_ move over a double fence.
 
-{{< rules/rules-image src="fuzzy_fences.webp" alt="Visual examples of the major rules changes for this variant." >}}
+{{< rules/rules-image src="fuzzy-fences.webp" alt="Visual examples of the major rules changes for this variant." >}}
 
 
 ### Personal Piles

@@ -13,17 +13,17 @@ const MainGame = new Phaser.Class({
 
     	var base = 'assets/';
 
-    	this.load.spritesheet('players', base + 'players.png?v=1', { frameWidth: 128, frameHeight: 128 });
-    	this.load.spritesheet('monsters', base + 'monsters.png?v=3', { frameWidth: 128, frameHeight: 128 });
-        this.load.spritesheet('animals', base + 'animals.png?v=1', { frameWidth: 128, frameHeight: 128 });
+    	this.load.spritesheet('players', base + 'players.webp?v=1', { frameWidth: 128, frameHeight: 128 });
+    	this.load.spritesheet('monsters', base + 'monsters.webp?v=3', { frameWidth: 128, frameHeight: 128 });
+        this.load.spritesheet('animals', base + 'animals.webp?v=1', { frameWidth: 128, frameHeight: 128 });
 
-    	this.load.spritesheet('food_sources', base + 'food_sources.png?v=1', { frameWidth: 128, frameHeight: 128 });
-    	this.load.spritesheet('water_sources', base + 'water_sources.png?v=1', { frameWidth: 128, frameHeight: 128 });
+    	this.load.spritesheet('food_sources', base + 'food-sources.webp?v=1', { frameWidth: 128, frameHeight: 128 });
+    	this.load.spritesheet('water_sources', base + 'water-sources.webp?v=1', { frameWidth: 128, frameHeight: 128 });
 
-    	this.load.spritesheet('movement_tracks', base + 'movement_tracks.png?v=1', { frameWidth: 128, frameHeight: 128 });
-    	this.load.spritesheet('environment_tracks', base + 'environment_tracks.png?v=1', { frameWidth: 128, frameHeight: 128 });
-        this.load.spritesheet('edge_sprites', base + 'edge_sprites.png?v=1', { frameWidth: 32, frameHeight: 128 });
-        this.load.spritesheet('misc', base + 'misc.png?v=1', { frameWidth: 128, frameHeight: 128 });
+    	this.load.spritesheet('movement_tracks', base + 'movement-tracks.webp?v=1', { frameWidth: 128, frameHeight: 128 });
+    	this.load.spritesheet('environment_tracks', base + 'environment-tracks.webp?v=1', { frameWidth: 128, frameHeight: 128 });
+        this.load.spritesheet('edge_sprites', base + 'edge-sprites.webp?v=1', { frameWidth: 32, frameHeight: 128 });
+        this.load.spritesheet('misc', base + 'misc.webp?v=1', { frameWidth: 128, frameHeight: 128 });
     },
 
     create: function() {

@@ -120,13 +120,13 @@ export const CONFIG =
 
             vehicle_cards:
             {
-                path: "vehicle_cards.webp",
+                path: "vehicle-cards.webp",
                 frames: new Vector2(5,2)
             },
 
             map_tiles:
             {
-                path: "map_tiles.webp",
+                path: "map-tiles.webp",
                 frames: new Vector2(8,3)
             },
 

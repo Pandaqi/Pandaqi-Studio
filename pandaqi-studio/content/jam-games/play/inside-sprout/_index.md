@@ -33,7 +33,7 @@ input: ["controller", "keyboard"]
 devlog: "/blog/videogames/game-jams/finside-out-and-inside-sprout/"
 sourcecode: "https://github.com/Pandaqi/Inside-Sprout/"
 
-media: [assets/inside_sprout_sc1, assets/inside_sprout_sc2, assets/inside_sprout_sc3, assets/inside_sprout_sc4, assets/inside_sprout_sc5]
+media: [assets/inside-sprout-sc1, assets/inside-sprout-sc2, assets/inside-sprout-sc3, assets/inside-sprout-sc4, assets/inside-sprout-sc5]
 
 ---
 

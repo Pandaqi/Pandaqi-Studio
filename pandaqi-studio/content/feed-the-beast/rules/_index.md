@@ -44,7 +44,7 @@ That's it! Have fun!
 
 ## Beasts & Actions
 
-{{< rules/rules-image-sidebar src="beast_skeleton.webp" alt="Pointing out the different parts of every Beast card and what they mean." >}}
+{{< rules/rules-image-sidebar src="beast-skeleton.webp" alt="Pointing out the different parts of every Beast card and what they mean." >}}
 
 Every beast has the following properties.
 
@@ -93,7 +93,7 @@ These are simply beasts that are harder to play or understand. They can have **t
 
 ### Save the Princess
 
-{{< rules/rules-image-sidebar src="victim_skeleton.webp" alt="What a Victim Card looks like and what it means." >}}
+{{< rules/rules-image-sidebar src="victim-skeleton.webp" alt="What a Victim Card looks like and what it means." >}}
 
 This expansion requires adding new material: the **victim cards**.
 

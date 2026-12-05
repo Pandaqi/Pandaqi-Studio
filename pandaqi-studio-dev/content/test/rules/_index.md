@@ -32,7 +32,7 @@ This is a great example. Wiehoo!
 
 ## Functionality
 
-<img class="sidebar" src="../assets/cell_types.webp">
+<img class="sidebar" src="../assets/cell-types.webp">
 
 This image should move to the sidebar. And be clickable.
 

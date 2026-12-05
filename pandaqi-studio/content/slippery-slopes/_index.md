@@ -4,7 +4,7 @@ type: "project"
 title: "Slippery Slopes"
 blurb: "A party game about conveying words by grading them on funky scales. How do you communicate PIZZA when you only have hot-cold, heavy-light and dry-wet?"
 # blurb: "A party game about communicating words by grading them on funky scales."
-gamebuddy: "/game-buddy/template/slippery-slopes/"
+gamebuddy: "https://buddy.pandaqi.com/template/slippery-slopes/"
 
 date: 2024-04-25
 
@@ -31,7 +31,7 @@ media: [assets/screenshots/material-sliders-page-001, assets/screenshots/materia
 
 By default, this game is completely offline: just download the material once, print it, and play.
 
-It is highly recommended, however, to add a timer to rounds. You can use any timer or app, including my own [Pandaqi Timer](https://pandaqi.com/game-buddy/) page.
+It is highly recommended, however, to add a timer to rounds. You can use any timer or app, including my own [Pandaqi Timer](https://buddy.pandaqi.com/) page.
 
 Or you can simply play the completely _digital_ sequel: [Slippery Slopes: Trippy Touches](https://pandaqi.com/slippery-slopes-trippy-touches/). Playable with just one smartphone, rules explained as you go, still the same fun core mechanic.
 

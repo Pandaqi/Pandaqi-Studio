@@ -110,13 +110,13 @@ export default class Events {
         const finalText = this.fillInValues(this.activeEvent);
         this.nodeContent.innerHTML = "<span>" + finalText + "</span>";
 
-		this.interface.getGame().audio.play('announcement_1');
+		this.interface.getGame().audio.play('announcement-1');
 		this.toggleTimer();
 	}
 
 	hideEvent() {
         this.toggle(false);
-        this.interface.getGame().audio.play('announcement_1');
+        this.interface.getGame().audio.play('announcement-1');
 
 		this.activeEvent = null;
 		this.toggleTimer();

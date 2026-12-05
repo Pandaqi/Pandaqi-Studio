@@ -1,0 +1,43 @@
+{{/* Alternate-language links and the saved-preference redirect.
+
+     This lives in one partial because both the normal head and the minimal
+     head used by rulebooks/generators need it. The redirect is deliberately a
+     synchronous <head> script placed after the <link> tags: the browser has
+     not parsed <body> yet, so a visitor who chose a language sees the version
+     they asked for, never a painted page in the other language. */}}
+{{- range .AllTranslations }}
+	<link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}" data-pq-lang-href="{{ .RelPermalink }}">
+{{- end }}
+{{- if .IsHome }}
+	{{- $known := slice -}}
+	{{- range .AllTranslations -}}{{- $known = $known | append .Lang -}}{{- end -}}
+	{{- range site.Sites -}}
+		{{- if not (in $known .Language.Lang) }}
+	<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Home.Permalink }}" data-pq-lang-href="{{ .Home.RelPermalink }}">
+		{{- end -}}
+	{{- end -}}
+{{- end }}
+<script>
+(function () {
+	var stored = null;
+	try { stored = localStorage.getItem("pandaqi-games-interface-language"); } catch (e) { }
+	if (!stored) { return; }
+	if (stored === document.documentElement.lang) { return; }
+	var links = document.querySelectorAll('link[rel="alternate"][hreflang]');
+	var alternate = null;
+	for (var i = 0; i < links.length; i++) {
+		if (links[i].getAttribute("hreflang") === stored) { alternate = links[i]; break; }
+	}
+	if (!alternate) { return; }
+	try {
+		/* The relative target keeps a local preview on its current host even
+		   when Hugo's configured baseURL points at another one. */
+		var href = alternate.getAttribute("data-pq-lang-href") || alternate.getAttribute("href");
+		var target = new URL(href, window.location.href);
+		if (target.href === window.location.href) { return; }
+		target.search = window.location.search;
+		target.hash = window.location.hash;
+		window.location.replace(target.href);
+	} catch (e) { }
+})();
+</script>

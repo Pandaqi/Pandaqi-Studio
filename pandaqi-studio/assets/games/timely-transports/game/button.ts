@@ -101,7 +101,7 @@ export default class Button {
         this.nodeIcon.classList.add("vehicle-icon-" + this.type);
 
         this.interface.score.update(-this.interface.getConfig().upgradeCost);
-		this.interface.getGame().audio.play('upgrade_1_short');
+		this.interface.getGame().audio.play('upgrade-1-short');
 
 		this.stopTimer(true);
 	}
@@ -129,7 +129,7 @@ export default class Button {
         if(success) { return; }
         
         this.interface.score.update(this.interface.getConfig().timerExpirePenalty);
-        this.interface.getGame().audio.play('timer_fail_1');
+        this.interface.getGame().audio.play('timer-fail-1');
 	}
 
     onClick()
@@ -164,6 +164,6 @@ export default class Button {
         this.timer.start();
 
 		// play simple alarm bell sound
-		this.interface.getGame().audio.play('alarm_1_short');
+		this.interface.getGame().audio.play('alarm-1-short');
 	}
 }

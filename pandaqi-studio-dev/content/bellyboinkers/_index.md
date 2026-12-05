@@ -41,7 +41,7 @@ input: ["controller", "keyboard"]
 
 <!-- Belly of the Beast -->
 <div class="image-as-heading">
-	{{< content/figure url="assets/page/heading_bellyofthebeast.webp" alt="In the belly of the beast" >}}
+	{{< content/figure url="assets/page/heading-bellyofthebeast.webp" alt="In the belly of the beast" >}}
 </div>
 
 What's inside? Everything you asked for. Even more. Or not. We don't know what you asked for. Anyway, the **base game** has ...
@@ -64,7 +64,7 @@ The **free demo** includes 4 characters and the (first) 4 arenas, playable witho
 
 <!-- Can I stomach it? -->
 <div class="image-as-heading">
-	{{< content/figure url="assets/page/heading_canistomach.webp" alt="Can I stomach it?" >}}
+	{{< content/figure url="assets/page/heading-canistomach.webp" alt="Can I stomach it?" >}}
 </div>
 
 This game is a **local multiplayer party game**. It's for **all ages** and **extremely accessible**.
@@ -82,7 +82,7 @@ Don't expect a deeply strategical or skillful game. Expect a game that is immedi
 
 <!-- A gut feeling -->
 <div class="image-as-heading">
-	{{< content/figure url="assets/page/heading_gutfeeling.webp" alt="A gut feeling" >}}
+	{{< content/figure url="assets/page/heading-gutfeeling.webp" alt="A gut feeling" >}}
 </div>
 
 Nobody likes being eliminated in games, especially not local multiplayer ones.
@@ -98,7 +98,7 @@ Arenas are ordered on skill level. The first require nearly no skill to play, wh
 
 <!-- Solo Sumo -->
 <div class="image-as-heading">
-	{{< content/figure url="assets/page/heading_solosumo.webp" alt="Solo Sumo" >}}
+	{{< content/figure url="assets/page/heading-solosumo.webp" alt="Solo Sumo" >}}
 </div>
 
 Want to play solo? You'll be pitted against AI enemies. Eight types can appear, each with a very simple and "dumb" behavior.
@@ -111,7 +111,7 @@ A timer elevates the challenge. If you don't remove all AI before it runs out, y
 <!-- Expand, my friend -->
 <div class="image-as-heading">
 	<a name="expansions" style="display:block;"></a>
-	{{< content/figure url="assets/page/heading_expandmyfriend.webp" alt="Expand, my friend" >}}
+	{{< content/figure url="assets/page/heading-expandmyfriend.webp" alt="Expand, my friend" >}}
 </div>
 
 Extra content is divided into “expansions”!
@@ -125,7 +125,7 @@ Extra content is divided into “expansions”!
 
 <!-- A buggy boink? -->
 <div class="image-as-heading">
-	{{< content/figure url="assets/page/heading_buggyboink.webp" alt="A buggy boink?" >}}
+	{{< content/figure url="assets/page/heading-buggyboink.webp" alt="A buggy boink?" >}}
 </div>
 
 Encountered a bug? Want to see something in the game? Have other feedback or comments?

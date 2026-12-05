@@ -34,7 +34,7 @@ input: ["controller", "keyboard"]
 devlog: "/blog/videogames/game-jams/druids-in-the-dark/"
 sourcecode: "https://github.com/Pandaqi/Druids-in-the-Dark/"
 
-media: [assets/druids_screenshot_1, assets/druids_screenshot_2, assets/druids_screenshot_3]
+media: [assets/druids-screenshot-1, assets/druids-screenshot-2, assets/druids-screenshot-3]
 
 ---
 

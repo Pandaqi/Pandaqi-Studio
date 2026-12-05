@@ -50,7 +50,7 @@ We're glad to have you at the _Company of the Tackling Tourists_!
 <!-- Section 1 -->
 ## How To Play?
 <div class="image-as-heading">
-	{{< content/figure url="assets/page/tourists_h1.webp" alt="How to play?" >}}
+	{{< content/figure url="assets/page/tourists-h1.webp" alt="How to play?" >}}
 </div>
 
 A random world is generated, full of wonderful landmarks, but also full of hazards.
@@ -69,7 +69,7 @@ Oh, and, when two players meet, they might just tackle each other off the map. W
 <!-- Section 2 -->
 ## Easy To Pick Up, Hard To Master
 <div class="image-as-heading">
-	{{< content/figure url="assets/page/tourists_h2.webp" alt="Easy to pick up, hard to master" >}}
+	{{< content/figure url="assets/page/tourists-h2.webp" alt="Easy to pick up, hard to master" >}}
 </div>
 
 This game supports **1&ndash;4 players** (locally) using whatever combination of **controllers and keyboard** you want. Games last roughly **5 minutes**.
@@ -78,21 +78,21 @@ Accessible to anyone &mdash; with one simple objective and control &mdash; but w
 
 To play the game, you only need one control.
 
-<img src="assets/page/tourists_action_move.webp" alt="Action 1: Moving (and tourists follow)" >
+<img src="assets/page/tourists-action-move.webp" alt="Action 1: Moving (and tourists follow)" >
 
 Once more hazards appear, however, you'll long for stronger and more varied movement.
 
-<img src="assets/page/tourists_action_sacrifice.webp" alt="Action 2: Sacrificing (for a tourists' special power)" />
+<img src="assets/page/tourists-action-sacrifice.webp" alt="Action 2: Sacrificing (for a tourists' special power)" />
 
 
 <!-- Section 3 -->
 ## Tutorial System
 <div class="image-as-heading">
-	{{< content/figure url="assets/page/tourists_h3.webp" alt="Learning is a piece of cake" >}}
+	{{< content/figure url="assets/page/tourists-h3.webp" alt="Learning is a piece of cake" >}}
 </div>
 
 <div class="float-left">
-	<img src="assets/page/tourists_tutorial_1.webp" alt="Example of tutorial system: before reveal">
+	<img src="assets/page/tourists-tutorial-1.webp" alt="Example of tutorial system: before reveal">
 </div>
 
 
@@ -103,7 +103,7 @@ It removes any annoying "upfront learning" and makes learning the game a piece o
 Each time you start the next _campaign_ level, you are shown 1-3 "cards".
 
 <div class="float-right">
-	<img src="assets/page/tourists_tutorial_2.webp" alt="Example of tutorial system: after reveal">
+	<img src="assets/page/tourists-tutorial-2.webp" alt="Example of tutorial system: after reveal">
 </div>
 
 Press anything to reveal ( = flip) the next card. It will give you one new snippet of information, with text and images, like "new control: dashing" or "new landmark: the eiffel shower".
@@ -116,7 +116,7 @@ This way, the game never overwhelms you with information, you can read the new b
 <!-- Section 4 -->
 ## Mountains Of Content
 <div class="image-as-heading">
-	{{< content/figure url="assets/page/tourists_h4.webp" alt="Mountains of content" >}}
+	{{< content/figure url="assets/page/tourists-h4.webp" alt="Mountains of content" >}}
 </div>
 
 The **full game** contains 20 terrain types, 20 tourist types, and 30 landmarks.
@@ -135,7 +135,7 @@ _Remark:_ to make the game as easy to understand as possible, especially for non
 <!-- Section 5 -->
 ## More By Me
 <div class="image-as-heading">
-	{{< content/figure url="assets/page/tourists_h5.webp" alt="More by me" >}}
+	{{< content/figure url="assets/page/tourists-h5.webp" alt="More by me" >}}
 </div>
 
 For the details behind development, visit my devlog: [Company of the Tackling Tourists](/blog/videogames/devlog-company-of-the-tackling-tourists)

@@ -4,8 +4,8 @@ $body-font-raw: "mali";
 $body-font: $body-font-raw, serif;
 $base-fonts: "fonts/";
 
-$special-cells-url: url(special_cell_spritesheet.webp);
-$ingredients-url: url(ingredient_spritesheet.webp);
+$special-cells-url: url(special-cell-spritesheet.webp);
+$ingredients-url: url(ingredient-spritesheet.webp);
 
 @font-face {
     font-family: $header-font-raw;

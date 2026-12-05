@@ -41,7 +41,7 @@ There are 5 different requirements that can be on a slot. There's no need to mem
 
 Below is an illustration showing examples of what each requirement means.
 
-{{< rules/rules-image src="hiding_slots_base.webp" alt="A visual example of how each of the different slot requirements works." >}}
+{{< rules/rules-image src="hiding-slots-base.webp" alt="A visual example of how each of the different slot requirements works." >}}
 
 All of them can also be **inverted** by a red cross before them. Below is a list of how the actions change with a red cross. 
 
@@ -64,7 +64,7 @@ This expansion adds more _map tiles_ to print.
 
 These new tiles have some new possible slot requirements, as shown in the illustration below.
 
-{{< rules/rules-image src="hiding_slots_terrific.webp" alt="A visual example of how each of the new slot requirements (from this expansion) works." >}}
+{{< rules/rules-image src="hiding-slots-terrific.webp" alt="A visual example of how each of the new slot requirements (from this expansion) works." >}}
 
 They can, again, be **inverted** by adding a red cross. Below is a list of the inverted versions.
 

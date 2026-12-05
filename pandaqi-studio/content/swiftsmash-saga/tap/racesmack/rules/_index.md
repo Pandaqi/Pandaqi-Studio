@@ -37,7 +37,7 @@ Only some cards, however, are "correct". By default,
 
 > A card is **correct** if it contains the **symbol that appears most often** (across all cards). If **none** of the cards are correct, tap your own card.
 
-{{< rules/rules-image src="gameplay_play.webp" alt="Example of how to play a round: play cards, tap the correct one, resolve who gets what." >}}
+{{< rules/rules-image src="gameplay-play.webp" alt="Example of how to play a round: play cards, tap the correct one, resolve who gets what." >}}
 
 Once _all players except one_ have tapped something, the round ends.
 
@@ -56,7 +56,7 @@ But there's one final twist.
 For a very simple first game, you can ignore this mechanic and just always use the "default rule".
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="gameplay_rules.webp" alt="Example of how to handle Rule Cards and finishing a round (by adding won cards to your Race)." >}}
+{{< rules/rules-image src="gameplay-rules.webp" alt="Example of how to handle Rule Cards and finishing a round (by adding won cards to your Race)." >}}
 
 
 ## Upgrades
@@ -99,7 +99,7 @@ When tapping an incorrect card, you must pick one of the following penalties.
 
 ### Variant: Tiebreaker (Harder)
 
-{{< rules/rules-image-sidebar src="variant_tiebreaker.webp" alt="Example of how to check if you finished your Race (and won the game)." >}}
+{{< rules/rules-image-sidebar src="variant-tiebreaker.webp" alt="Example of how to check if you finished your Race (and won the game)." >}}
 
 This variant creates only a **single** correct card in most rounds.
 
@@ -123,7 +123,7 @@ This variant makes the game **turn-based** instead of simultaneous.
 
 ### Expansion: Shifting Gears
 
-{{< rules/rules-image-sidebar src="expansion_shifting_gears.webp" alt="Example of how to check if you finished your Race (and won the game)." >}}
+{{< rules/rules-image-sidebar src="expansion-shifting-gears.webp" alt="Example of how to check if you finished your Race (and won the game)." >}}
 
 All the cards in the game have three properties: their shapes, their colors, and how many of them.
 

@@ -77,13 +77,13 @@ export const CONFIG =
 
             token_types:
             {
-                path: "token_types.webp",
+                path: "token-types.webp",
                 frames: new Vector2(4,1)
             },
 
             template_tintable:
             {
-                path: "template_tintable.webp"
+                path: "template-tintable.webp"
             }
         },
     },

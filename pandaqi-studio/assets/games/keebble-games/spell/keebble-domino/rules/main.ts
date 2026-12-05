@@ -34,7 +34,7 @@ const LETTER_DICTIONARY =
     "Q": { frame: 19 },
 }
 
-// every symbol comes from one sheet (ambigram_letters.webp), so a frame on that sheet is all we need
+// every symbol comes from one sheet (ambigram-letters.webp), so a frame on that sheet is all we need
 const addSymbolToGroup = (group:ResourceGroup, params) =>
 {
     if(!params.value) { return; }
@@ -637,7 +637,7 @@ class Board
             const spriteSheet = new Image()
             spriteSheet.onload = () => resolve(spriteSheet)
             spriteSheet.onerror = reject
-            spriteSheet.src = "/keebble-games/spell/keebble-domino/assets/ambigram_letters.webp"
+            spriteSheet.src = "/keebble-games/spell/keebble-domino/assets/ambigram-letters.webp"
         })
     }
 
@@ -928,7 +928,7 @@ const CONFIG_RULEBOOK =
                 config:
                 {
                     base: "/keebble-games/spell/keebble-domino/assets/",
-                    sheetURL: "special_cells.webp",
+                    sheetURL: "special-cells.webp",
                     sheetWidth: 8,
                 }
             },

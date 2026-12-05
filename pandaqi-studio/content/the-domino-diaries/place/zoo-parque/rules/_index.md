@@ -43,7 +43,7 @@ Yes, a single Exhibit can contain different terrains, animals, players, or even 
 
 Place **1 or 2 dominoes**. If you can't place anything, put 2 dominoes from your hand back into the deck (randomly).
 
-{{< rules/rules-image src="gameplay_play.webp" alt="Example of how to play (valid) dominoes on your turn: 1 or 2, top or bottom, put animals on preferred terrain." >}}
+{{< rules/rules-image src="gameplay-play.webp" alt="Example of how to play (valid) dominoes on your turn: 1 or 2, top or bottom, put animals on preferred terrain." >}}
 
 Dominoes come in two flavors. If one part of the domino has _no background_ ( = no terrain), it's a "TOP" tile. Otherwise, it's a "BOTTOM" tile.
 
@@ -60,7 +60,7 @@ Only two placement rules apply.
 
 ### Claim
 
-{{< rules/rules-image-sidebar src="gameplay_claim.webp" alt="Example of how claim an Area." >}}
+{{< rules/rules-image-sidebar src="gameplay-claim.webp" alt="Example of how claim an Area." >}}
 
 You **may** claim an Area by placing your Pawn on it. Each Area can only be claimed once.
 
@@ -84,7 +84,7 @@ At the end of the game, each player scores the Exhibits they claimed.
 
 Your score is _doubled_ if all animals inside the Exhibit are of the same type.
 
-{{< rules/rules-image src="gameplay_scoring.webp" alt="Example of how to calculate the score of an Exhibit: largest area times animals times modifier." >}}
+{{< rules/rules-image src="gameplay-scoring.webp" alt="Example of how to calculate the score of an Exhibit: largest area times animals times modifier." >}}
 
 
 ## Upgrades
@@ -106,7 +106,7 @@ This is an "upgrade" to the base game that requires no extra material. It uses t
 
 Whenever someone **finishes an Exhibit**, a **Feed Phase** triggers.
 
-{{< rules/rules-image src="gameplay_feed.webp" alt="Example of how to trigger and resolve a Feeding Phase." >}}
+{{< rules/rules-image src="gameplay-feed.webp" alt="Example of how to trigger and resolve a Feeding Phase." >}}
 
 * Check all **claimed Exhibits** that contain at least one animal. Its owner(s) must feed the animals inside! (The exhibit that triggered the Feed Phase is excluded from this.)
 * You do so by **discarding** a domino that shows Food from inside the Exhibit. (You always discard only 1 food, regardless of how many animals there are.)
@@ -144,7 +144,7 @@ Yes, if at least one Endgame is present, you'll have to play the entire game unt
 
 ### Strong Species
 
-{{< rules/rules-image-sidebar src="expansion_strong.webp" alt="Example of what Strong fences mean." >}}
+{{< rules/rules-image-sidebar src="expansion-strong.webp" alt="Example of what Strong fences mean." >}}
 
 This expansion adds a few more animals and a new terrain.
 
@@ -156,7 +156,7 @@ It uses a new detail from the Animal Passport: **strong**.
 
 ### Wildlife Wishes
 
-{{< rules/rules-image-sidebar src="expansion_wildlife.webp" alt="Example of the new Wildlife rules in action." >}}
+{{< rules/rules-image-sidebar src="expansion-wildlife.webp" alt="Example of the new Wildlife rules in action." >}}
 
 This expansion adds a few more animals, a new terrain, and **objects** (such as toys for the animals).
 
@@ -172,7 +172,7 @@ Below is a list of all objects.
 
 ### Unnatural Utilities
 
-{{< rules/rules-image-sidebar src="expansion_utilities.webp" alt="Example of how to calculate food requirements following the new rule." >}}
+{{< rules/rules-image-sidebar src="expansion-utilities.webp" alt="Example of how to calculate food requirements following the new rule." >}}
 
 This expansion adds a few more animals, a new terrain, and **stalls** (or "utilities"). These modify their surroundings in some way.
 

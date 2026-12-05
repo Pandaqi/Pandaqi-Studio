@@ -368,7 +368,7 @@ const CONFIG_RULEBOOK =
             {
                 config:
                 {
-                    sheetURL: "quellector_actions_with_bg.webp",
+                    sheetURL: "quellector-actions-with-bg.webp",
                     sheetWidth: 8,
                     base: "/waitless-games/play/creature-quellector/assets/"
                 }
@@ -389,7 +389,7 @@ const CONFIG_RULEBOOK =
             {
                 config:
                 {
-                    sheetURL: "quellector_actions_with_bg.webp",
+                    sheetURL: "quellector-actions-with-bg.webp",
                     sheetWidth: 8,
                     base: "/waitless-games/play/creature-quellector/assets/"
                 }
@@ -410,7 +410,7 @@ const CONFIG_RULEBOOK =
             {
                 config:
                 {
-                    sheetURL: "quellector_actions_with_bg.webp",
+                    sheetURL: "quellector-actions-with-bg.webp",
                     sheetWidth: 8,
                     base: "/waitless-games/play/creature-quellector/assets/"
                 }
@@ -431,7 +431,7 @@ const CONFIG_RULEBOOK =
             {
                 config:
                 {
-                    sheetURL: "quellector_actions_with_bg.webp",
+                    sheetURL: "quellector-actions-with-bg.webp",
                     sheetWidth: 8,
                     base: "/waitless-games/play/creature-quellector/assets/"
                 }

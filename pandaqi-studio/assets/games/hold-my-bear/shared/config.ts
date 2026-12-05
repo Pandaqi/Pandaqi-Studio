@@ -57,7 +57,7 @@ export const CONFIG =
 
             icons_expansion:
             {
-                path: "icons_expansion.webp",
+                path: "icons-expansion.webp",
                 expansion: true,
                 frames: new Vector2(8,2)
             },
@@ -70,14 +70,14 @@ export const CONFIG =
 
             animals_expansion:
             {
-                path: "animals_expansion.webp",
+                path: "animals-expansion.webp",
                 expansion: true,
                 frames: new Vector2(8,2)
             },
 
             bear_icons:
             {
-                path: "bear_icons.webp",
+                path: "bear-icons.webp",
                 frames: new Vector2(4,1)
             },
 
@@ -88,7 +88,7 @@ export const CONFIG =
 
             bg_power:
             {
-                path: "bg_power.webp",
+                path: "bg-power.webp",
                 expansion: true,
             },
 

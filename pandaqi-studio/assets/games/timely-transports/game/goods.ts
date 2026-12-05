@@ -99,7 +99,7 @@ export default class Goods
         this.nodeContent.innerHTML = text;
         this.nodeContent.appendChild(this.getIconForGood(this.activeGood));
 
-		this.interface.getGame().audio.play('announcement_1');
+		this.interface.getGame().audio.play('announcement-1');
         this.toggleTimer();
 	}
 
@@ -108,7 +108,7 @@ export default class Goods
 
 		if(!success) {
 			this.interface.score.update(-1);
-			this.interface.getGame().audio.play('timer_fail_1');
+			this.interface.getGame().audio.play('timer-fail-1');
 		}
 
 		// reset the timer

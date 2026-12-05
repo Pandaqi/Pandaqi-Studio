@@ -1,0 +1,64 @@
+{{/* .Path is the logical content path, so it is identical for the English and
+     Dutch translations of a page. Using .RelPermalink here would make the
+     Dutch build look for assets/games/nl/... and fail to find the bundle. */}}
+{{ $url := .Path }}
+{{ $base := printf "games%s" (strings.TrimSuffix "/" $url) }}
+{{ $url_prefixed := printf "%s/" $base }}
+
+<!--- Shared framework code (pq-game-material, pq-rulebook) is built ONCE for the whole site and emitted before the
+      page bundle. Page bundles therefore only reference it instead of carrying their own ~800 KB copy. --->
+{{ $shims := partial "func/js-shims.html" . }}
+
+<!--- Find JS on standard path, build + include if found --->
+{{ $url_js_direct := printf "%s.ts" (trim $url_prefixed "/") }}
+{{ $res_js := resources.Get $url_js_direct }} <!--- /gamename/game/ => /gamename/game.ts --->
+
+{{ if not $res_js }}
+    {{ $url_js_folder := printf "%smain.ts" $url_prefixed }} <!--- /gamename/game/ => /gamename/game/main.ts --->
+    {{ $res_js = resources.Get $url_js_folder }}
+{{ end }}
+
+<!--- A game/board page without an entry file silently renders a dead page; that must never ship again. --->
+{{ if and (or (eq .Type "game") (eq .Type "board")) (not $res_js) }}
+    {{ errorf "No JS entry for %s: looked for assets/%s.ts and assets/%smain.ts" .RelPermalink (trim $url_prefixed "/") $url_prefixed }}
+{{ end }}
+
+{{ if $res_js }}
+    {{ $output_url := printf "%s/bundle.js" $base }}
+    <!--- `es2019` makes esbuild lower syntax that old iPhones cannot even parse (class fields, `??`/`??=`).
+          Without a target, esbuild keeps the newest syntax and the whole bundle fails before it runs. --->
+    <!--- `linked`, not `external`: both write `<bundle>.js.map`, but only `linked` also writes the
+          `sourceMappingURL` line that tells DevTools where it is. Built site: no map at all. --->
+    {{ $opts := dict "minify" (not hugo.IsDevelopment) "sourceMap" (cond hugo.IsDevelopment "linked" "") "targetPath" $output_url "shims" $shims "target" "es2019" }}
+    {{ $script := $res_js | js.Build $opts }}
+
+    <!--- Building the shim away is what would break a page, so the check has to look after the build. --->
+    {{ partial "func/vendor-bundles.html" $script.Content }}
+
+    <!--- Content-hashed name: a rebuilt bundle gets a new URL, so a browser can never keep serving last week's
+          generator. The hash is of the bytes, so the same bundle published from anywhere has the same name.
+          Built site only: `hugo server` keeps the name esbuild's source map is written next to, because
+          fingerprinting drops the sourceMappingURL line and leaves DevTools without a map. --->
+    {{ if not hugo.IsDevelopment }}{{ $script = $script | fingerprint }}{{ end }}
+    <script defer src="{{ $script.RelPermalink }}"></script>
+{{ end }}
+
+<!--- The page stylesheet is emitted in <head> by func/load-page-styles.html: a stylesheet that only
+      arrives with the footer is a flash of unstyled content on every visit. --->
+
+<!--- Default rulebook system, which will be enough for at least half of them --->
+{{ $is_rulebook := strings.Contains $url_prefixed "/rules/" }}
+{{ if and (not $res_js) $is_rulebook }}
+    <!--- A rulebook with interactive examples cannot work on the default rulebook: always a bug. --->
+    {{ if .HasShortcode "rules-example" }}
+        {{ warnf "%s has rules-example shortcodes but falls back to the default rulebook (no entry file)" .RelPermalink }}
+    {{ end }}
+
+    {{ partial "func/vendor-bundles.html" "PQ_RULEBOOK" }}
+
+    {{ $output_url := "/rulebook-default.js" }}
+    {{ $opts := dict "minify" (not hugo.IsDevelopment) "sourceMap" (cond hugo.IsDevelopment "linked" "") "targetPath" $output_url "shims" $shims "target" "es2019" }}
+    {{ $script_default := resources.Get "/lib/rulebook-default.ts" | js.Build $opts }}
+    {{ if not hugo.IsDevelopment }}{{ $script_default = $script_default | fingerprint }}{{ end }}
+    <script defer src="{{ $script_default.RelPermalink }}"></script>
+{{ end }}

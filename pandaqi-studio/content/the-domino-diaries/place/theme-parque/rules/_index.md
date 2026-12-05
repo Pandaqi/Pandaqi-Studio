@@ -42,12 +42,12 @@ The placement rules are ...
 * Path endings **don't need to match**: they can be a dead end or run off into the void. That is, _unless_ the domino part to which they're connected has a path of the same type.
 * A **queue** can have exactly one connection to a **regular path**, and one connection to an **attraction**. Any other connections (to a different queue type, both ends to a regular path, etcetera) are disallowed.
 
-{{< rules/rules-image src="gameplay_play.webp" alt="Example of how to do your turn: play 2 dominoes, separated, following path matching rules." >}}
+{{< rules/rules-image src="gameplay-play.webp" alt="Example of how to do your turn: play 2 dominoes, separated, following path matching rules." >}}
 
 
 ### Claim
 
-{{< rules/rules-image-sidebar src="gameplay_claim.webp" alt="Example of how to claim a Scorable Item (after your turn)." >}}
+{{< rules/rules-image-sidebar src="gameplay-claim.webp" alt="Example of how to claim a Scorable Item (after your turn)." >}}
 
 You **may** claim a "scorable item" on a domino (see [scoring](#scoring)) by placing your Pawn on it.
 

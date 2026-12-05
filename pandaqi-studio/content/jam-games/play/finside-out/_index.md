@@ -33,7 +33,7 @@ input: ["controller", "keyboard"]
 devlog: "/blog/videogames/game-jams/finside-out-and-inside-sprout/"
 sourcecode: "https://github.com/Pandaqi/Wanna-Jam-2024/"
 
-media: [assets/finside_out_sc0, assets/finside_out_sc1, assets/finside_out_sc2, assets/finside_out_sc3, assets/finside_out_sc4, assets/finside_out_sc5]
+media: [assets/finside-out-sc0, assets/finside-out-sc1, assets/finside-out-sc2, assets/finside-out-sc3, assets/finside-out-sc4, assets/finside-out-sc5]
 
 ---
 

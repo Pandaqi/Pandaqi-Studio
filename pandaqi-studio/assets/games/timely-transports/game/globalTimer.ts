@@ -74,7 +74,7 @@ export default class GlobalTimer {
     {
         this.visualTimer.innerHTML = this.convertSecondsToString(0);
         this.visualTimer.style.color = "#FF0000";
-        this.interface.getGame().audio.play("timer_fail_1");
+        this.interface.getGame().audio.play("timer-fail-1");
 
         this.interface.setPaused(true);
         clearInterval(this.intervalHandler);

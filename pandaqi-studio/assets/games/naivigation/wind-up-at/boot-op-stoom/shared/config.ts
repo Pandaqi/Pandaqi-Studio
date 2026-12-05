@@ -99,37 +99,37 @@ export const CONFIG =
 
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(9,1)
             },
 
             map_tiles:
             {
-                path: "map_tiles.webp",
+                path: "map-tiles.webp",
                 frames: new Vector2(6,2)
             },
 
             pakje_cards:
             {
-                path: "pakje_cards.webp",
+                path: "pakje-cards.webp",
                 frames: new Vector2(6,1)
             },
 
             stoom_cards:
             {
-                path: "stoom_cards.webp",
+                path: "stoom-cards.webp",
                 frames: new Vector2(4,2)
             },
 
             vaar_cards:
             {
-                path: "vaar_cards.webp",
+                path: "vaar-cards.webp",
                 frames: new Vector2(4,2)
             },
 
             kalender_cards:
             {
-                path: "kalender_cards.webp",
+                path: "kalender-cards.webp",
                 frames: new Vector2(4,3),
                 loadIf: ["sets.krappeKalender"]
             },

@@ -86,7 +86,7 @@ export const CONFIG =
 
             bg_map:
             {
-                path: "bg_map.webp",
+                path: "bg-map.webp",
                 set: false
             },
 

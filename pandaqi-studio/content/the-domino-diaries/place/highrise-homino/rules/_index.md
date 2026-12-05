@@ -37,7 +37,7 @@ The placement rules are simple.
 
 You may also _destroy_ as much of your personal map as you want, as long as your map is _connected_ (no loose parts) by the end of your turn. The destroyed tiles are discarded permanently. This is called **Construction** and can have consequences.
 
-{{< rules/rules-image src="gameplay_turn.webp" alt="Example of how to take a turn: pick a domino from market and place it in your personal map." >}}
+{{< rules/rules-image src="gameplay-turn.webp" alt="Example of how to take a turn: pick a domino from market and place it in your personal map." >}}
 
 
 ### Attract
@@ -48,7 +48,7 @@ First, determine what floor every player is on.
 * Then sort players based on that, low to high. (The player who has the least such icons is the _first_ floor, the next player is the _second floor_, etcetera.)
 * Ties are allowed: those players are simply all on the same floor. If so, they take turns in clockwise order, from start player.
 
-{{< rules/rules-image src="gameplay_attract.webp" alt="Example of how to sort players and then attract Tenants (if you fulfill their wishes)." >}}
+{{< rules/rules-image src="gameplay-attract.webp" alt="Example of how to sort players and then attract Tenants (if you fulfill their wishes)." >}}
 
 Now, in that order, players **attract a Tenant**.
 
@@ -65,7 +65,7 @@ Once done, refill the Guests and the Market, and play the next round.
 
 ## Guests & Wishes
 
-{{< rules/rules-image-sidebar src="guests_wishes.webp" alt="Example of what every part of a Guest tile means." >}}
+{{< rules/rules-image-sidebar src="guests-wishes.webp" alt="Example of what every part of a Guest tile means." >}}
 
 Guests have two sides: one side shows their SCORE (on the star icon), the other their WISHES. 
 
@@ -97,7 +97,7 @@ If multiple players are valid targets, you _choose_ to which one the leaving Ten
 
 ### Room Service
 
-{{< rules/rules-image-sidebar src="expansion_room_service.webp" alt="Example of what a Room is and how Construction works." >}}
+{{< rules/rules-image-sidebar src="expansion-room-service.webp" alt="Example of what a Room is and how Construction works." >}}
 
 From now on, it becomes important to create **Rooms**.
 
@@ -120,7 +120,7 @@ There are also some new **Objects** that can appear.
 
 ### Wallet Watchers
 
-{{< rules/rules-image-sidebar src="expansion_wallet_watchers.webp" alt="Example of the Wallet property and calculating your apartment Price." >}}
+{{< rules/rules-image-sidebar src="expansion-wallet-watchers.webp" alt="Example of the Wallet property and calculating your apartment Price." >}}
 
 This expansion adds another property to some Tenants: **Wallet**. If this icon shows, 
 
@@ -146,7 +146,7 @@ Finally, this expansion also adds a few more Special Wishes and Objects. (If you
 
 ### Useful Utilities
 
-{{< rules/rules-image-sidebar src="expansion_utilities.webp" alt="Example of how to access and provide Utility wishes." >}}
+{{< rules/rules-image-sidebar src="expansion-utilities.webp" alt="Example of how to access and provide Utility wishes." >}}
 
 This expansion adds some basic **utilities**: Power ("electricity"), Water and Wi-Fi ("internet").
 
@@ -167,7 +167,7 @@ From now on, guests will **wish** for these things. See the added Special Wishes
 
 ### Happy Housing
 
-{{< rules/rules-image-sidebar src="expansion_happy_housing.webp" alt="Example of the Wandering property." >}}
+{{< rules/rules-image-sidebar src="expansion-happy-housing.webp" alt="Example of the Wandering property." >}}
 
 This expansion adds some more Special Wishes and Objects (again).
 
@@ -190,7 +190,7 @@ This expansion makes it possible (or simply more fun and challenging) to play th
 
 You'll be working together to achieve goals for your entire skyscraper, for which you're rewarded with unique tiles and objects to place in your map. But you'll also be threatened, such as by quality inspection, and you must collectively pass these checks.
 
-{{< rules/rules-image src="expansion_living_together.webp" alt="Example of how to play the cooperative variant (in general)." >}}
+{{< rules/rules-image src="expansion-living-together.webp" alt="Example of how to play the cooperative variant (in general)." >}}
 
 During **setup**, create two decks: **Goal Dominoes** and **Threat Dominoes**. Remove any dominoes from a set that you're _not_ using this game.
 

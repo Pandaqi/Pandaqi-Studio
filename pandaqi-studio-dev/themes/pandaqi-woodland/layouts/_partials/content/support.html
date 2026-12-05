@@ -1,0 +1,33 @@
+{{- $T := partial "func/i18n.html" . -}}
+<section>
+    <div class="title-container"><h2 data-pq-t="support">{{ $T.support }}</h2></div>
+    <p data-pq-t-html="support_p1">{{ $T.support_p1 | safeHTML }}</p>
+    <p data-pq-t-html="support_p2">{{ $T.support_p2 | safeHTML }}</p>
+    <p data-pq-t-html="support_p3">{{ $T.support_p3 | safeHTML }}</p>
+    <p data-pq-t-html="support_p4">{{ $T.support_p4 | safeHTML }}</p>
+
+    <div class="flex flex-wrap flex-align-center">
+        <a href="https://patreon.com/tiamopastoor" class="button pq-btn-support">
+            <div class="flex flex-align-center">
+                <img src="/svg/patreon.svg" loading="lazy" decoding="async" style="width: 32px;" /><span data-pq-t="support_patreon_button">{{ $T.support_patreon_button }}</span>
+            </div>
+        </a>
+        <a href="https://www.buymeacoffee.com/tiamopastoor" class="button pq-btn-support">
+            <div class="flex flex-align-center">
+                <img src="/svg/buy-me-a-coffee.svg" loading="lazy" decoding="async" style="width: 32px;" /><span data-pq-t="support_coffee_button">{{ $T.support_coffee_button }}</span>
+            </div>
+        </a>
+        <a href="https://ko-fi.com/tiamopastoor" class="button pq-btn-support">
+            <div class="flex flex-align-center">
+                <img src="/svg/ko-fi.svg" loading="lazy" decoding="async" style="width: 32px;" /><span data-pq-t="support_kofi_button">{{ $T.support_kofi_button }}</span>
+            </div>
+        </a>
+        <div class="button pq-btn-support">
+            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+                <input type="hidden" name="cmd" value="_s-xclick">
+                <input type="hidden" name="hosted_button_id" value="BVNZNXC7TP3VG">
+                <input type="image" src="https://www.paypalobjects.com/en_US/NL/i/btn/btn_donateCC_LG.gif" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" border="0">
+            </form>
+        </div>
+    </div>
+</section>

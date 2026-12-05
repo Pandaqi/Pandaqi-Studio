@@ -49,14 +49,14 @@ export const CONFIG_NAIVIGATION_SHARED =
 
             card_templates:
             {
-                path: "/naivigation/assets/card_templates.webp",
+                path: "/naivigation/assets/card-templates.webp",
                 frames: new Vector2(8,1),
                 useAbsolutePath: true,
             },
 
             bg_blobs:
             {
-                path: "/naivigation/assets/bg_blobs.webp",
+                path: "/naivigation/assets/bg-blobs.webp",
                 frames: new Vector2(4,2),
                 useAbsolutePath: true
             },

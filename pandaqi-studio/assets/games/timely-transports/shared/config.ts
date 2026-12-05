@@ -60,12 +60,12 @@ export const CONFIG =
 
             inbetween_space:
             {
-                path: "inbetween_space.png"
+                path: "inbetween-space.png"
             },
 
             rules_overview:
             {
-                path: "rules_overview.webp"
+                path: "rules-overview.webp"
             },
 
             city:
@@ -86,7 +86,7 @@ export const CONFIG =
 
             airplane_tile_sprite:
             {
-                path: "airplane_tile_sprite.png"
+                path: "airplane-tile-sprite.png"
             },
 
             seaprintfriendly:
@@ -102,7 +102,7 @@ export const CONFIG =
 
             forest_printfriendly:
             {
-                path: "forest_printfriendly.webp",
+                path: "forest-printfriendly.webp",
                 frames: new Vector2(4,1)
             },
 
@@ -120,7 +120,7 @@ export const CONFIG =
 
             searoutes_printfriendly:
             {
-                path: "searoutes_printfriendly.png",
+                path: "searoutes-printfriendly.png",
                 frames: new Vector2(4,1)
             },
 

@@ -1,0 +1,9 @@
+{
+  "name": "pandaqi-studio-dev",
+  "private": true,
+  "description": "In-progress games and pages for pandaqi.com, built with the same theme and libraries as the live site.",
+  "dependencies": {
+    "@pandaqi/pq-game-material": "^1.0.0",
+    "@pandaqi/pq-rulebook": "^1.0.0"
+  }
+}

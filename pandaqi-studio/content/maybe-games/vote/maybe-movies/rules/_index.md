@@ -87,7 +87,7 @@ At the **end of the round**, the following rule replaces the "save a successful 
 * If success, place the green side up, otherwise orange side. 
 * Place this stack into the row of Movies Made.
 
-{{< rules/rules-image src="trendsetter_tricks.webp" alt="Examples of the changes to the base game in the Trendsetter Tricks expansion." >}}
+{{< rules/rules-image src="trendsetter-tricks.webp" alt="Examples of the changes to the base game in the Trendsetter Tricks expansion." >}}
 
 
 ### Breaking Changes

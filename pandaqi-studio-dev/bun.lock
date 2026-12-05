@@ -1,0 +1,18 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "pandaqi-studio-dev",
+      "dependencies": {
+        "@pandaqi/pq-game-material": "^1.0.0",
+        "@pandaqi/pq-rulebook": "^1.0.0",
+      },
+    },
+  },
+  "packages": {
+    "@pandaqi/pq-game-material": ["@pandaqi/pq-game-material@1.0.0", "", {}, "sha512-TIdf0hyex8nM23oyIBBYmjhC+T5KfJ+g8q0ILqGxgCg/VTCheYomYt0kJiZRxUOQ1IE8wAyh/SUSGtBVLtVaJQ=="],
+
+    "@pandaqi/pq-rulebook": ["@pandaqi/pq-rulebook@1.0.0", "", {}, "sha512-nKfS1pGu0tJxFB0udgEzKkwVdFwT2357ZTR27Xfuuffwikis0RTniY6pLYl3+BQ6maV7VBOyYw8zPO4Mc1h8Jw=="],
+  }
+}

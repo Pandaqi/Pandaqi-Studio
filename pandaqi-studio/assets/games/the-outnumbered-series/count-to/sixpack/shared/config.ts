@@ -177,19 +177,19 @@ export const CONFIG =
 
             card_backgrounds:
             {
-                path: "card_backgrounds.webp", 
+                path: "card-backgrounds.webp", 
                 frames: new Vector2(8,2)
             },
 
             card_types:
             {
-                path: "card_types.webp", 
+                path: "card-types.webp", 
                 frames: new Vector2(8,2)
             },
 
             hand_icon:
             {
-                path: "hand_icon.webp"
+                path: "hand-icon.webp"
             }
         },
     },

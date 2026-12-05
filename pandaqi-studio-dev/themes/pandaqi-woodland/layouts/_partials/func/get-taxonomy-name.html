@@ -1,0 +1,8 @@
+{{/* Human name of the property itself, in the page's language:
+     "playercount" => "Player Count" / "Aantal spelers", "genres" => "Genres".
+     Used by the taxonomy overview, the term pages, and the page metadata, so
+     they all say the same thing. */}}
+{{- $T := partial "func/i18n.html" . -}}
+{{- $plural := .Data.Plural -}}
+{{- $key := printf "field_%s" $plural -}}
+{{- return (or (index $T $key) (humanize $plural)) -}}

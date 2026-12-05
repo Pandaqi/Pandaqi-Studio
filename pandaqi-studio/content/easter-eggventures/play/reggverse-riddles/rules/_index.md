@@ -38,7 +38,7 @@ Secondly, you use its **rule** (bottom side).
 * Place the tile next to _or_ on top of an existing rule tile. 
 * Each egg can have at most 3 unique rules.
 
-{{< rules/rules-image src="gameplay_play.webp" alt="Example of executing a single turn: move and then add the rule." >}}
+{{< rules/rules-image src="gameplay-play.webp" alt="Example of executing a single turn: move and then add the rule." >}}
 
 When considering a tile's movement or rule, it is always from **your perspective**. For example, the "bottom half" of the board will be different for different players, as they sit around the table.
 
@@ -50,7 +50,7 @@ At the **end of your turn**, check the row of rules for each egg type. They tell
 
 Finally, draw your hand back up to 4 tiles.
 
-{{< rules/rules-image src="gameplay_score.webp" alt="Example of how to check where eggs are hidden and which ones you score (this turn)." >}}
+{{< rules/rules-image src="gameplay-score.webp" alt="Example of how to check where eggs are hidden and which ones you score (this turn)." >}}
 
 
 ## Upgrades

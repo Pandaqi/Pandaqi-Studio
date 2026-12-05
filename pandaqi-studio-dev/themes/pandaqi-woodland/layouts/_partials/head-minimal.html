@@ -1,0 +1,51 @@
+{{/* The game/board generators and the rulebook deliberately load nothing from the normal theme (no styles.scss,
+     no site JS), so they get their own small head. Only the metadata needed to be found, shared, and read is here.
+     Context: (dict "context" <page> "extra" <optional inline script>). */}}
+{{ $context := .context }}
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    {{ $title := partial "func/get-page-title.html" $context }}
+    {{ $description := partial "func/get-page-description.html" $context }}
+    <title>{{ $title }}</title>
+    <meta name="description" content="{{ $description }}">
+
+    <meta name="robots" content="{{ partial "func/get-robots.html" $context }}">
+    <link rel="canonical" href="{{ $context.Permalink }}">
+
+    {{/* Rulebooks and generators get the same translation links and saved-
+         language redirect as every other page. */}}
+    {{ partial "func/language-head.html" $context }}
+
+    {{/* Rulebooks are shared and linked on their own, so they get the project's artwork too. */}}
+    {{ $social := partial "func/get-social-image.html" $context }}
+    {{ $social_image := $social.url }}
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="{{ site.Title }}">
+    <meta property="og:locale" content="{{ cond (eq $context.Lang "nl") "nl_NL" "en_US" }}">
+    <meta property="og:title" content="{{ $title }}">
+    <meta property="og:description" content="{{ $description }}">
+    <meta property="og:url" content="{{ $context.Permalink }}">
+    <meta property="og:image" content="{{ $social_image }}">
+    <meta property="og:image:width" content="{{ $social.width }}">
+    <meta property="og:image:height" content="{{ $social.height }}">
+    <meta property="og:image:alt" content="{{ $social.alt }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ $title }}">
+    <meta name="twitter:description" content="{{ $description }}">
+    <meta name="twitter:image" content="{{ $social_image }}">
+    <meta name="twitter:image:alt" content="{{ $social.alt }}">
+
+    {{ $favicon := partial "func/get-favicon.html" $context.Parent }}
+    <link rel="icon" type="image/webp" href="{{ $favicon }}">
+
+    {{ with .extra }}
+    <script>{{ . | safeJS }}</script>
+    {{ end }}
+
+    {{/* Anything a page needs in its head (its own stylesheet) is rendered by the layout and passed in
+         already built, so this partial stays the one place that knows about <head>. */}}
+    {{ with .head_extra }}{{ . }}{{ end }}
+</head>

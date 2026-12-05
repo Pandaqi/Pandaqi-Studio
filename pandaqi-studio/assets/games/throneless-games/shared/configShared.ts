@@ -9,13 +9,13 @@ export const CONFIG_SHARED =
         {
             crests_full: 
             {
-                path: "crests_full.webp",
+                path: "crests-full.webp",
                 frames: new Vector2(6, 2), // @NOTE: used to be (12,1) on Kingseat
             },
 
             crests_simple: 
             {
-                path: "crests_simplified.webp",
+                path: "crests-simplified.webp",
                 frames: new Vector2(6, 2)
             },
 
@@ -61,26 +61,26 @@ export const CONFIG_SHARED =
 
             gradient_overlay: 
             {
-                path: "/throneless-games/assets/gradient_overlay.webp",
+                path: "/throneless-games/assets/gradient-overlay.webp",
                 useAbsolutePath: true
             },
 
             kingseat_icon: 
             {
-                path: "/throneless-games/assets/kingseat_icon.webp",
+                path: "/throneless-games/assets/kingseat-icon.webp",
                 useAbsolutePath: true
             },
 
             multicolor_bg: 
             {
-                path: "/throneless-games/assets/multicolor_bg.webp",
+                path: "/throneless-games/assets/multicolor-bg.webp",
                 frames: Vector2.ONE,
                 useAbsolutePath: true
             },
 
             decoration_icons: 
             {
-                path: "/throneless-games/assets/decoration_icons.webp",
+                path: "/throneless-games/assets/decoration-icons.webp",
                 frames: new Vector2(2,1),
                 useAbsolutePath: true
             }

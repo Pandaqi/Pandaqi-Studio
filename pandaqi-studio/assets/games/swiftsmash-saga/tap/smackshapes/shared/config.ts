@@ -56,7 +56,7 @@ export const CONFIG =
 
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
             },
 
             misc:

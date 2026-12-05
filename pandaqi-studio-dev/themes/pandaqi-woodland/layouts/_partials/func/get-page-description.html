@@ -1,0 +1,56 @@
+{{/* Meta description for this page. Search engines show this below the title, so it should say what THIS
+     page is about—and stay under roughly 158 characters, which is the length a result snippet shows
+     before it gets cut off with an ellipsis. */}}
+{{- $T := partial "func/i18n.html" . -}}
+{{- $description := "" -}}
+
+{{/* A rulebook is a page people search for on its own ("how to play X"), so it gets its own sentence
+     instead of repeating the project blurb that the project page already uses. */}}
+{{- if eq .Type "rules" -}}
+	{{- $description = replace $T.meta_rules "{game}" .Parent.Title -}}
+{{- end -}}
+
+{{/* Hand-written blurbs are always the best description */}}
+{{- with .Params.blurb -}}
+	{{- $description = . | markdownify | plainify | htmlUnescape -}}
+{{- end -}}
+
+{{/* Overview pages (game lists) get a sentence built from their own numbers */}}
+{{- if and (not $description) (or (eq .Kind "term") (eq .Kind "taxonomy")) -}}
+	{{- $label := partial "func/get-taxonomy-label.html" . -}}
+	{{- if eq .Kind "term" -}}
+		{{- $description = replace (replace $T.meta_term "{label}" $label) "{n}" (string (len .Pages)) -}}
+	{{- else -}}
+		{{- $name := partial "func/get-taxonomy-name.html" . -}}
+		{{- $description = replace $T.meta_taxonomy "{name}" $name -}}
+	{{- end -}}
+{{- end -}}
+
+{{/* Generators and rulebooks inherit the description of the project they belong to */}}
+{{- if not $description -}}
+	{{- with .Parent -}}
+		{{- with .Params.blurb -}}
+			{{- $description = . | markdownify | plainify | htmlUnescape -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
+
+{{/* Anything else (like a page with only Markdown) uses its own opening lines */}}
+{{- if not $description -}}
+	{{- with .Summary -}}
+		{{- $description = . | plainify | htmlUnescape -}}
+	{{- end -}}
+{{- end -}}
+
+{{/* Last resort: the description of the website as a whole */}}
+{{- if not $description -}}
+	{{- $description = $T.meta_default -}}
+{{- end -}}
+
+{{/* Collapse line breaks and keep the snippet inside the length search engines show. */}}
+{{- $description = $description | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- if gt (len $description) 158 -}}
+	{{- $description = $description | truncate 157 "…" -}}
+{{- end -}}
+
+{{- return $description -}}

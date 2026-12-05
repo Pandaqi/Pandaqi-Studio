@@ -1,0 +1,7 @@
+{{/* Rounded icon tile that marks what kind of project a card is, matching the
+     little category plates in the reference: lilac plate, cream glyph.
+     Context: (dict "page" <page> "size" "md|lg") */}}
+{{- $page := .page -}}
+{{- $size := or .size "md" -}}
+{{- $icon := partial "func/get-badge-icon.html" $page -}}
+<span class="pq-tile pq-tile--{{ $size }}" aria-hidden="true">{{ partial "woodland/icon.html" (dict "name" $icon "class" "pq-ico pq-tile__ico") }}</span>

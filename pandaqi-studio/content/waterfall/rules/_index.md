@@ -45,7 +45,7 @@ You **can't** enter a tile that contains another player, _unless_ both your opti
 
 Everything in this game happens by executing a tile's action (when you visit it). The main actions are ADD, DRAW and SCORE.
 
-{{< rules/rules-image src="tile_actions.webp" alt="Visual explanation of the three major actions: ADD, DRAW and SCORE." >}}
+{{< rules/rules-image src="tile-actions.webp" alt="Visual explanation of the three major actions: ADD, DRAW and SCORE." >}}
 
 When you do an **ADD** action,
 * Place 1 tile from your hand in the waterfall (a _pyramid_ shape).

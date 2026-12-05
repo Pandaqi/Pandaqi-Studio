@@ -86,7 +86,7 @@ To **vary the objective**,
 
 ### Expansion: Lost Souls
 
-{{< rules/rules-image-sidebar src="expansion_lost_souls.webp" alt="Example of the two new types of contracts in this expansion." >}}
+{{< rules/rules-image-sidebar src="expansion-lost-souls.webp" alt="Example of the two new types of contracts in this expansion." >}}
 
 This expansion adds a few contracts that play with our Souls.
 
@@ -102,7 +102,7 @@ Other players are allowed to voluntarily **join** the battle too (if they think 
 
 ### Expansion: Devilish Numbers
 
-{{< rules/rules-image-sidebar src="expansion_devilish_numbers.webp" alt="Example of the special number cards (wildcard / duo) from this expansion." >}}
+{{< rules/rules-image-sidebar src="expansion-devilish-numbers.webp" alt="Example of the special number cards (wildcard / duo) from this expansion." >}}
 
 This expansion adds a few new number cards.
 

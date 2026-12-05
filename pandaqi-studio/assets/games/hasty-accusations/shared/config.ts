@@ -101,7 +101,7 @@ export const CONFIG =
 
             suspect_powers:
             {
-                path: "suspect_powers.webp",
+                path: "suspect-powers.webp",
                 frames: new Vector2(11,1)
             },
 

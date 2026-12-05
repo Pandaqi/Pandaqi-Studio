@@ -75,13 +75,13 @@ Newly placed tiles should **match terrain** (if possible).
 
 There are two situations where you **take 1 damage** (and don't move): sailing into **land**, or there is **no more tile** to place underneath your ship.
 
-{{< rules/rules-image src="gameplay_moving_visiting.webp" alt="How to sail around, explore new parts of the world, and collect harbors by visiting them." >}}
+{{< rules/rules-image src="gameplay-moving-visiting.webp" alt="How to sail around, explore new parts of the world, and collect harbors by visiting them." >}}
 
 
 
 ## Vehicle Cards & Map Tiles
 
-{{< rules/rules-image src="vehicle_cards.webp" alt="Examples of how to use the Vehicle Cards and special Map Tiles in the base game." >}}
+{{< rules/rules-image src="vehicle-cards.webp" alt="Examples of how to use the Vehicle Cards and special Map Tiles in the base game." >}}
 
 The following Vehicle Cards are in the game.
 
@@ -125,14 +125,14 @@ Most of all, it adds map tiles with a **water current**.
 * When entered, you're automatically moved again by the water stream (in the direction shown).
 * This happens _after_ any other effects or special situations the tiles trigger.
 
-{{< rules/rules-image src="expansion_supertiles_slipstreams.webp" alt="Example of how to follow water currents, and explanation for how new map tiles work." >}}
+{{< rules/rules-image src="expansion-supertiles-slipstreams.webp" alt="Example of how to follow water currents, and explanation for how new map tiles work." >}}
 
 
 ### Windstorms & Weather
 
 This expansion adds special **Vehicle Cards** that change the weather (as well as **Row** and **Spyglass**). They go from severe storms to sunny days, and the rules ensure that weather can't change _too much_ at once.
 
-{{< rules/rules-image src="expansion_windstorms_weather.webp" alt="Example of how to play/use Weather Cards, and the other new vehicle cards." >}}
+{{< rules/rules-image src="expansion-windstorms-weather.webp" alt="Example of how to play/use Weather Cards, and the other new vehicle cards." >}}
 
 During **setup**, 
 
@@ -159,7 +159,7 @@ Each treasure has an "ideal island" where it can be found. This is any island th
 
 During **gameplay**, when you visit a harbor at an "ideal island", you collect the associated treasure! You get the bonus described. Remove the treasure; you can't collect it multiple times.
 
-{{< rules/rules-image src="expansion_islands_treasures.webp" alt="Example of how to read and collect Treasures." >}}
+{{< rules/rules-image src="expansion-islands-treasures.webp" alt="Example of how to read and collect Treasures." >}}
 
 Below are some optional variants to modulate game difficulty.
 
@@ -185,7 +185,7 @@ During **gameplay**,
 So yes, all pawns of the same type, will all move in the same way.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="expansion_pirates_cannons.webp" alt="Examples of how to place Pawns, give them instructions, then move and interact with them." >}}
+{{< rules/rules-image src="expansion-pirates-cannons.webp" alt="Examples of how to place Pawns, give them instructions, then move and interact with them." >}}
 
 In these rules, "adjacent" means **to the side**. A tile is adjacent to another if it's directly to the left or right. 
 

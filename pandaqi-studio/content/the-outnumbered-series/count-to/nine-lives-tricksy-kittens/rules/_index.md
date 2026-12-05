@@ -50,7 +50,7 @@ Now comes the biggest twist of this game.
 
 The winner receives the trick and places it facedown before them (to track how many you've won). They become the new Kittykeeper.
 
-{{< rules/rules-image src="playing_a_trick.webp" alt="Example of how to play and resolve a trick." >}}
+{{< rules/rules-image src="playing-a-trick.webp" alt="Example of how to play and resolve a trick." >}}
 
 
 ### Scoring
@@ -98,7 +98,7 @@ Notice that paying the card means _losing_ that trick. Which means you may not b
 
 Powers only apply to the remainder of the _current trick_. If multiple powers contradict each other, the _last_ one played overrides the others.
 
-{{< rules/rules-image src="card_powers.webp" alt="Example of how to manage the row in front of you and active card powers." >}}
+{{< rules/rules-image src="card-powers.webp" alt="Example of how to manage the row in front of you and active card powers." >}}
 
 
 ### Black Cat

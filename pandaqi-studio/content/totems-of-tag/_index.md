@@ -39,7 +39,7 @@ playercount: [1,2,3,4]
 input: ["controller", "keyboard"]
 devlog: "/blog/videogames/one-week-games/devlog-totems-of-tag/"
 
-media: [https://www.youtube.com/embed/KSz3iXlhZ8k, assets/totems_ss1, assets/totems_ss2, assets/totems_ss3, assets/totems_ss4, assets/totems_ss5, assets/totems_ss6, assets/totems_ss7, assets/totems-of-tag-header-narrow]
+media: [https://www.youtube.com/embed/KSz3iXlhZ8k, assets/totems-ss1, assets/totems-ss2, assets/totems-ss3, assets/totems-ss4, assets/totems-ss5, assets/totems-ss6, assets/totems-ss7, assets/totems-of-tag-header-narrow]
 
 ---
 

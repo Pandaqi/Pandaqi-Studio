@@ -24,7 +24,7 @@ Take clockwise turns. On your turn, always do the same thing: **take one step**.
 
 Forgot where your pawn is now? Find the square that has your player icon but also still has all its icons!
 
-{{< rules/rules-image src="gameplay_simple.webp" alt="Example of a turn following the simple rules." >}}
+{{< rules/rules-image src="gameplay-simple.webp" alt="Example of a turn following the simple rules." >}}
 
 That's it!
 
@@ -32,7 +32,7 @@ The paper itself explains how each Square works and/or how it scores. You can al
 
 ### Advanced Rules
 
-{{< rules/rules-image-sidebar src="gameplay_advanced.webp" alt="Example of a turn following the advanced rules." >}}
+{{< rules/rules-image-sidebar src="gameplay-advanced.webp" alt="Example of a turn following the advanced rules." >}}
 
 When playing with advanced sets, you probably want to use the advanced rules. They provide more choice and freedom of movement, to balance the tougher special squares.
 

@@ -51,7 +51,7 @@ It's your job to rapidly consider these rules and calculate which one is **true*
 3. If **multiple are true**, the card with the _highest number_ is poisoned. Smash that!
 4. If **none are true**, smash the center of the table.
 
-{{< rules/rules-image src="finding_the_poison.webp" alt="Example of how to evaluate a given round." >}}
+{{< rules/rules-image src="finding-the-poison.webp" alt="Example of how to evaluate a given round." >}}
 
 Regarding rule 2: if multiple cards have the same number, the others still count! Don't remove or ignore them. You simply don't evaluate their power, which means they're **never** poisoned.
 

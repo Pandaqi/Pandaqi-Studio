@@ -33,7 +33,7 @@ playtime: 20
 playercount: [1,2]
 input: ["keyboard"]
 
-media: [https://www.youtube.com/embed/rRJRZrNZp1E, assets/tof_ss1, assets/tof_ss2, assets/tof_ss3, assets/tof_ss4, assets/tof_ss5, assets/tof_ss6, assets/tof_ss7]
+media: [https://www.youtube.com/embed/rRJRZrNZp1E, assets/tof-ss1, assets/tof-ss2, assets/tof-ss3, assets/tof-ss4, assets/tof-ss5, assets/tof-ss6, assets/tof-ss7]
 
 ---
 

@@ -4,7 +4,7 @@ type: "project"
 title: "Keebble"
 blurb: "A Scrabble-like party game you play on a single blank sheet of paper. Free, fast, and no tiles to lose."
 # blurb: "A word game that can be played with a blank piece of paper and a pen. Like Scrabble, but it doesn't take three hours and a big board."
-gamebuddy: "/game-buddy/template/keebble-games/"
+gamebuddy: "https://buddy.pandaqi.com/template/keebble-games/"
 blurbProject: "The original! A One Paper Game, only needs an empty paper and some pens, plays quickly and simply."
 weightProject: 10
 
@@ -42,7 +42,7 @@ You can start completely blank. Or you can use the generator to get a nice rando
 
 ## That's Not A Word!
 
-Having discussions about whether something is a word? Use my [dictionary](/game-buddy/) as your judge.
+Having discussions about whether something is a word? Use my [dictionary](https://buddy.pandaqi.com/) as your judge.
 
 It only contains more common or popular words. Using it will solve this issue for groups endlessly debating what is a valid word!
 

@@ -48,13 +48,13 @@ export default class Score
 
         if(weWon)
         {
-            audio.play("victory_1_short");
+            audio.play("victory-1-short");
             this.node.style.color = "#00FF00";
             this.interface.setPaused(true);
             this.interface.getGame().setWon(true);
             return;
         }
 
-        if(ds >= 0) { audio.play("score_success_1"); }
+        if(ds >= 0) { audio.play("score-success-1"); }
     }
 }

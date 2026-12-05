@@ -33,7 +33,7 @@ input: ["controller", "keyboard"]
 devlog: "/blog/videogames/game-jams/bombgoggles/"
 sourcecode: "https://github.com/Pandaqi/Bombgoggles/"
 
-media: [assets/bombgoggles_screenshot_1, assets/bombgoggles_screenshot_2, assets/bombgoggles_screenshot_3, assets/bombgoggles_screenshot_4, assets/bombgoggles_screenshot_5]
+media: [assets/bombgoggles-screenshot-1, assets/bombgoggles-screenshot-2, assets/bombgoggles-screenshot-3, assets/bombgoggles-screenshot-4, assets/bombgoggles-screenshot-5]
 
 ---
 

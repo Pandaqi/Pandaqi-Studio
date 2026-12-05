@@ -95,7 +95,7 @@ export const CONFIG =
 
             word_card_template:
             {
-                path: "word_card_template.webp"
+                path: "word-card-template.webp"
             },
 
             misc:
@@ -112,7 +112,7 @@ export const CONFIG =
 
             cave_drawings:
             {
-                path: "cave_drawings.webp",
+                path: "cave-drawings.webp",
                 frames: new Vector2(8,14)
             }
         },

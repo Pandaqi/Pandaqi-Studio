@@ -23,16 +23,16 @@ const BoardGeneration = new Phaser.Class({
 
 		var base = 'assets/';
 
-		this.load.spritesheet('routemarkers', base + 'routemarker_spritesheet.png', { frameWidth: 200, frameHeight: 200 });
-		this.load.spritesheet('icons', base + 'icon_spritesheet.png?c=5', { frameWidth: 200, frameHeight: 200 });
-		this.load.spritesheet('shapes', base + 'shape_spritesheet.png?c=1', { frameWidth: 200, frameHeight: 200 });
+		this.load.spritesheet('routemarkers', base + 'routemarker-spritesheet.webp', { frameWidth: 200, frameHeight: 200 });
+		this.load.spritesheet('icons', base + 'icon-spritesheet.webp?c=5', { frameWidth: 200, frameHeight: 200 });
+		this.load.spritesheet('shapes', base + 'shape-spritesheet.webp?c=1', { frameWidth: 200, frameHeight: 200 });
 
 		// perlin noise Phaser 3 plugin (by Rex, as always)
 		// returns values between -1 and 1
-		this.load.plugin('rexperlinplugin', 'js/phaser_noise.js', true);
+		this.load.plugin('rexperlinplugin', 'js/phaser-noise.js', true);
 
 		// rounded rectangle Phaser 3 plugin (by Rex)
-		this.load.plugin('rexroundrectangleplugin', 'js/phaser_rounded_rect.js', true);
+		this.load.plugin('rexroundrectangleplugin', 'js/phaser-rounded-rect.js', true);
     },
 
     create: function(config) {

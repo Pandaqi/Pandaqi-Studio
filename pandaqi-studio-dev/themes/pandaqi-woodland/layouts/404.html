@@ -1,0 +1,42 @@
+{{ define "main" }}
+
+{{- $T := partial "func/i18n.html" . -}}
+
+<div class="pq-wrap pq-wrap--tight">
+	<div class="pq-pagehead pq-pagehead--404 text-center">
+		<div class="pq-404__panda-wrap">
+			{{ partial "woodland/decor-image.html" (dict "name" "panda-icon" "w" 260 "class" "pq-404__panda") }}
+			{{ partial "woodland/spark.html" (dict "class" "pq-spark--lg pq-404__panda-spark" "delay" ".6s") }}
+			{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm pq-404__panda-spark2" "delay" "3.4s") }}
+		</div>
+
+		<h1 class="pq-pagehead__title">
+			{{ partial "woodland/heading-leaf.html" (dict "level" 1) }}
+			<span data-pq-t="not_found_title">{{ or $T.not_found_title .Site.Params.pageNotFoundTitle }}</span>
+			{{ partial "woodland/emphasis.html" (dict "class" "pq-pagehead__emphasis") }}
+			{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "1.1s") }}
+		</h1>
+		<p class="pq-pagehead__lead block-center" data-pq-t="not_found_lead">{{ $T.not_found_lead }}</p>
+		<p class="pq-pagehead__lead block-center" data-pq-t="not_found_try">{{ $T.not_found_try }}</p>
+	</div>
+
+	<ul class="no-default-list-styles pq-hero__actions pq-404__actions">
+		<li><a class="button pq-btn-primary" href="{{ "/" | relLangURL }}" data-pq-t="home">{{ $T.home }}</a></li>
+		{{- with index site.Taxonomies.categories "board-game" }}
+		<li><a class="button pq-btn-quiet" href="{{ "/categories/board-game/" | relLangURL }}" data-pq-t="board_games">{{ $T.board_games }}</a></li>
+		{{- end }}
+		{{- with index site.Taxonomies.categories "video-game" }}
+		<li><a class="button pq-btn-quiet" href="{{ "/categories/video-game/" | relLangURL }}" data-pq-t="video_games">{{ $T.video_games }}</a></li>
+		{{- end }}
+		<li><button class="button pq-btn-honey" data-pq-random>{{ partial "woodland/icon.html" (dict "name" "i-die") }}<span data-pq-t="random_project">{{ $T.random_project }}</span></button></li>
+	</ul>
+
+	<div class="pq-wrap pq-404__search">
+		<a class="pq-404__search-link" href="{{ "/search/" | relLangURL }}">
+			{{ partial "woodland/decor-image.html" (dict "name" "signpost" "w" 150 "class" "pq-404__signpost") }}
+			<span><span data-pq-t="not_found_search_before">{{ $T.not_found_search_before }}</span><strong data-pq-t="not_found_search_link">{{ $T.not_found_search_link }}</strong><span data-pq-t="not_found_search_after">{{ $T.not_found_search_after }}</span></span>
+		</a>
+	</div>
+</div>
+
+{{ end }}

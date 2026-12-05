@@ -68,7 +68,7 @@ export const CONFIG:Record<string,any> =
 
             misc_unique:
             {
-                path: "misc_unique.webp",
+                path: "misc-unique.webp",
                 frames: new Vector2(8,2)
             },
         },

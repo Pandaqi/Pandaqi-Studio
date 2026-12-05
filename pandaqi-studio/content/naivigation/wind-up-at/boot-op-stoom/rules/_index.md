@@ -40,7 +40,7 @@ Normally you place your card **face-down** (secret). If the position has an eye,
 
 The round ends as soon as the whole Steam Row is filled.
 
-{{< rules/rules-image src="gameplay_instructions.webp" alt="Example of how the round starts by playing instructions one by one, until the whole Steam Row is full." >}}
+{{< rules/rules-image src="gameplay-instructions.webp" alt="Example of how the round starts by playing instructions one by one, until the whole Steam Row is full." >}}
 
 Then the Steamboat **sails**! One by one, from left to right,
 
@@ -50,7 +50,7 @@ Then the Steamboat **sails**! One by one, from left to right,
 
 At the end of the round, set aside one of the played cards. This forms the so-called **Calendar deck**. As soon as this deck has 10 cards, Pakjesavond is over, and you therefore **lose** the game.
 
-{{< rules/rules-image src="gameplay_execute.webp" alt="Example of how the round ends by resolving all instructions one by one. And then advancing the Calendar." >}}
+{{< rules/rules-image src="gameplay-execute.webp" alt="Example of how the round ends by resolving all instructions one by one. And then advancing the Calendar." >}}
 
 Everyone draws new cards (from the 3 open stacks) until they have 5 cards in hand again.
 
@@ -71,7 +71,7 @@ The game has 3 card types.
   * If this specific card does not _connect_ to the Steam Row, you must choose to make it _shorter_.
 * PRESENTS: These cards are needed to win the game.
 
-{{< rules/rules-image src="card_types.webp" alt="Example of the three card types and how they work." >}}
+{{< rules/rules-image src="card-types.webp" alt="Example of the three card types and how they work." >}}
 
 Because how do you deliver a present?
 
@@ -103,7 +103,7 @@ The game now **ends** (in a loss) when this stack is **empty**.
 
 This expansion contains special present cards. They contain text with a special action or ability, which always takes effect as soon as the card is successfully **delivered**.
 
-{{< rules/rules-image-sidebar src="expansion_pakjes.webp" alt="Example of the new present and sailing cards." >}}
+{{< rules/rules-image-sidebar src="expansion-pakjes.webp" alt="Example of the new present and sailing cards." >}}
 
 * **Joker**: these presents have a rainbow colour and show a question mark. They represent any present you want!
 * **Double Gift**: these presents show two types. If you use one, you may choose on the spot which of the two it is.
@@ -124,7 +124,7 @@ This expansion contains special tiles for the board. Shuffle them with the rest 
 
 <div data-rulebook-table="pepernoot-plekken"></div>
 
-{{< rules/rules-image-sidebar src="expansion_plekken.webp" alt="Example of what damage to the boat does and its consequences (= a shorter Steam Row)." >}}
+{{< rules/rules-image-sidebar src="expansion-plekken.webp" alt="Example of what damage to the boat does and its consequences (= a shorter Steam Row)." >}}
 
 The Steamboat can now also take **damage**.
 

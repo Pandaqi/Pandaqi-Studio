@@ -48,7 +48,7 @@ Because how do you "deliver" presents to a house?
 
 > If Amerigo lands on a **house card**, and its desired presents have **also been played this round**, then you deliver them! Flip the house card over.
 
-{{< rules/rules-image src="gameplay_round.webp" alt="Example of a round: play cards simultaneously, sort, execute." >}}
+{{< rules/rules-image src="gameplay-round.webp" alt="Example of a round: play cards simultaneously, sort, execute." >}}
 
 At the **end of every round** you must **remove** one _outermost route card_ (leftmost or rightmost). If this removes a house (that you haven't scored yet), place it at the other end, and you must remove another card.
 
@@ -58,7 +58,7 @@ If you ever have to remove the card under Amerigo, or you walk off the route you
 
 Everyone refills their hand to 3 cards. If a draw pile is empty, shuffle the discard pile and make it the new draw pile. Next round!
 
-{{< rules/rules-image src="gameplay_round_end.webp" alt="Example of the end of a round: shorten the route, and lose the game if that makes you fall off the rooftops." >}}
+{{< rules/rules-image src="gameplay-round-end.webp" alt="Example of the end of a round: shorten the route, and lose the game if that makes you fall off the rooftops." >}}
 
 
 ## Expansions

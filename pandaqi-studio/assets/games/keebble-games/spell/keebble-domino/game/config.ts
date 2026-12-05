@@ -17,19 +17,19 @@ export const CONFIG =
 
             decorations:
             {
-                path: "domino_decorations.webp",
+                path: "domino-decorations.webp",
                 frames: new Vector2(8,1)
             },
 
             cell:
             {
-                path: "special_cells.webp",
+                path: "special-cells.webp",
                 frames: new Vector2(8,2)
             },
 
             letter:
             {
-                path: "ambigram_letters.webp",
+                path: "ambigram-letters.webp",
                 frames: new Vector2(8,6)
             },
         }

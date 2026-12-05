@@ -34,7 +34,7 @@ export const CONFIG =
         {
             player_sheep:
             {
-                path: "player_sheep.webp",
+                path: "player-sheep.webp",
                 frames: new Vector2(6,1)
             },
 

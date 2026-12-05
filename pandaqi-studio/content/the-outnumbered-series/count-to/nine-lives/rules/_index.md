@@ -46,7 +46,7 @@ The player with the most cards becomes the new Kittyqueen. (If tied, the current
 
 ## Lives
 
-{{< rules/rules-image src="life_card_skeleton.webp" class="float-right" alt="The different parts of a Life Card." >}}
+{{< rules/rules-image src="life-card-skeleton.webp" class="float-right" alt="The different parts of a Life Card." >}}
  
 Each Life Card shows a **power** and a number of **cards**. 
 

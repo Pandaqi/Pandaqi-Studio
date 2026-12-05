@@ -9,7 +9,7 @@ date: 2021-12-24
 difficulty: "no-brainer"
 genres: ["action", "party"]
 categories: ["video-game", "desktop", "game-jam"]
-tags: ["chaos", "survival", "powerups", "map_selection"]
+tags: ["chaos", "survival", "powerups", "map-selection"]
 themes: ["holiday", "colorful"]
 
 externalLinks:
@@ -34,7 +34,7 @@ playercount: [1,2,3,4]
 input: ["controller", "keyboard"]
 devlog: "/blog/videogames/game-jams/devlog-ho-ho-sombrero/"
 
-media: [https://www.youtube.com/embed/WMB_kvQn-og, assets/training_screenshot, assets/forest_screenshot, assets/desert_screenshot, assets/north_pole_screenshot, assets/cuddly_clouds_screenshot]
+media: [https://www.youtube.com/embed/WMB_kvQn-og, assets/training-screenshot, assets/forest-screenshot, assets/desert-screenshot, assets/north-pole-screenshot, assets/cuddly-clouds-screenshot]
 
 ---
 

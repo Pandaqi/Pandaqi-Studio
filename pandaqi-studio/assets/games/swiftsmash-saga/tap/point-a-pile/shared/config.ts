@@ -99,7 +99,7 @@ export const CONFIG =
 
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(5,1)
             },
 
@@ -111,25 +111,25 @@ export const CONFIG =
 
             regular_cards:
             {
-                path: "regular_cards.webp",
+                path: "regular-cards.webp",
                 frames: new Vector2(6,2)
             },
 
             rule_cards:
             {
-                path: "rule_cards.webp",
+                path: "rule-cards.webp",
                 frames: new Vector2(4,2)
             },
 
             shy_cards:
             {
-                path: "shy_cards.webp",
+                path: "shy-cards.webp",
                 frames: new Vector2(4,2)
             },
 
             action_cards:
             {
-                path: "action_cards.webp",
+                path: "action-cards.webp",
                 frames: new Vector2(4,4)
             },
         }

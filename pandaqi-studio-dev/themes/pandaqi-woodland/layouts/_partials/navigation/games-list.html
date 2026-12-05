@@ -1,0 +1,73 @@
+{{/* The catalogue grid. Used by the homepage, sections, terms and the taxonomy
+     indexes, so every place shows the same card.
+
+     Pagination is unchanged: 9 projects per page, from the page's own real
+     paginator, so /page/2/ URLs stay exactly where they were. The optional
+     toolbar adds a page-scoped sort and a route into the full-catalogue
+     search; with JavaScript off the list stays exactly as rendered. */}}
+{{- $context := .context -}}
+{{- $T := partial "func/i18n.html" $context -}}
+{{- $paginator := .paginator -}}
+{{- if not $paginator -}}
+	{{- $num_pages := 9 -}}
+	{{- $pages := where $context.Pages "Type" "project" -}}
+	{{- $paginator = $context.Paginate $pages $num_pages -}}
+{{- end -}}
+{{- $suppress_navigation := or .suppress_navigation false -}}
+{{- $heading := or .heading "" -}}
+{{- $heading_link := or .heading_link "" -}}
+{{- $heading_link_label := or .heading_link_label $T.view_all_games -}}
+{{- $toolbar := or .toolbar false -}}
+{{/* With a section heading above them the cards sit one level deeper, so the outline never repeats h2. */}}
+{{- $card_level := 2 -}}
+{{- if $heading -}}{{- $card_level = 3 -}}{{- end -}}
+
+<div class="pq-wrap">
+	<section class="pq-section"{{ if $heading }} aria-labelledby="pq-section-title"{{ end }}>
+		{{- with $heading -}}
+					<div class="pq-section__head">
+				{{ partial "woodland/heading-leaf.html" (dict "level" 2 "class" "pq-section__sprig") }}
+			<h2 class="pq-section__title" id="pq-section-title"><span{{ with $.heading_key }} data-pq-t="{{ . }}"{{ end }}>{{ . }}</span>{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "1.9s") }}</h2>
+			{{- with $heading_link -}}
+				<a class="pq-section__link" href="{{ . | relLangURL }}"{{ with $.heading_link_label_key }} data-pq-t="{{ . }}"{{ end }}>{{ $heading_link_label }} {{ partial "woodland/icon.html" (dict "name" "i-arrow-right") }}</a>
+			{{- end -}}
+		</div>
+		{{- end -}}
+
+		{{- if $toolbar -}}
+		<div class="pq-toolbar" data-pq-toolbar>
+			<label class="pq-toolbar__sort">
+				{{ partial "woodland/icon.html" (dict "name" "i-sort" "class" "pq-ico") }}
+				<span class="pq-toolbar__label" data-pq-t="sort">{{ $T.sort }}</span>
+				<select class="pq-select" data-pq-sort>
+					<option value="newest" data-pq-t="newest">{{ $T.newest }}</option>
+					<option value="oldest" data-pq-t="oldest">{{ $T.oldest }}</option>
+					<option value="alpha" data-pq-t="alpha">{{ $T.alpha }}</option>
+				</select>
+			</label>
+			<a class="pq-toolbar__filter" href="{{ "/search/" | relLangURL }}">
+				{{ partial "woodland/icon.html" (dict "name" "i-filter" "class" "pq-ico") }}
+				<span data-pq-t="search_and_filters">{{ $T.search_and_filters }}</span>
+			</a>
+		</div>
+		{{- end -}}
+
+		<nav aria-label="{{ $T.projects_nav }}" data-pq-t-aria="projects_nav">
+			{{- if gt (len $paginator.Pages) 0 -}}
+				<ul class="pq-grid" data-pq-sortable>
+					{{- range $paginator.Pages -}}
+						<li data-title="{{ .Title | lower }}" data-date="{{ .Date.Unix }}">{{ partial "woodland/card.html" (dict "page" . "level" $card_level) }}</li>
+					{{- end -}}
+				</ul>
+			{{- else -}}
+				<div class="pq-empty-state">
+					<p data-pq-t="no_projects_here">{{ $T.no_projects_here }}</p>
+					<a class="button pq-btn-quiet" href="{{ "/" | relLangURL }}" data-pq-t="browse_all_games">{{ $T.browse_all_games }}</a>
+				</div>
+			{{- end -}}
+			{{- if not $suppress_navigation -}}
+				{{ partial "navigation/pagination.html" (dict "paginator" $paginator "context" $context) }}
+			{{- end -}}
+		</nav>
+	</section>
+</div>

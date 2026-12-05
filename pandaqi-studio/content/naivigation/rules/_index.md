@@ -70,7 +70,7 @@ Important: If you include this card, turn the draw pile **facedown** for the ent
 * If this leaves a card hanging (its token removed), it's just not executed. 
 * If this creates a new empty slot, the player who played the original card must play a new card into the new slot. 
 
-{{< rules/rules-image src="vehicle_cards.webp" alt="Examples of how to us the three (optional) shared vehicle cards." >}}
+{{< rules/rules-image src="vehicle-cards.webp" alt="Examples of how to us the three (optional) shared vehicle cards." >}}
 
 
 ## Playing with 6+ players
@@ -81,7 +81,7 @@ You **win the game** immediately if
 * The opponent is total loss
 * Or you collected 3(+) of the collectibles (which is a majority the others can't surpass)
 
-{{< rules/rules-image-sidebar src="high_player_counts.webp" alt="Example of how to play the game, alternating between team vehicles, on high player counts." >}}
+{{< rules/rules-image-sidebar src="high-player-counts.webp" alt="Example of how to play the game, alternating between team vehicles, on high player counts." >}}
 
 The rules stay the same, except for the following changes.
 
@@ -120,7 +120,7 @@ The best way to keep the game challenging and varied, is by introducing new expa
 
 ### Action Cards
 
-{{< rules/rules-image-sidebar src="action_cards.webp" alt="Example of what Action Cards look like and the two different ways in which you can use them in a game." >}}
+{{< rules/rules-image-sidebar src="action-cards.webp" alt="Example of what Action Cards look like and the two different ways in which you can use them in a game." >}}
 
 These are vehicle cards with a **special action**. It's recommended to include 5--10 random action cards, not the entire deck.
 
@@ -143,7 +143,7 @@ An action card never triggers more than once during a round.
 
 ### GPS Cards
 
-{{< rules/rules-image-sidebar src="gps_cards.webp" alt="Example of what a GPS card looks like, how to read it, and how to check its bonuses/penalties at the end of a round." >}}
+{{< rules/rules-image-sidebar src="gps-cards.webp" alt="Example of what a GPS card looks like, how to read it, and how to check its bonuses/penalties at the end of a round." >}}
 
 At the start of each round, draw a new GPS Card from the deck.
 
@@ -160,7 +160,7 @@ Some cards introduce an effect for the next round. If you failed or succeeded su
 
 ### Time Deck
 
-{{< rules/rules-image-sidebar src="time_cards.webp" alt="Example of what Time Cards look like and how they add time pressure to any game." >}}
+{{< rules/rules-image-sidebar src="time-cards.webp" alt="Example of what Time Cards look like and how they add time pressure to any game." >}}
 
 This expansion adds extra time pressure. This is especially useful if your group tries to drive a little too ... safely.
 

@@ -32,7 +32,7 @@ Then, everyone simultaneously rolls their dice. That is, shuffle every pile and 
 
 Starting from the Liar, in clockwise turns, players must now **guess** what's on the table. This includes _all_ dice, not just their own.
 
-{{< rules/rules-image src="gameplay_dicebreak.webp" alt="Example of how to create dice, roll, and then formulate a guess about what's on the table." >}}
+{{< rules/rules-image src="gameplay-dicebreak.webp" alt="Example of how to create dice, roll, and then formulate a guess about what's on the table." >}}
 
 A guess has two required elements.
 
@@ -52,7 +52,7 @@ For an introductory game with new players, you can leave out this third element 
 
 Crucially, you must always **guess higher** than the previous player. This means your NUMBER---how many cards---must be higher. The other properties can be whatever you need.
 
-{{< rules/rules-image src="gameplay_guess.webp" alt="Example of how to go higher and higher in guesses, or challenge and end the round with someone losing." >}}
+{{< rules/rules-image src="gameplay-guess.webp" alt="Example of how to go higher and higher in guesses, or challenge and end the round with someone losing." >}}
 
 If you don't want to do that, you **challenge** the previous guess and call their bluff.
 * Reveal all the top cards of all the dice. Check if the previous guess was correct: _at least_ their guessed combo must appear on the table.
@@ -69,7 +69,7 @@ Played the base game and ready for more? Or looking to tweak the game to fit you
 
 ### Variant: Straights
 
-{{< rules/rules-image-sidebar src="variant_straights.webp" alt="Example of how to guess on a straight." >}}
+{{< rules/rules-image-sidebar src="variant-straights.webp" alt="Example of how to guess on a straight." >}}
 
 This variant adds another **option for guessing**: straights. A straight is a set of numbers _in numeric order_ (without gaps or skips).
 
@@ -86,7 +86,7 @@ When is a straight higher than another guess?
 
 ### Variant: Vague Guesses
 
-{{< rules/rules-image-sidebar src="variant_vague_guesses.webp" alt="Example of how to do a vague guess, and how to convert between vague and specific." >}}
+{{< rules/rules-image-sidebar src="variant-vague-guesses.webp" alt="Example of how to do a vague guess, and how to convert between vague and specific." >}}
 
 This variants adds another **option for guessing**: vague guesses. Instead of stating the _specific_ color or number, you just say "of the same color" or "of the same number".
 
@@ -122,7 +122,7 @@ To make the game **more predictable**,
 
 ### Wildcards
 
-{{< rules/rules-image-sidebar src="expansion_wildcards.webp" alt="Example of how to use a wildcard." >}}
+{{< rules/rules-image-sidebar src="expansion-wildcards.webp" alt="Example of how to use a wildcard." >}}
 
 This expansion adds a tiny bit of extra material: Wildcards. 
 
@@ -135,7 +135,7 @@ These cards always match the current guess that's being challenged.
 
 ### Power Cards
 
-{{< rules/rules-image-sidebar src="expansion_powercards.webp" alt="Example of how to guess on (or higher than) power cards." >}}
+{{< rules/rules-image-sidebar src="expansion-powercards.webp" alt="Example of how to guess on (or higher than) power cards." >}}
 
 This expansion adds more material: Power Cards. These cards have **no** suit or number.
 

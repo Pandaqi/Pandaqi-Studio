@@ -33,7 +33,7 @@ Play happens in rounds. Each round has three steps: DRAW, PLACE, and REPORT.
 
 ### Draw
 
-{{< rules/rules-image-sidebar src="gameplay_draw.webp" alt="Example the DRAW step of a round: present dominoes and personal mission." >}}
+{{< rules/rules-image-sidebar src="gameplay-draw.webp" alt="Example the DRAW step of a round: present dominoes and personal mission." >}}
 
 Draw 2 times as many dominoes as there are players (from the deck). Place them faceup in a row on the table: the **Domino Market**.
 
@@ -57,12 +57,12 @@ On your turn, **pick 1 domino** (from the market) and **place it**.
 
 Picking and placing a domino is _required_. Only do nothing if you _can't_ use any of the remaining dominoes.
 
-{{< rules/rules-image src="gameplay_claim.webp" alt="Examples of the CLAIM step of a round: valid placements and domino handling per player." >}}
+{{< rules/rules-image src="gameplay-claim.webp" alt="Examples of the CLAIM step of a round: valid placements and domino handling per player." >}}
 
 
 ### Report
 
-{{< rules/rules-image-sidebar src="gameplay_report.webp" alt="Example of the REPORT step of a round: check if missions fulfilled, handle reward/penalty." >}}
+{{< rules/rules-image-sidebar src="gameplay-report.webp" alt="Example of the REPORT step of a round: check if missions fulfilled, handle reward/penalty." >}}
 
 Take turns in the order of the **role numbers**. (Low to high; every role has a unique number.)
 
@@ -87,7 +87,7 @@ A Capital icon is bigger and marked by castle icons on all 4 sides. In the base 
 
 The **score** of every player **is their Role's strength**. For example, if the Brother of Warfare has a map that scores 8, then the current strength of your empire's Military is 8.
 
-{{< rules/rules-image src="scoring_and_pathing.webp" alt="Examples on how to score and check paths on your personal map." >}}
+{{< rules/rules-image src="scoring-and-pathing.webp" alt="Examples on how to score and check paths on your personal map." >}}
 
 Calculating your score has three steps.
 
@@ -151,7 +151,7 @@ Change 2) You're now allowed to grow your Province by connecting different _"pat
 
 ### Goblin Grandma
 
-{{< rules/rules-image-sidebar src="expansion_goblin_grandma.webp" alt="Example of the Corrupter icon and how to use it." >}}
+{{< rules/rules-image-sidebar src="expansion-goblin-grandma.webp" alt="Example of the Corrupter icon and how to use it." >}}
 
 This expansion makes external threats (from Goblins) more immediate and powerful.
 
@@ -179,7 +179,7 @@ This expansion also adds **Events**.
 
 ### Directional Daddy
 
-{{< rules/rules-image-sidebar src="expansion_directional_daddy.webp" alt="Example of directed paths and how to use them." >}}
+{{< rules/rules-image-sidebar src="expansion-directional-daddy.webp" alt="Example of directed paths and how to use them." >}}
 
 This expansion adds paths with arrows (sometimes). 
 
@@ -193,7 +193,7 @@ If a path has no arrows, it is always fine---it is considered "both directions".
 
 ### Machine Mama
 
-{{< rules/rules-image-sidebar src="expansion_machine_mama.webp" alt="Example of what it means to be connected on the Shared Map." >}}
+{{< rules/rules-image-sidebar src="expansion-machine-mama.webp" alt="Example of what it means to be connected on the Shared Map." >}}
 
 This expansion is about connecting _players_ and using the Personal Maps to feed into a bigger engine (or "machine").
 

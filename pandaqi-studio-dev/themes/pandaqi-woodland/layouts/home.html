@@ -1,0 +1,137 @@
+{{ define "main" }}
+
+{{- $T := partial "func/i18n.html" . -}}
+{{- $latest_proj := (index (where .Site.Pages "Type" "project") 0) -}}
+{{- /* Candidates for the two spotlights. The latest project is skipped: it already has
+       its own block right below, and the two picks exclude each other as well (see theme.ts). */ -}}
+{{- $spotlight_pool := partial "func/get-spotlight-pool.html" (dict "context" . "exclude" $latest_proj.RelPermalink) -}}
+
+<section class="pq-hero">
+	<div class="pq-wrap pq-hero__inner">
+		<div class="pq-hero__intro">
+			<p class="pq-hero__eyebrow">
+				{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" ".3s") }}
+				{{ partial "woodland/decor-image.html" (dict "name" "sprig-right" "w" 96 "class" "pq-hero__eyebrow-sprig") }}
+				<span data-pq-t="hero_eyebrow">{{ $T.hero_eyebrow }}</span>
+				{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "2.4s") }}
+			</p>
+
+			<h1 class="pq-hero__title">
+				Pandaqi Games
+				{{ partial "woodland/emphasis.html" (dict "class" "pq-hero__emphasis") }}
+				{{ partial "woodland/spark.html" (dict "class" "pq-spark--lg" "delay" "1.2s") }}
+			</h1>
+
+			<p class="pq-hero__lead" data-pq-t="hero_lead">{{ $T.hero_lead }}</p>
+
+			<div class="pq-hero__actions">
+				{{- with index site.Taxonomies.categories "board-game" }}
+				<a class="button pq-btn-primary" href="{{ "/categories/board-game/" | relLangURL }}">
+					{{ partial "woodland/icon.html" (dict "name" "i-download" "class" "pq-ico") }}<span data-pq-t="browse_board_games">{{ $T.browse_board_games }}</span>
+				</a>
+				{{- end }}
+				{{- with index site.Taxonomies.categories "video-game" }}
+				<a class="button pq-btn-honey" href="{{ "/categories/video-game/" | relLangURL }}">
+					{{ partial "woodland/icon.html" (dict "name" "i-controller" "class" "pq-ico") }}<span data-pq-t="browse_video_games">{{ $T.browse_video_games }}</span>
+				</a>
+				{{- end }}
+				<button class="button pq-btn-quiet" data-pq-random>
+					{{ partial "woodland/icon.html" (dict "name" "i-die") }}<span data-pq-t="random_project">{{ $T.random_project }}</span>
+				</button>
+			</div>
+
+			<p class="pq-hero__links">
+				<span data-pq-t="hero_links_before">{{ $T.hero_links_before }}</span><a href="{{ $latest_proj.RelPermalink }}" data-pq-t="hero_links_latest">{{ $T.hero_links_latest }}</a><span data-pq-t="hero_links_middle">{{ $T.hero_links_middle }}</span><a href="https://thewaywardmelody.com/gamiverses/" data-pq-t="hero_links_store">{{ $T.hero_links_store }}</a><span data-pq-t="hero_links_middle2">{{ $T.hero_links_middle2 }}</span><a href="https://tiamopastoor.com/info/about/" data-pq-t="hero_links_about">{{ $T.hero_links_about }}</a><span data-pq-t="hero_links_after">{{ $T.hero_links_after }}</span>
+			</p>
+		</div>
+
+		{{- /* Two painted heroes, both cut from the reference sheets. Choose with
+		       params.woodland.hero: "clearing" (the light sheet, default) or
+		       "hillside" (the dark sheet). */ -}}
+		{{- $hero := "clearing" -}}
+		{{- with site.Params.woodland -}}{{- with .hero -}}{{- $hero = . -}}{{- end -}}{{- end -}}
+		{{- $art := dict
+			"src" "/theme/woodland/art/hero-clearing.jpg"
+			"w" 1600 "h" 459
+			"alt" "A painted woodland clearing with meeples, a die and a board game laid out on a stump." -}}
+		{{- if eq $hero "hillside" -}}
+			{{- $art = dict
+				"src" "/theme/woodland/art/hero-hillside.jpg"
+				"w" 840 "h" 552
+				"alt" "A painted hillside in layers of green, with round trees and a warm sky." -}}
+		{{- end -}}
+		<figure class="pq-hero__art{{ if eq $hero "hillside" }} pq-hero__art--tall{{ end }}">
+			<img src="{{ $art.src }}" alt="{{ $art.alt }}" width="{{ $art.w }}" height="{{ $art.h }}" fetchpriority="high" decoding="async">
+			<span class="pq-hero__props" aria-hidden="true">
+				{{ partial "woodland/decor-image.html" (dict "name" "meeple-purple" "w" 120 "class" "pq-hero__prop pq-hero__prop--meeple") }}
+				{{ partial "woodland/decor-image.html" (dict "name" "mushroom" "w" 120 "class" "pq-hero__prop pq-hero__prop--mushroom") }}
+			</span>
+			{{ partial "woodland/spark.html" (dict "class" "pq-spark--lg pq-hero__art-spark" "delay" "3.1s") }}
+		</figure>
+	</div>
+</section>
+
+<div class="pq-wrap">
+	{{- with $spotlight_pool }}
+		{{ partial "woodland/spotlight.html" (dict
+			"kind" "weekly"
+			"pool" .
+			"title" $T.game_of_the_week
+			"title_key" "game_of_the_week"
+			"kicker" $T.this_week
+			"kicker_key" "this_week"
+			"cta" $T.play_week_game
+			"cta_key" "play_week_game"
+			"note" $T.note_week
+			"note_key" "note_week"
+			"icon" "i-sparkle") }}
+	{{- end }}
+
+	{{- with $spotlight_pool }}
+		{{ partial "woodland/spotlight.html" (dict
+			"kind" "popular"
+			"pool" .
+			"title" $T.most_played
+			"title_key" "most_played"
+			"kicker" $T.right_now
+			"kicker_key" "right_now"
+			"cta" $T.see_what_playing
+			"cta_key" "see_what_playing"
+			"note" $T.note_hours
+			"note_key" "note_hours"
+			"icon" "i-users") }}
+	{{- end }}
+
+	<section class="pq-section" aria-labelledby="pq-latest-title">
+		<div class="pq-section__head">
+			{{ partial "woodland/heading-leaf.html" (dict "level" 2 "class" "pq-section__sprig") }}
+			<h2 class="pq-section__title" id="pq-latest-title"><span data-pq-t="latest_project">{{ $T.latest_project }}</span>{{ partial "woodland/spark.html" (dict "class" "pq-spark--sm" "delay" "1.4s") }}</h2>
+		</div>
+		{{ partial "woodland/card.html" (dict "page" $latest_proj "variant" "feature" "level" 3) }}
+	</section>
+</div>
+
+{{- with $spotlight_pool }}
+<script type="application/json" data-pq-spotlight-data>{{ . | jsonify | safeJS }}</script>
+{{- end }}
+
+<div class="pq-wrap pq-divider" aria-hidden="true">
+	<svg class="pq-divider__line" viewBox="0 0 600 24" preserveAspectRatio="none" focusable="false">
+		<path d="M3 12 Q75 3 150 12 T300 12 T450 12 T597 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+	</svg>
+	{{ partial "woodland/decor-image.html" (dict "name" "tiny-sprig" "w" 120 "class" "pq-divider__sprig") }}
+</div>
+
+{{ partial "navigation/games-list.html" (dict "context" . "heading" $T.explore_games "heading_key" "explore_games" "heading_link" "/search/" "heading_link_label" $T.all_games "heading_link_label_key" "all_games" "toolbar" true) }}
+
+{{/* The homepage's own Markdown: what this studio is, how to start, and the questions new visitors
+     actually ask. Written as content (content/_index.md) so it stays editable without touching the theme. */}}
+{{- with .Content }}
+<div class="pq-wrap">
+	<section class="pq-section pq-start">
+		<div class="pq-prose pq-start__prose">{{ . }}</div>
+	</section>
+</div>
+{{- end }}
+
+{{ end }}

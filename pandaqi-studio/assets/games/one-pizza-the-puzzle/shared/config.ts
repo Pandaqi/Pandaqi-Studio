@@ -151,7 +151,7 @@ export const CONFIG =
             // the icons for any special buildings or elements on the map
             general_icons:
             {
-                path: "general_icons.webp",
+                path: "general-icons.webp",
                 frames: new Vector2(6,1)
             },
 
@@ -165,7 +165,7 @@ export const CONFIG =
             // traffic signs (from the Expansion)
             traffic_signs:
             {
-                path: "traffic_signs.webp",
+                path: "traffic-signs.webp",
                 frames: new Vector2(8,1)
             },
 
@@ -179,14 +179,14 @@ export const CONFIG =
             // special building icons (used when Preposterous Places is enabled)
             special_buildings:
             {
-                path: "special_buildings.webp",
+                path: "special-buildings.webp",
                 frames: new Vector2(6,1)
             },
 
             // a hint to remind players about picking unique shapes for each courier
             unique_shapes_hint:
             {
-                path: "unique_shapes_hint.webp"
+                path: "unique-shapes-hint.webp"
             }
         }
     }

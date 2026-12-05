@@ -34,12 +34,12 @@ In case of a **tie**, one battler must discard a card and the other wins the Zoo
 
 That's it, have fun!
 
-{{< rules/rules-image src="gameplay_play.webp" alt="Example of how to play a general turn: pick a battle, roll, resolve winner." >}}
+{{< rules/rules-image src="gameplay-play.webp" alt="Example of how to play a general turn: pick a battle, roll, resolve winner." >}}
 
 
 ## Zoo Cards
 
-{{< rules/rules-image-sidebar src="zoo_cards.webp" alt="The different parts of a Zoo Card and how to use its cycle to find the best animal in a battle." >}}
+{{< rules/rules-image-sidebar src="zoo-cards.webp" alt="The different parts of a Zoo Card and how to use its cycle to find the best animal in a battle." >}}
 
 A Zoo Card states how **valuable** animals are this turn. It also shows a **number**: how many points it's worth.
 
@@ -82,7 +82,7 @@ To make the game **longer** (and your die more changeable), use the following va
 
 ### Busy Zoo
 
-{{< rules/rules-image-sidebar src="expansion_busy_zoo.webp" alt="Example of a battle between many different players (in a Busy Zoo)" >}}
+{{< rules/rules-image-sidebar src="expansion-busy-zoo.webp" alt="Example of a battle between many different players (in a Busy Zoo)" >}}
 
 This expansion adds new material: Zoo Cards with special requirements (on top of the usual cycle).
 

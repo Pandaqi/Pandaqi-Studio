@@ -36,7 +36,7 @@ The effect of your previous roll is simply completely forgotten, because you did
 
 If you run out of cards, you must stop rolling (and use your final result).
 
-{{< rules/rules-image src="gameplay_roll.webp" alt="How to (re)roll your die until you stop and have your final attack strength." >}}
+{{< rules/rules-image src="gameplay-roll.webp" alt="How to (re)roll your die until you stop and have your final attack strength." >}}
 
 Now **attack**! Your **final value** (from your final roll + effect applied) determines the damage you do.
 
@@ -48,7 +48,7 @@ Finally, add the card you "rolled" to the left or right of your row.
 
 Next player's turn!
 
-{{< rules/rules-image src="gameplay_attack.webp" alt="How to attack another player with your die result of this round." >}}
+{{< rules/rules-image src="gameplay-attack.webp" alt="How to attack another player with your die result of this round." >}}
 
 
 ## Upgrades
@@ -80,7 +80,7 @@ For a **slightly different** game,
 
 ### Expansion: Superpowers
 
-{{< rules/rules-image-sidebar src="expansion_superpowers.webp" alt="Example of using the new types of powers in action." >}}
+{{< rules/rules-image-sidebar src="expansion-superpowers.webp" alt="Example of using the new types of powers in action." >}}
 
 This expansion adds more types of powers on cards.
 

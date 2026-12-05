@@ -3,7 +3,7 @@ type: "project"
 
 title: "Amerigo's Dakenpad"
 blurb: "Guide Amerigo across the rooftops together and deliver the right presents before Sinterklaas evening is over!"
-gamebuddy: "/game-buddy/template/naivigation/"
+gamebuddy: "https://buddy.pandaqi.com/template/naivigation/"
 
 weightProject: 10
 

@@ -74,13 +74,13 @@ Whenever you take damage, you can also do it in another way (instead of lowering
 
 If there are fewer replaceable tiles left (than 5), just replace as much as possible. If _none_ are left, you can't take this option anymore.
 
-{{< rules/rules-image src="gameplay_moving_visiting.webp" alt="How to visit shops, drive safely (or not), or change the map over time." >}}
+{{< rules/rules-image src="gameplay-moving-visiting.webp" alt="How to visit shops, drive safely (or not), or change the map over time." >}}
 
 
 
 ## Vehicle Cards
 
-{{< rules/rules-image src="vehicle_cards.webp" alt="Examples of how to use the default Vehicle Cards and Map Tiles in the base game." >}}
+{{< rules/rules-image src="vehicle-cards.webp" alt="Examples of how to use the default Vehicle Cards and Map Tiles in the base game." >}}
 
 The following vehicle cards are available.
 
@@ -114,7 +114,7 @@ During **gameplay**,
 
 By default, **going off-road** breaks traffic laws, of course!
 
-{{< rules/rules-image src="expansion_traffic_police.webp" alt="Examples of how the police moves, and how the new cards/tiles influence this." >}}
+{{< rules/rules-image src="expansion-traffic-police.webp" alt="Examples of how the police moves, and how the new cards/tiles influence this." >}}
 
 It also modifies existing map tiles to allow "breaking the law".
 
@@ -138,7 +138,7 @@ There are two ways to refuel.
 * Play the **Refuel** vehicle card. Gain as many Fuel cards as your current Gear.
 * Visit the **Tank Station**. This completely fills up your fuel tank.
 
-{{< rules/rules-image src="expansion_fuel_fear.webp" alt="Examples of how fuel is drained, what that means, and how to refuel." >}}
+{{< rules/rules-image src="expansion-fuel-fear.webp" alt="Examples of how fuel is drained, what that means, and how to refuel." >}}
 
 For an even bigger challenge (_optional_), deplete Fuel _every time_ a Drive card is played instead. This replaces draining Fuel at the end of the round.
 
@@ -180,6 +180,6 @@ For example, the first shop you visit is a 3-shop. Then you must first visit _al
 
 Visiting a shop out of order will **instantly lose** you the game. (For a more friendly version, simply incur **1 damage** for this.)
 
-{{< rules/rules-image src="expansion_terrain_tripplanning.webp" alt="Examples of how to visit shops in order, as well as the different road types." >}}
+{{< rules/rules-image src="expansion-terrain-tripplanning.webp" alt="Examples of how to visit shops in order, as well as the different road types." >}}
 
 

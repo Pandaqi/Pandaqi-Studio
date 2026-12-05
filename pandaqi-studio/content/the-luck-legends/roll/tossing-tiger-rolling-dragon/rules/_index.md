@@ -25,7 +25,7 @@ From start player, take clockwise turns. On your turn you always **wage war** ag
 
 Once those piles are created, place them in pairs (one against one) on the table, in two rows. Every single pair is called a "battle"; the entire turn is called a "war".
 
-{{< rules/rules-image src="gameplay_prepare.webp" alt="Example of how to prepare for war; say a number, break your deck into that many piles, shuffle." >}}
+{{< rules/rules-image src="gameplay-prepare.webp" alt="Example of how to prepare for war; say a number, break your deck into that many piles, shuffle." >}}
 
 For every pair, from left to right (for the attacker), 
 
@@ -37,7 +37,7 @@ For every pair, from left to right (for the attacker),
   * If both are _strong_ against each other, both players win.
   * Otherwise, nobody wins.
 
-{{< rules/rules-image src="gameplay_battle.webp" alt="Example of how find out the result of an entire war, by executing individual battles from left to right." >}}
+{{< rules/rules-image src="gameplay-battle.webp" alt="Example of how find out the result of an entire war, by executing individual battles from left to right." >}}
 
 This continues until all battles have been fought. Then, both players get their spoils of war.
 
@@ -131,7 +131,7 @@ The only new material you need is a small set of **communication cards**.
 
 ### Expansion: Dawndojo
 
-{{< rules/rules-image-sidebar src="expansion_dawndojo.webp" alt="Example of how to read a Rooster card." >}}
+{{< rules/rules-image-sidebar src="expansion-dawndojo.webp" alt="Example of how to read a Rooster card." >}}
 
 This expansion adds Rooster Cards.
 

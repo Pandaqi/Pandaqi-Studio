@@ -22,7 +22,7 @@ playtime: 20
 playercount: [1,2,3,4,5,6,7,8]
 ages: everyone
 devlog: "/blog/boardgames/timely-transports/devlog-timely-transports/"
-media: [assets/timelytransports_tutorial_1, assets/timelytransports_tutorial_2, assets/screenshots/timely-transports-page-001]
+media: [assets/timelytransports-tutorial-1, assets/timelytransports-tutorial-2, assets/screenshots/timely-transports-page-001]
 
 ---
 

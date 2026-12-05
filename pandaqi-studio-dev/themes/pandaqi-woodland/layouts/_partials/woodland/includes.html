@@ -1,0 +1,62 @@
+{{/* "What's included?"—assembled only from things this project really has,
+     using the same front matter and the same visibility switches that drive the
+     action buttons, so nothing is promised that does not exist.
+
+     Each item carries the translation key it was built from, so the list can
+     follow a language switch without a reload. */}}
+{{- $page := . -}}
+{{- $T := partial "func/i18n.html" $page -}}
+{{- $items := slice -}}
+
+{{- with $page.Params.driveLink -}}
+	{{- $items = $items | append (dict "text" $T.includes_drive "key" "includes_drive" "vars" "") -}}
+{{- end -}}
+
+{{- $game_page := $page.GetPage "./game/" -}}
+{{- if and (and $game_page $page.Site.Params.enableGameJS) (not $page.Params.hideGame) -}}
+	{{- $items = $items | append (dict "text" $T.includes_game "key" "includes_game" "vars" "") -}}
+{{- end -}}
+
+{{- $board_page := $page.GetPage "./board/" -}}
+{{- if and (and $board_page $page.Site.Params.enableBoardJS) (not $page.Params.hideBoard) -}}
+	{{- $items = $items | append (dict "text" $T.includes_board "key" "includes_board" "vars" "") -}}
+{{- end -}}
+
+{{- $rules_page := $page.GetPage "./rules/" -}}
+{{- if and (and $rules_page $page.Site.Params.enableRulesJS) (not $page.Params.hideRules) -}}
+	{{- $items = $items | append (dict "text" $T.includes_rules "key" "includes_rules" "vars" "") -}}
+{{- end -}}
+
+{{- with $page.Params.externalLinks -}}
+	{{- $stores := slice -}}
+	{{- range . -}}
+		{{- $name := or .store .label "a store" -}}
+		{{- if not (in $stores $name) -}}{{- $stores = $stores | append $name -}}{{- end -}}
+	{{- end -}}
+	{{- with $stores -}}
+		{{- $names := delimit . ", " -}}
+		{{- $items = $items | append (dict
+			"text" (replace $T.includes_stores "{stores}" $names)
+			"key" "includes_stores"
+			"vars" (printf `{"stores":"%s"}` $names)) -}}
+	{{- end -}}
+{{- end -}}
+
+{{- with $page.Params.media -}}
+	{{- $items = $items | append (dict "text" $T.includes_media "key" "includes_media" "vars" "") -}}
+{{- end -}}
+
+{{- if gt (len $items) 0 -}}
+<section class="pq-includes">
+	<h2 class="pq-includes__title">
+		{{ partial "woodland/icon.html" (dict "name" "i-check-circle") }}
+		<span data-pq-t="whats_included">{{ $T.whats_included }}</span>
+	</h2>
+	<ul class="pq-includes__list">
+		{{- range $items -}}
+			{{- $item := . -}}
+			<li>{{ partial "woodland/icon.html" (dict "name" "i-check") }}<span{{ with $item.key }} data-pq-t="{{ . }}"{{ with $item.vars }} data-pq-vars='{{ . }}'{{ end }}{{ end }}>{{ $item.text }}</span></li>
+		{{- end -}}
+	</ul>
+</section>
+{{- end -}}

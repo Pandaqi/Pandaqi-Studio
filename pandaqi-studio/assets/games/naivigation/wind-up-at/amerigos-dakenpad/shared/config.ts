@@ -83,20 +83,20 @@ export const CONFIG =
 
             card_templates:
             {
-                path: "card_templates.webp",
+                path: "card-templates.webp",
                 frames: new Vector2(7,1)
             },
 
             gladde_daken:
             {
-                path: "gladde_daken.webp",
+                path: "gladde-daken.webp",
                 frames: new Vector2(4,2),
                 loadIf: ["sets.gladdeDaken"]
             },
 
             paarden_sprongen:
             {
-                path: "paarden_sprongen.webp",
+                path: "paarden-sprongen.webp",
                 frames: new Vector2(4,2),
                 loadIf: ["sets.paardenSprongen"]
             },

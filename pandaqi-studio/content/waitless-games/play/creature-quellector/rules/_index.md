@@ -34,7 +34,7 @@ Your opponent can do so too, _after_ you've chosen what to do.
 
 ## Squads
 
-{{< rules/rules-image-sidebar src="card_anatomy.webp" alt="What different card parts mean." class="float-right" >}}
+{{< rules/rules-image-sidebar src="card-anatomy.webp" alt="What different card parts mean." class="float-right" >}}
 
 Creatures always belong to one **element** (their "main type"; the large icon in the center and corners). The rest of the card has a mix of _powers_: **types** and **actions**.
 
@@ -44,7 +44,7 @@ Determine your squad's strength with three simple steps.
 2. Every **type** is worth +1 point for you.
 3. However, types that match an **element** played by the opponent are worth **nothing** for you. (They are "Countered".)
 
-{{< rules/rules-image src="battle_resolution.webp" alt="An example of how to resolve a battle (actions, counters, sum what's left)." >}}
+{{< rules/rules-image src="battle-resolution.webp" alt="An example of how to resolve a battle (actions, counters, sum what's left)." >}}
 
 The player with the highest score wins. If tied, defender wins.
 

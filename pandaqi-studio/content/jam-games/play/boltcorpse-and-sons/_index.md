@@ -33,7 +33,7 @@ input: ["controller", "keyboard", "touch"]
 devlog: "/blog/videogames/game-jams/boltcorpse-and-sons/"
 sourcecode: "https://github.com/Pandaqi/boltcorpse-and-sons/"
 
-media: [assets/boltcorpse_screenshot_1, assets/boltcorpse_screenshot_2, assets/boltcorpse_screenshot_3, assets/boltcorpse_screenshot_4, assets/boltcorpse_screenshot_5, assets/boltcorpse_screenshot_6]
+media: [assets/boltcorpse-screenshot-1, assets/boltcorpse-screenshot-2, assets/boltcorpse-screenshot-3, assets/boltcorpse-screenshot-4, assets/boltcorpse-screenshot-5, assets/boltcorpse-screenshot-6]
 
 ---
 

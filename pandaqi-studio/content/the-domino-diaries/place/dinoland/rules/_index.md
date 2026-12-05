@@ -47,7 +47,7 @@ Then take the action of each dinosaur on the tile (if it has one).
 For your first/base game, just ignore any eggs you see.
 {{% /rules/rules-remark %}}
 
-{{< rules/rules-image src="gameplay_play.webp" alt="Example of how to play a single turn." >}}
+{{< rules/rules-image src="gameplay-play.webp" alt="Example of how to play a single turn." >}}
 
 
 ## Scoring
@@ -73,7 +73,7 @@ When the Asteroid Deck runs out, the asteroid crashes into your map.
 * (The map **doesn't wrap** like the crosshairs, which makes checking the impact far simpler.)
 * If a square is destroyed, its entire **Area** (see [scoring](#scoring)) must be ignored when scoring.
 
-{{< rules/rules-image src="gameplay_impact.webp" alt="Example of how to calculate the impact of the asteroid (disabling tiles for score) at the end." >}}
+{{< rules/rules-image src="gameplay-impact.webp" alt="Example of how to calculate the impact of the asteroid (disabling tiles for score) at the end." >}}
 
 
 ## Upgrades
@@ -111,7 +111,7 @@ When the **Egg Hatcher** Asteroid is revealed,
 * For each one, its owner must now hatch the egg. (Do so in clockwise order, starting from the current active player.)
 * This means they place a domino from their hand _on top_ of the egg, which must show a dinosaur in the spot where the egg previously was. (It is _optional_ to take the corresponding dinosaur action.)
 
-{{< rules/rules-image src="gameplay_egghatch.webp" alt="Example of how to execute the Egghatch rule (when that icon appears on an Asteroid Tile)." >}}
+{{< rules/rules-image src="gameplay-egghatch.webp" alt="Example of how to execute the Egghatch rule (when that icon appears on an Asteroid Tile)." >}}
 
 If it's _possible_, you _must hatch_. Otherwise, nothing happens.
 

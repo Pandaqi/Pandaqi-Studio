@@ -46,7 +46,7 @@ export const CONFIG =
 
             tile_types:
             {
-                path: "tile_types.webp",
+                path: "tile-types.webp",
                 frames: new Vector2(8,2)
             },
 
