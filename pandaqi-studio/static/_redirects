@@ -1,0 +1,19 @@
+# Pandaqi Tutorials, Pandaqi Blog and Pandaqi Game Buddy are their own Pages projects on their own
+# subdomains. Every old path redirects there permanently, so links, bookmarks and search results
+# keep working.
+#
+# Hugo copies this file from `static/` to the publish root and Pages reads it before serving an
+# asset; this site has no `functions/` and no `_worker.js`, so nothing intercepts these paths.
+# A splat matches only what follows the slash, so the bare and trailing-slash forms get their own
+# rules, and the order matters: the first matching line wins.
+/tutorials            https://tutorials.pandaqi.com/  301
+/tutorials/           https://tutorials.pandaqi.com/  301
+/tutorials/*          https://tutorials.pandaqi.com/:splat  301
+
+/blog                 https://blog.pandaqi.com/  301
+/blog/                https://blog.pandaqi.com/  301
+/blog/*               https://blog.pandaqi.com/:splat  301
+
+/game-buddy           https://buddy.pandaqi.com/  301
+/game-buddy/          https://buddy.pandaqi.com/  301
+/game-buddy/*         https://buddy.pandaqi.com/:splat  301

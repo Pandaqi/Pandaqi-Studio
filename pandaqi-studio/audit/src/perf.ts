@@ -1,6 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { writeSegment } from "./build";
+import { HUGO_CONFIGS, writeSegment } from "./build";
 import { acquireLock, waitForMemory } from "./lib/govern";
 
 const auditDir = resolve(import.meta.dir, "..");
@@ -95,7 +95,7 @@ const run = async () =>
         "hugo", "server",
         "--port", String(PORT),
         "--disableKinds", "taxonomy,term,rss,sitemap",
-        "--config", "config.toml,audit/lean.toml,audit/segment.toml",
+        "--config", [...HUGO_CONFIGS, "audit/segment.toml"].join(","),
         "--renderSegments", "one",
         "-d", perfSite,
         "--logLevel", "warn",
@@ -165,7 +165,7 @@ const run = async () =>
         const build = Bun.spawn([
             "hugo", "-d", join(outDir, "perf-full"),
             "--disableKinds", "taxonomy,term,rss,sitemap",
-            "--config", "config.toml,audit/lean.toml",
+            "--config", HUGO_CONFIGS.join(","),
             "--logLevel", "warn",
         ], { cwd: studioDir, env: hugoEnv(), stdout: "pipe", stderr: "pipe" });
         const [stdout, stderr] = await Promise.all([

@@ -27,7 +27,7 @@
 				{{- if .Params.gamebuddy -}}{{- $buddy = add $buddy 1 -}}{{- end -}}
 			{{- end -}}
 			{{- if gt $buddy 0 }}
-		<p class="pq-pagehead__lead"><span data-pq-t="buddy_note_before">{{ $T.buddy_note_before }}</span><strong>{{ $buddy }}</strong><span data-pq-t="buddy_note_middle">{{ $T.buddy_note_middle }}</span><a href="{{ "/game-buddy/" | relURL }}" data-pq-t="buddy_note_link">{{ $T.buddy_note_link }}</a><span data-pq-t="buddy_note_after">{{ $T.buddy_note_after }}</span></p>
+		<p class="pq-pagehead__lead"><span data-pq-t="buddy_note_before">{{ $T.buddy_note_before }}</span><strong>{{ $buddy }}</strong><span data-pq-t="buddy_note_middle">{{ $T.buddy_note_middle }}</span><a href="https://buddy.pandaqi.com/" data-pq-t="buddy_note_link">{{ $T.buddy_note_link }}</a><span data-pq-t="buddy_note_after">{{ $T.buddy_note_after }}</span></p>
 			{{- end -}}
 		{{- end -}}
 	</div>

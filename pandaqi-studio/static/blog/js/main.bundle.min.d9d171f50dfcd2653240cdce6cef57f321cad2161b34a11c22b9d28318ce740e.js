@@ -1,1 +1,0 @@
-(()=>{var e=()=>{const e=document.getElementById("toc-toggle"),t=document.getElementById("table-of-contents");if(!e||!t)return;const n=n=>{t.hidden=!n,e.setAttribute("aria-expanded",String(n)),e.textContent=n?"Hide":"Show"};n(!1),e.hidden=!1,e.addEventListener("click",()=>{n(t.hidden)})};e()})()

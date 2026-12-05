@@ -85,11 +85,16 @@ export const writeSegment = (studioDir:string, project:string, extra:string[] = 
     return path;
 }
 
+// The one Hugo config every build path passes. There is no lean config any more: the three
+// sub-sites are separate Pages projects with their own repositories, so this site's static tree is
+// small enough to build as it is. perf.ts and the full audit build read this, so a fourth build
+// path cannot quietly pick a different config list.
+export const HUGO_CONFIGS = ["config.toml"];
+
 const hugoArgs = (dest:string, project?:string) : string[] =>
 {
     const args = ["-d", dest, "--disableKinds", "taxonomy,term,rss,sitemap", "--logLevel", "warn"];
-    // lean.toml leaves out static/blog + static/tutorials (separate subdomains, 98 % of the static tree)
-    const configs = ["config.toml", "audit/lean.toml"];
+    const configs = [...HUGO_CONFIGS];
     if(project) { configs.push("audit/segment.toml"); args.push("--renderSegments", "one"); }
     args.push("--config", configs.join(","));
     return args;

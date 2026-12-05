@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://pandaqi.com/tutorials/sitemap.xml

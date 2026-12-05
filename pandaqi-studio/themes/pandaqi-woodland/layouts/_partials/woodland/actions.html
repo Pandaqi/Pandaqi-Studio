@@ -98,7 +98,8 @@
 		"note_key" "note_rulebook") -}}
 {{- end -}}
 
-{{- /* Game Buddy is hosted on this same site (/game-buddy/), so the link in the front matter is a path. */ -}}
+{{- /* Game Buddy is its own site now; the front matter still stores the old `/game-buddy/…`
+       path, and pandaqi.com's _redirects sends it on to buddy.pandaqi.com. */ -}}
 {{- with $page.Params.gamebuddy -}}
 	{{- $actions = $actions | append (dict
 		"href" .
