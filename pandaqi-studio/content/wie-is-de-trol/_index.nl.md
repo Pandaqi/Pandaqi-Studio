@@ -82,6 +82,6 @@ Pas als je bij de eerste executie komt (iemand is afgevallen), leg je de gevolge
 
 ## Wie heeft dit spel gemaakt?
 
-Nou ja, ik dus. **Pandaqi**. Ook wel **Tiamo Pastoor** in het echt, een freelance kunstenaar. Check de rest van [deze spellenwebsite](https://pandaqi.com). Of mijn [portfolio](https://rodepanda.com/nl) voor mijn andere werk.
+Nou ja, ik dus. **Pandaqi**. Ook wel **Tiamo Pastoor** in het echt, een freelance kunstenaar. Check de rest van [deze spellenwebsite](https://pandaqi.com). Of mijn [(educatieve) webshop](https://thewaywardmelody.com/nl/) voor mijn andere werk.
 
 Ik was zeer ontevreden met het "officiële" WIDM bordspel en besloot zelf iets te maken dat het programma veel beter nabootst. Het heeft anderhalf jaar en meerdere versies gekost, maar het eindresultaat mag er zijn!

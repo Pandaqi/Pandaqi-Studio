@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.Language.LanguageCode | default "en" }}">
+<html lang="{{ site.Language.Locale | default "en" }}">
     {{ block "head" . }}{{- partial "head.html" . -}}{{ end }}
 
     {{ $class := printf "page-type-%s" .Type }}

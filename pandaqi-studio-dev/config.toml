@@ -1,7 +1,7 @@
 baseURL         = "http://localhost:1313/"
 theme           = "pandaqi-woodland"
 title           = "Pandaqi Games | Dev"
-languageCode    = "en-US"
+locale          = "en-US"
 summaryLength   = 18
 SectionPagesMenu = "main"
 enableRobotsTXT = true
@@ -45,6 +45,15 @@ enableRobotsTXT = true
 
 [imaging]
   resampleFilter = "box"
+
+# Quality is set per format since Hugo v0.163.0; the old global imaging.quality is deprecated.
+[imaging.jpeg]
+  quality = 75
+
+[imaging.webp]
+  quality = 75
+
+[imaging.avif]
   quality = 75
 
 [markup]
@@ -96,3 +105,9 @@ enableRobotsTXT = true
   difficulty = 'difficulty'
   ages = 'ages'
   price = 'price'
+
+# text/html content files are denied by default since Hugo v0.162.0 (they are an
+# XSS sink). This site intentionally authors HTML pages, so opt back in while
+# keeping Org content denied.
+[security]
+  allowContent = ['.*', '! ^text/org$']

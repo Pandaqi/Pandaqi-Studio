@@ -83,6 +83,6 @@ Only when you reach the first execution (someone is eliminated) do you explain t
 
 ## Who made this game?
 
-Well, me. **Pandaqi**. Also known as **Tiamo Pastoor** in real life, a freelance artist. Check out the rest of [this games website](https://pandaqi.com). Or my [portfolio](https://rodepanda.com/nl) for my other work.
+Well, me. **Pandaqi**. Also known as **Tiamo Pastoor** in real life, a freelance artist. Check out the rest of [this games website](https://pandaqi.com). Or my [online store](https://thewaywardmelody.com) for my other work.
 
 I was very unhappy with the "official" WIDM board game and decided to make something myself that recreates the show much better. It took a year and a half and several versions, but the end result is something to be proud of!

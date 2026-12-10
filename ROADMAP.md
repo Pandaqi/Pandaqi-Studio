@@ -2,18 +2,26 @@
 
 ## Important
 
-The two frameworks the website is built on are published npm packages, not folders in this repository:
+The two frameworks the website is built on are published npm packages.
 
-* [`@pandaqi/pq-game-material`](https://github.com/Pandaqi/pq-game-material) — generating board game material (cards, boards, tokens) and exporting print-ready PDFs.
-* [`@pandaqi/pq-rulebook`](https://github.com/Pandaqi/pq-rulebook) — turning a page into an interactive rulebook.
+* [`@pandaqi/pq-game-material`](https://github.com/Pandaqi/pq-game-material): generate board game material (cards, boards, tokens) and export print-ready PDFs.
+* [`@pandaqi/pq-rulebook`](https://github.com/Pandaqi/pq-rulebook): turn a page into an interactive rulebook.
 
-They are declared in `pandaqi-studio/package.json` and installed with `bun install`; `config.toml` mounts their published `dist` folders into Hugo's `assets/lib`, so `assets/lib/pq-games` and `assets/lib/pq-rulebook` no longer exist.
+They are declared in `pandaqi-studio/package.json` and installed with `bun install`.
 
+Some notes to keep in mind about this.
+
+* The `config.toml` mounts their published `dist` folders into Hugo's `assets/lib`
+* So `assets/lib/pq-games` and `assets/lib/pq-rulebook` no longer exist, like they used to before.
 * Do _not_ edit library code inside this project: the only copy lives in the library's own repository.
 * Change a library there, run its **Release** workflow (tag + GitHub release + npm publish), then bump the version here and run `bun install`.
-* The library's own unit tests, type checks and benchmarks live with the library too (`audit/` in its repository). This site's `audit/` only checks the site: the static checks, the browser audit, and the renderer benchmarks that drive this site's games.
+* The library's own unit tests, type checks and benchmarks live with the library too (`audit/` in its repository).
 
-Run `bun install` in `pandaqi-studio/` before `hugo`, and before the type check in `pandaqi-studio/audit`. That only works once both packages are on npm: a fresh checkout has no `node_modules` and `package.json` carries the version range alone. Commit the `bun.lock` each library generates, so the release workflow's `bun install --frozen-lockfile` pins the same TypeScript it was built with.
+To make sure this functions,
+
+* Run `bun install` in `pandaqi-studio/` before `hugo`, and before the type check in `pandaqi-studio/audit`. 
+* That only works once both packages are on npm: a fresh checkout has no `node_modules` and `package.json` carries the version range alone. 
+* Commit the `bun.lock` each library generates, so the release workflow's `bun install --frozen-lockfile` pins the same TypeScript it was built with.
 
 The `pandaqi-studio-dev` folder is never up-to-date or canonical. It's a loose playground with half-finished projects and it should never be treated as the true source of libraries, coding style, folder structure, or anything else.
 
@@ -26,13 +34,15 @@ The `pandaqi-studio-dev` folder is never up-to-date or canonical. It's a loose p
 ## Other Fixes
 
 
-* Verify if all devlog links are correct. (Game pages can link to their devlog on pandaqi.com/blog/)
 * UPDATE: js.Build page bundles can now be done with importContext (ala https://gohugo.io/functions/js/build/#importcontext). In case I still want to move JS files into the folder _with the game_ instead of `assets`.
 * AT SOME POINT: Should completely remove RendererPixi ("deprecate it") + all its helpers/scaffolding in the system.
 * TUTORIALS:
   * Ask AI to speed up PQ Bamboo + add missing features?
   * Ask AI to create the other widgets I had planned + use the content available to add a quiz to every single tutorial/article?
 * With AI, I can finally make my very ambitious BIG PRINT LEGACY GAMES!
+* Add an extra `press.md` page for **press kits**? Create a layout template that automatically pulls in the relevant images and text + makes them downloadable. (But also allows adding custom stuff of course!) By adding this file to any game, it automatically has a nice press kit for it!
+=> https://impress.games/press-kitty
+
 
 
 ## V1 -> V2 visual review

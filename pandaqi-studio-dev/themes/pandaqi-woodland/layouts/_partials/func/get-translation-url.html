@@ -17,20 +17,20 @@
 
 {{- if not $url -}}
 	{{- if $page.IsHome -}}
-		{{- range site.Sites -}}
-			{{- if eq .Language.Lang $lang -}}{{- $url = .Home.RelPermalink -}}{{- end -}}
+		{{- range hugo.Sites -}}
+			{{- if eq .Language.Name $lang -}}{{- $url = .Home.RelPermalink -}}{{- end -}}
 		{{- end -}}
 	{{- else if in (slice "section" "taxonomy") $page.Kind -}}
 		{{- $target_home := "" -}}
-		{{- range site.Sites -}}
-			{{- if eq .Language.Lang $lang -}}{{- $target_home = .Home.RelPermalink -}}{{- end -}}
+		{{- range hugo.Sites -}}
+			{{- if eq .Language.Name $lang -}}{{- $target_home = .Home.RelPermalink -}}{{- end -}}
 		{{- end -}}
 		{{- $path := strings.TrimPrefix "/" $page.Path -}}
 		{{- $path = strings.TrimSuffix "/" $path -}}
 		{{- $url = printf "%s%s/" $target_home $path -}}
 	{{- else -}}
-		{{- range site.Sites -}}
-			{{- if eq .Language.Lang $lang -}}{{- $url = .Home.RelPermalink -}}{{- end -}}
+		{{- range hugo.Sites -}}
+			{{- if eq .Language.Name $lang -}}{{- $url = .Home.RelPermalink -}}{{- end -}}
 		{{- end -}}
 	{{- end -}}
 {{- end -}}

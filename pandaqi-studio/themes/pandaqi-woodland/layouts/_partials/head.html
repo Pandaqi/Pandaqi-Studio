@@ -23,7 +23,7 @@
     {{/* The dictionary for the language this page is rendered in. theme.ts uses
          it for the few strings it creates at runtime (search facets, dates,
          the lightbox), in the same language the server already painted. */}}
-    {{ $dict := index site.Data.i18n $ui_lang | default site.Data.i18n.en }}
+    {{ $dict := index hugo.Data.i18n $ui_lang | default hugo.Data.i18n.en }}
     <script type="application/json" id="pq-i18n">{{ $dict | jsonify | safeJS }}</script>
 
     {{/* The canvas, before the stylesheet arrives: without this the first paint of a cold load is
@@ -165,5 +165,10 @@
 
     <!-- Favicon (use default one on regular pages, unique one for game pages) -->
     {{ $favicon := partial "func/get-favicon.html" . }}
-    <link rel="icon"  type="image/webp" href="{{ $favicon }}">
+    {{ if eq .Type "project" }}
+    <link rel="icon" type="image/webp" href="{{ $favicon }}">
+    {{ else }}
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ "pwa-icons/favicon-192.png" | relURL }}">
+    {{ end }}
+    <link rel="apple-touch-icon" href="{{ "pwa-icons/apple-touch-icon.png" | relURL }}">
 </head>

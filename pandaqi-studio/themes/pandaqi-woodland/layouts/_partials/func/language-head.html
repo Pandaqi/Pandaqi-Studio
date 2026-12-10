@@ -11,9 +11,9 @@
 {{- if .IsHome }}
 	{{- $known := slice -}}
 	{{- range .AllTranslations -}}{{- $known = $known | append .Lang -}}{{- end -}}
-	{{- range site.Sites -}}
-		{{- if not (in $known .Language.Lang) }}
-	<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Home.Permalink }}" data-pq-lang-href="{{ .Home.RelPermalink }}">
+	{{- range hugo.Sites -}}
+		{{- if not (in $known .Language.Name) }}
+	<link rel="alternate" hreflang="{{ .Language.Name }}" href="{{ .Home.Permalink }}" data-pq-lang-href="{{ .Home.RelPermalink }}">
 		{{- end -}}
 	{{- end -}}
 {{- end }}

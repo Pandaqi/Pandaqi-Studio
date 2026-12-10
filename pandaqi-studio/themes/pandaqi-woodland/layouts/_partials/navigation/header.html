@@ -46,10 +46,10 @@
 			</a>
 
 			{{/* The picker always shows the language currently in use. Its menu is
-			     built from site.Sites, so adding a language to config.toml adds it here
+			     built from hugo.Sites, so adding a language to config.toml adds it here
 			     without touching this template. */}}
-			{{- $current_lang := site.Language.Lang -}}
-			{{- $current_name := or site.Language.LanguageName (upper site.Language.Lang) -}}
+			{{- $current_lang := site.Language.Name -}}
+			{{- $current_name := or site.Language.Label (upper site.Language.Name) -}}
 			<details class="pq-lang-picker" data-pq-lang-picker>
 				<summary class="pq-lang-picker__button">
 					<span class="sr-only">{{ $T.switch_language }}:</span>
@@ -58,12 +58,12 @@
 					{{ partial "woodland/icon.html" (dict "name" "i-chevron-down" "class" "pq-ico pq-lang-picker__chevron") }}
 				</summary>
 				<ul class="pq-lang-picker__menu">
-					{{- range site.Sites -}}
+					{{- range hugo.Sites -}}
 						{{- $lang := .Language -}}
-						{{- $name := or $lang.LanguageName (upper $lang.Lang) -}}
-						{{- if eq $lang.Lang $current_lang -}}
+						{{- $name := or $lang.Label (upper $lang.Name) -}}
+						{{- if eq $lang.Name $current_lang -}}
 							<li>
-								<span class="pq-lang-picker__option is-current" lang="{{ $lang.Lang }}" aria-current="true">
+								<span class="pq-lang-picker__option is-current" lang="{{ $lang.Name }}" aria-current="true">
 									{{ partial "woodland/icon.html" (dict "name" "i-check" "class" "pq-ico pq-lang-picker__check") }}
 									<span>{{ $name }}</span>
 								</span>
@@ -71,7 +71,7 @@
 						{{- else -}}
 							{{- $url := partial "func/get-translation-url.html" (dict "context" $page "lang" $lang.Lang) -}}
 							<li>
-								<a class="pq-lang-picker__option" href="{{ $url }}" hreflang="{{ $lang.Lang }}" lang="{{ $lang.Lang }}" data-pq-lang-target="{{ $lang.Lang }}">{{ $name }}</a>
+								<a class="pq-lang-picker__option" href="{{ $url }}" hreflang="{{ $lang.Name }}" lang="{{ $lang.Name }}" data-pq-lang-target="{{ $lang.Name }}">{{ $name }}</a>
 							</li>
 						{{- end -}}
 					{{- end -}}
