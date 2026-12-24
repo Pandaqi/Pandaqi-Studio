@@ -18,6 +18,8 @@ For a **longer, more tactical** game, keep playing until only one player has car
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 {{< rules/rules-example id="turn" >}}
 
 Gameplay happens in simultaneous rounds.

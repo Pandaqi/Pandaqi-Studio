@@ -1,0 +1,36 @@
+---
+title: "Arquetect"
+slug: arquetect-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-5
+time: 30
+complexity: light
+tags: card, pandaqi, trading
+source: https://pandaqi.com/arquetect/
+---
+
+Take a clockwise turn; choose one action @turn {rule: gameplay}
+  [Gift] Insert one card anywhere into another player's hand @gift
+    Never change the order of your own hand --> @done
+  [Trade] Offer 1-3 cards to another player @trade
+    They accept? @accept
+      [No] Ask the next player --> @trade
+      [Yes] They offer 1-3 cards in return @counter
+        Both players happy? @happy
+          [Yes] Trade; received cards go anywhere in your hand --> @done
+          [No] No trade happens --> @done
+  [Expansion] Execute a card ability, then rotate the card outward @ability {rule: upgrades}
+    Anyone has 4 or more outward cards? @outward
+      [Yes] The game ends immediately --> @score
+      [No] --> @done
+  At the end of your turn, are you satisfied? @done
+    [Yes] Say "done" and un-spread your hand; you are out @out
+      No or one player left? @over
+        [Yes] Highest scoring city wins --> @score
+        [No] The next player takes a turn --> @turn
+    [No] The next player takes a turn --> @turn
+  Score your city from left to right @score {rule: objective}
+    [New game] --> @turn

@@ -1,13 +1,16 @@
 {{ define "head" }}
-    {{ $paged_config := "window.PagedConfig = { auto: false, after: (flow) => { console.log('after', flow) } };" }}
-    {{ partial "head-minimal.html" (dict "context" . "extra" $paged_config "head_extra" (partial "func/load-page-styles.html" .)) }}
+    {{ partial "head-minimal.html" (dict "context" . "head_extra" (partial "func/load-page-styles.html" .)) }}
 {{ end }}
 
 {{- define "header" -}}<!--- --->{{ end }}
         
 {{- define "main" -}}
 {{- $T := partial "func/i18n.html" . -}}
-<article id="rulebook-content">
+<article id="rulebook-content"
+    data-aid-label="{{ $T.rules_aid_open }}"
+    data-aid-hint="{{ $T.rules_aid_hint }}"
+    data-aid-title="{{ $T.rules_aid_title }}"
+    data-aid-close="{{ $T.rules_aid_close }}">
     {{/* The rulebook starts straight at "Setup", which left the document without a
          heading for search engines, screen readers and anyone skimming the page.
          It stays visually hidden so the printable layout is untouched. */}}
@@ -19,6 +22,5 @@
 {{ define "footer" }}
 {{ if and .Site.Params.enableRulesJS (not .Parent.Params.hideRules) }}
     {{ partial "func/load-assets.html" . }}
-    {{/* paged.js is loaded on demand by the "Print (Advanced)" button: nothing else uses it */}}
 {{ end }}
 {{ end }}

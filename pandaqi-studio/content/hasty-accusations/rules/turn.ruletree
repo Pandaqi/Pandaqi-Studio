@@ -1,0 +1,37 @@
+---
+title: "Hasty Accusations"
+slug: hasty-accusations-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-7
+time: 30
+complexity: medium
+tags: hidden-roles, detective, fixed-order, player-elimination, pandaqi
+source: https://pandaqi.com/hasty-accusations/
+---
+
+Take your turn: play any number of hand cards @turn {rule: on-your-turn}
+  Each card goes on the evidence pile of a living suspect @play
+    [Faceup] Execute its action; the loupe moves one step forward @up {rule: cards}
+    [Facedown] The loupe moves one step backward @down
+    [No cards] Discard your whole hand; the loupe moves one step forward @none
+  Move the loupe by the summed movement; it wraps around @loupe
+    Wrapped around? @wrap
+      [Yes] A review triggers (not in the first round) --> @review
+      [No] The next player takes a clockwise turn --> @turn
+  Review: evaluate the evidence pile with the most cards @review {rule: review}
+    Reveal it top to bottom; the active player executes each action @reveal
+      A suspect is murdered: flip it facedown and stop revealing --> @murder
+      Matches your secret suspect? Say so, and you are eliminated --> @murder
+  Discard the evaluated pile; everyone refills to 4 from the market @murder
+    Hand limit refilled, market refilled from the deck --> @over
+  Only one player left? @over {rule: objective}
+    [Yes] They win the game --> @win
+    [No] The next player takes a clockwise turn --> @turn
+  You win the game @win {rule: objective}
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Traitor] One player wins when everyone else is eliminated @traitor {rule: traitor-variant}
+    [Suspect Powers] Skull on death and power-card on play powers @powers {rule: suspect-powers}

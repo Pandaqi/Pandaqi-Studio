@@ -29,6 +29,8 @@ Each Seeker calculates their **score** by checking the eggs they collected. The 
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 The Seekers take clockwise turns until done. 
 
 On your turn, you first receive one **Clue Card** from the Hider. 

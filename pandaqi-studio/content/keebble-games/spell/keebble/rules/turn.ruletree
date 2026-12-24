@@ -1,0 +1,31 @@
+---
+title: "Keebble"
+slug: keebble-games-spell-keebble-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 20
+complexity: light
+tags: grid, shared-map, language, pandaqi
+source: https://pandaqi.com/keebble-games/spell/keebble/
+---
+
+Take your turn: play a word (optional), then ask new letters @turn {rule: gameplay}
+  Optional: play a word from your hand @word {rule: placement}
+    First word covers a center square; later words connect @connect
+      Same line, at least one new valid word @valid
+        Score each new word: vowel 1, consonant 3, unique 5 @score {rule: scoring}
+          --> @endgame
+  At least 10 edge cells have a letter? @endgame {rule: objective}
+    [Yes] Endgame: only play a word on your turns @only
+      Anybody out of letters? @over
+        [Yes] Highest score wins --> @win
+        [No] The next player takes a turn --> @turn
+    [No] Ask new letters: call out any 2 letters @ask {rule: ask-new-letters}
+      Add them to your hand (limit 7) @hand
+        Others: take one called letter, or place a wall on an empty edge @others
+          --> @turn
+  Highest score wins @win
+    [New game] --> @turn

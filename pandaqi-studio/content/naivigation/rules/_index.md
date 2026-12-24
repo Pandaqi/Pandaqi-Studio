@@ -35,6 +35,8 @@ You immediately **lose** if your vehicle takes **too much damage**: your Health 
 
 ## Gameplay
 
+{{< ruletree src="round.ruletree" >}}
+
 Play happens in rounds.
 
 From the start player, take clockwise turns doing one thing: **play a Vehicle Card**.

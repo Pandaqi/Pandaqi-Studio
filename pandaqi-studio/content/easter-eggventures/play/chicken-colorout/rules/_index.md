@@ -19,6 +19,8 @@ The game ends as soon as **one player has hidden all their eggs**. That player w
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Begin with the start player, then take clockwise turns until done.
 
 On your turn, you **move the Seeker** and then **hide an egg**. Both actions are optional.

@@ -1,5 +1,6 @@
 import { Bounds, Vector2, fromArray, createContext, convertCanvasToImage, arraysAreDuplicates, anyMatch, shuffle } from "@pandaqi/pq-game-material";
-import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { ANIMALS, COLORS } from "../shared/dict";
 
 const CONFIG =

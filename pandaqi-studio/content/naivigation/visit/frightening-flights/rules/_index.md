@@ -35,6 +35,8 @@ You win once you've **visited all airports**. You lose immediately once you're t
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Skip "Rounds & Turns" if you already know how to play Naivigation. The other section has unique rules for this game.
 
 {{< rules/rules-example id="naivigation-turn" >}}

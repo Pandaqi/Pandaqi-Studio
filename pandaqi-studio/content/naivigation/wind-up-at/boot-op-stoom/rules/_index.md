@@ -32,6 +32,8 @@ Even though this is a cooperative game, you may **never communicate your cards**
 
 ## How a round works
 
+{{< ruletree src="turn.ruletree" >}}
+
 The game is played in _rounds_. Each round starts with the Sint and goes clockwise.
 
 > On your turn, you place **one hand card** under an empty position in the Steam Row.

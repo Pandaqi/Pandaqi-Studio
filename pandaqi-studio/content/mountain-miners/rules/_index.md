@@ -19,6 +19,8 @@ The game ends when no **gemstones** remain ( = the only tiles that score points)
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Begin with the start player, then take clockwise turns until done.
 
 On your turn, 

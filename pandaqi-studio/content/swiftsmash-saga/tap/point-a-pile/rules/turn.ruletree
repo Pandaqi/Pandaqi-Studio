@@ -1,0 +1,39 @@
+---
+title: "Point-a-Pile"
+slug: swiftsmash-saga-tap-point-a-pile-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: medium
+tags: simultaneous-turns, fast-paced, numbers, high-score, pandaqi
+source: https://pandaqi.com/swiftsmash-saga/tap/point-a-pile/
+---
+
+Take a turn as the Headpointer @turn {rule: gameplay}
+  Draw twice as many cards as players and split them into at most that many piles @piles
+  Everyone points at one pile at the same time @point
+    [Empty space] Point at nothing on purpose --> @resolve
+  Resolve each pile @resolve
+    [Nobody wants it] Discard the pile --> @spacewin
+    [One player] That player scores those cards --> @spacewin
+    [Multiple players] Headpointer splits the pile; only those players point again @split
+      [Pile is 1 card] Discard the pile --> @spacewin
+      [Split into smaller piles] Resolve them the same way --> @resolve
+  Only one player tapped empty space? @spacewin
+    [Yes] They score all cards that would be discarded --> @next
+    [No] Empty space scores nothing --> @next
+  The Headpointer moves clockwise to the next player @next
+    Any player reached 10 points? @over {rule: objective}
+      [Yes] They win --> @won
+      [No] Next round --> @turn
+  First to 10 points wins @won
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Harder memory] Keep all scored cards in one faceup pile; others see only the top @variants {rule: variants}
+    [Point-a-Police] Headpointer's last scored Rule Card limits valid piles @police {rule: expansion-point-a-police}
+    [Complete-a-Mission] Secret personal missions end the game @mission {rule: expansion-complete-a-mission}
+    [Dont-a-Touchme] Shy Cards restrict who may tap them @shy {rule: expansion-dont-a-touchme}
+    [Wait-a-Minute] Action cards trigger once per round @action {rule: expansion-wait-a-minute}

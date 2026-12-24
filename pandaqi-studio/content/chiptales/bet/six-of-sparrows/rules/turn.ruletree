@@ -1,0 +1,39 @@
+---
+title: "Six of Sparrows"
+slug: chiptales-bet-six-of-sparrows-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-5
+time: 20
+complexity: light
+tags: score-and-reset, contracts, patterns, bidding, pandaqi
+source: https://pandaqi.com/chiptales/bet/six-of-sparrows/
+---
+
+Play a round in three phases: preparing, dealing, scoring @turn {rule: gameplay}
+  PREPARE @prepare {rule: preparing}
+    Draw bids until 6 faceup Bid Cards lie on the table @bids
+    Place all Bid Tokens (1-6) faceup on the table @tokens
+    The Dealer moves clockwise to the next player @dealer
+  DEAL: repeat until all players have 6 cards @deal {rule: dealing}
+    Give everyone a card and place one faceup card in the centre @give
+    Want to bid? @bid
+      [Yes] Grab your Bid Token and a Bid Card; closest to the Dealer goes first --> @six
+      [No] --> @six
+    All players have 6 cards? @six
+      [Yes] --> @score
+      [No] Continue the cycle --> @deal
+  What happened to your bid? @score {rule: scoring}
+    [Achieved] Score its value divided by your Bid Token number (rounded) --> @over
+    [Failed] Score -10 points --> @over
+    [No bid] Nothing happens --> @over
+  Reached the agreed target score (usually 500)? @over {rule: objective}
+    [Yes] They win --> @won
+    [No] Next round --> @turn
+  They win the game @won
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Bonus Bids] Three always-available extra bids; score before division @bonus {rule: upgrades}
+    [Bid Token 10] No bid card? Take one before scoring, but you must use Token 10 @token10 {rule: upgrades}

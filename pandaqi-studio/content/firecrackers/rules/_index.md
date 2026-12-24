@@ -35,6 +35,8 @@ Some cards have a special rule about their value. This _replaces_ their number, 
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Play happens in rounds. Beginning with the Firemaster, take clockwise turns until done.
 
 On your turn, either **REVEAL** or **STOP**.

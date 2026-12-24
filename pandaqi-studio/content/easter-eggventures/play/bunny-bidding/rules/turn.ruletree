@@ -1,0 +1,42 @@
+---
+title: "Bunny Bidding"
+slug: easter-eggventures-play-bunny-bidding-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-6
+time: 30
+complexity: medium
+tags: bidding, auction, secret-objective, pandaqi
+source: https://pandaqi.com/easter-eggventures/play/bunny-bidding/
+---
+
+Take your turn in the auction @turn {rule: gameplay}
+  Play 1 tile before you as your bid @bid
+  Play 1 tile to the offer in the center @offer
+    Is your latest offer tile the highest number? @highest
+      [Yes] Play another tile, to bid or offer @extra
+        Still the highest? @still
+          [Yes] --> @extra
+          [No] --> @limit
+      [No] --> @limit
+  At most 5 tiles, never all facedown @limit
+    Everyone taken a turn? @roundend
+      [No] The next player takes a turn --> @turn
+      [Yes] Reveal all facedown tiles @reveal
+        --> @majority
+  Which egg type is most common in the offer? @majority
+    [A bid matches it] That bid inverts the auction --> @compare
+    [No match] Normal auction --> @compare
+  Sum your bid tiles and compare @compare
+    [Highest, or lowest if inverted] Winner takes the offer and starts next round --> @tidy
+    [Tie] Nobody wins; bids are removed --> @tidy
+  Facedown bids go to the worst bidder @tidy
+    All players out of tiles? @over {rule: objective}
+      [Yes] Score your collected eggs --> @score
+      [No] Remove the other bids; next round opens with 2 faceup tiles --> @turn
+  Collected eggs matching your Goal Eggs score +5; others -1 @score {rule: objective}
+    [Most points] You win --> @win
+  You win @win
+    [New game] --> @turn

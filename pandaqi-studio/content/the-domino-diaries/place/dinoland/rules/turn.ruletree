@@ -1,0 +1,38 @@
+---
+title: "Dinoland"
+slug: the-domino-diaries-place-dinoland-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 20
+complexity: light
+tags: domino, shared-map, matching, area-control, pandaqi
+source: https://pandaqi.com/the-domino-diaries/place/dinoland/
+---
+
+Take a clockwise turn @turn {rule: gameplay}
+  Play one domino from your hand @play
+    It must touch the map and overlap nothing
+      Refill your hand to 4 dominoes --> @claim
+  Optional: claim an unclaimed Area with a pawn @claim {rule: scoring}
+    Put a pawn inside any Area nobody claimed --> @dinos
+  Resolve the action of each dinosaur on the tile @dinos
+    [Triceratops] Move the crosshairs in the arrow's direction, wrapping around the map --> @end
+    [Velociraptor] Reveal the top card of the Asteroid Deck --> @end
+    [Brachiosaurus] Look at the next 5 Asteroid Tiles --> @end
+    [No dinosaur] Continue --> @end
+  Asteroid Deck empty? @end {rule: objective}
+    [No] The next player takes a turn --> @turn
+    [Yes] The asteroid hits where both crosshairs meet @impact {rule: asteroid-impact}
+      Destroy that square and all 8 neighbours
+        Ignore every Area that was hit
+          Score each claimed Area: size x dinosaurs inside @score {rule: scoring}
+            Highest score wins (cooperative: higher is better)
+              [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Egg Hatching] Hatch claimed eggs when the Egg Hatcher is revealed @eggs {rule: egg-hatching}
+    [Expansion] Extra terrains and Stegosaurus / Wildcard dinosaurs @expansion {rule: expansion}
+    [Impact Cards] A random card changes how the asteroid hits @cards {rule: impact-cards}
+    [Special Asteroids] New Asteroid Tiles with their own actions @asteroids {rule: special-asteroids}

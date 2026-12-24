@@ -47,6 +47,12 @@
 	{{- $description = $T.meta_default -}}
 {{- end -}}
 
+{{/* A later page of a list needs its own description, not the first page's. */}}
+{{- $page_number := int (or (.Store.Get "catalogue_page_number") 1) -}}
+{{- if gt $page_number 1 -}}
+	{{- $description = printf "Page %d. %s" $page_number $description -}}
+{{- end -}}
+
 {{/* Collapse line breaks and keep the snippet inside the length search engines show. */}}
 {{- $description = $description | replaceRE `\s+` " " | strings.TrimSpace -}}
 {{- if gt (len $description) 158 -}}

@@ -15,6 +15,8 @@ The game ends once all players have taken a turn. It's cooperative. A higher sco
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Start player begins, then take clockwise turns until done.
 
 On your turn, draw 5 random cards from different categories. Then use the **Rank Tokens** to rank them from left to right. Left means "this makes me most unhappy" and right means "this makes me most happy". Place the tokens facedown, where the color/icon matches the card of that category.

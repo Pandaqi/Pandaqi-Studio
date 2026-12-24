@@ -18,6 +18,8 @@ You win if, at the **start of your turn**, the match on the table is **already y
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns until done. On your turn, do ONE of two things: **play a valid move** or **give away two cards**.
 
 If you're out of cards (at the start of your turn), steal 4 cards from other players, in whatever way you want.

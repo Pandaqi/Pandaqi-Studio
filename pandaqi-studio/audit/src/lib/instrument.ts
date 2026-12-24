@@ -103,13 +103,29 @@ export const INSTRUMENT = `(function () {
   // deck yields an early, a middle and a late page instead of three near-identical first pages.
   window.__auditCapturePdfPages = function (pdfName, canvases) {
     var opts = window.__auditPdf || {};
-    if (!opts.capture || !canvases || !canvases.length) { return; }
+    if (!canvases || !canvases.length) { return; }
+    var n = canvases.length;
+
+    // Default sweeps do not keep previews, but still need to know a generator produced real pages.
+    // The old PDF pipeline encoded through canvas.toDataURL, so the hook above saw every page; the
+    // native canvas encoder does not, so measure the same two canvases here instead.
+    if (!opts.capture) {
+      var picks = [0];
+      var alt = targetIndex % n;
+      if (alt !== 0) { picks.push(alt); }
+      for (var q = 0; q < picks.length; q++) {
+        var measuredPage = makeThumb(canvases[picks[q]], 480, "image/png", undefined);
+        var pageEntry = { w: measuredPage.w, h: measuredPage.h, inkRatio: measuredPage.inkRatio, thumb: measuredPage.thumb };
+        if (measuredPage.error) { pageEntry.error = measuredPage.error; }
+        A.renders.push(pageEntry);
+      }
+      return;
+    }
 
     var perPdf = Math.max(1, opts.rendersPerPdf || 3);
     var total = Math.max(0, opts.rendersTotal || 12);
     if (A.pdfPages.length >= total) { return; }
 
-    var n = canvases.length;
     var count = Math.min(perPdf, n);
     var picked = [];
     for (var k = 0; k < count; k++) {

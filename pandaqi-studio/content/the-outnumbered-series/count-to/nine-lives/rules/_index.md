@@ -15,6 +15,8 @@ The game ends when **a player runs out of lives**. The players with the **most l
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Play happens in rounds. The Kittyqueen starts, then take clockwise turns.
 
 {{< rules/rules-example id="turn" >}}

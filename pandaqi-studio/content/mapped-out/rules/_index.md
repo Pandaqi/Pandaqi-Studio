@@ -22,6 +22,8 @@ The game ends when all pawns **have moved their entire path** ( = executed their
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 The overall game has two phases: **create the map** and **walk over it**.
 
 ### Create The Map

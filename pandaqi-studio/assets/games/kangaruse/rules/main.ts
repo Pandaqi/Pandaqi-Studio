@@ -1,6 +1,7 @@
 
 import { Vector2, rangeInteger } from "@pandaqi/pq-game-material"
-import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook"
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { CELLS } from "../shared/dict"
 
 class Cell
@@ -158,9 +159,9 @@ const CONFIG_RULEBOOK =
             {
                 config:
                 {
-                    sheetURL: "cell_types",
+                    sheetURL: "cell-types.webp",
                     sheetWidth: 8,
-                    base: "/games/kangaruse/assets/"
+                    base: "/kangaruse/assets/"
                 }
             },
             data: CELLS

@@ -14,6 +14,8 @@ End the game as soon as one player is dead. **Player with the most lives left wi
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Every round is played _simultaneously_: everybody acts at the same time.
 
 More specifically, everyone makes two decisions.

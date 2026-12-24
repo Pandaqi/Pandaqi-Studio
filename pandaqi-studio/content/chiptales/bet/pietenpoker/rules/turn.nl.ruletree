@@ -1,0 +1,44 @@
+---
+title: "Pietenpoker"
+slug: pietenpoker-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-9
+time: 30
+complexity: light
+tags: beurtspel, bluffen, setverzamelen, hoge-score, pandaqi
+source: https://pandaqi.com/chiptales/bet/pietenpoker/
+---
+
+Speel een ronde in twee stappen: bieden en scoren @turn {rule: spelverloop}
+  Pak 3 kaarten uit je gescoorde kaarten en trek bij tot 6 handkaarten @prepare {rule: bieden}
+  Bieden: herhaal 3 keer @bidding {rule: bieden}
+    De Sint onthult de volgende kaart in de Pakjeskamer @reveal
+    Vanaf de Sint kiest iedereen die nog meedoet met de klok mee @choose
+      [Ga mee] Bied minstens het huidige hoogste bod --> @left
+      [Stop] Behoud je handkaarten en doe niet meer mee --> @left
+    Nog maar één speler over? @left
+      [Ja] De ronde stopt direct --> @score
+      [Nee] Al 3 kaarten onthuld? @third
+        [Ja] --> @score
+        [Nee] Onthul de volgende kaart --> @reveal
+  Scoren: combineer je kaarten met de Pakjeskamer @score {rule: scoren}
+    [Zelfde kleur] Zoveel mogelijk kaarten van dezelfde kleur @colour
+      Meer kaarten wint; bij gelijkspel: getallen boven kleuren, dan hoger getal; nog steeds gelijk: niemand wint --> @winner
+    [Zelfde getal] Zoveel mogelijk kaarten met hetzelfde getal @number
+      Meer kaarten wint; bij gelijkspel: getallen boven kleuren, dan hoger getal; nog steeds gelijk: niemand wint --> @winner
+  Beste combinatie wint alle ingezette kaarten en wordt de nieuwe Sint; iedereen die meedeed verliest diens handkaarten @winner
+  Nog genoeg kaarten om een ronde uit te delen? @over {rule: doel}
+    [Ja] Volgende ronde --> @turn
+    [Nee] Hoogste totaal van gewonnen kaarten wint --> @won
+  Hoogste totaal wint @won
+    [Nieuw spel] --> @turn
+  Uitbreidingen & Varianten @variants {rule: uitbreidingen--varianten}
+    [Surprises!] De winnaar van de ronde kiest de volgende surprise @surprises {rule: surprises}
+    [Meer Pakjes] Speel met veelvouden van 2 of 4 in plaats van 3 @packages {rule: meer-pakjes}
+    [Speculaas] Vijf optionele strategische regels @speculaas {rule: variant-speculaas-van-maken}
+    [Actiepiet] Actiekaarten werken als je ze aan je bod toevoegt @actionpiet {rule: uitbreiding-actiepiet}
+    [Pietje Precies] Combinaties moeten alle kaarten gebruiken; straatjes mogen @precies {rule: uitbreiding-pietje-precies}
+    [Wie kent hem niet?] Small Sint biedt 1 kaart, Big Sint verdubbelt minstens @bigsint {rule: variant-wie-kent-hem-niet}

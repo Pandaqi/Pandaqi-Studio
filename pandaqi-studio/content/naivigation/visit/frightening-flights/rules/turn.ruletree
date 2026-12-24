@@ -1,0 +1,46 @@
+---
+title: "Frightening Flights"
+slug: naivigation-visit-frightening-flights-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-10
+time: 45
+complexity: light
+tags: chaos, delayed-actions, limited-communication, shared-map, pandaqi
+source: https://pandaqi.com/naivigation/visit/frightening-flights/
+---
+
+Take a clockwise turn @turn {rule: rounds--turns}
+  Play one Vehicle Card facedown into an empty slot @play
+    Draw a new card @draw
+    Every slot filled? @filled
+      [No] The next player takes a turn --> @turn
+      [Yes] Reveal and execute instructions left to right @execute
+        The start player makes any choices @decide
+        Move the plane @move {rule: moving--visiting}
+          Is it an airport or stopover at your exact elevation? @land
+            [Yes] Land: remove the tile, replace it, match new elevation @landed
+              All airports collected? @won {rule: objective}
+                [Yes] You win the game --> @over
+                [No] --> @end
+            [No] Is your elevation higher than the tile's? @higher
+              [Yes] Fly over it @safe
+                --> @end
+              [No] Take 1 damage and don't move --> @hurt
+          Flew off the map? It wraps around, but take 1 damage @wrap
+            --> @hurt
+        Take 1 damage @hurt {rule: moving--visiting}
+          Reveal the top Health card and follow its handicap @health
+            Health deck empty? @dead {rule: objective}
+              [Yes] You immediately lose the game --> @over
+              [No] --> @end
+        End of round @end {rule: rounds--turns}
+          Whoever played slot 1 is the new start player; next round --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Fuel & Falling] Moving costs fuel; empty fuel means free fall @fuel {rule: fuel--falling}
+    [Timezones & Tomorrow] The clock decides which airports you can collect @tz {rule: timezones--tomorrow}
+    [Birds & Bumps] Obstacle pawns move each round and hurt on collision @birds {rule: birds--bumps}
+  Game over @over
+    [New game] --> @turn

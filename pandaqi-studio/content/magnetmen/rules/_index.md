@@ -14,6 +14,8 @@ The game ends when nobody can take another move. Sum the values of all Magnetmen
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns. On your turn, if possible, you must **collect a square**.
 
 * Pick an unused square. (Not destroyed, not collected yet.)

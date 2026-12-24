@@ -1,0 +1,37 @@
+---
+title: "Librarians"
+slug: librarians-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 45
+complexity: light
+tags: shared-map, language, spiritually-inspired, pandaqi
+source: https://pandaqi.com/librarians/
+---
+
+Take your turn @turn {rule: gameplay}
+  Play at least 2 cards on existing shelves @place
+    Each card connects and follows the alphabetical order @order
+      You may stack a card on top of the same letter @stack
+  Can you play any card? @able
+    [No] The game ends; fewest cards left did best --> @win {rule: objective}
+    [Yes] Completed 4 in a row of one genre? @match
+      [Yes] Remove the match; give one card to any player for its power @genre {rule: genres}
+      [No] --> @connect
+  The library must be fully connected at the end of your turn @connect
+    --> @over
+  Played all your cards? @over {rule: objective}
+    [Yes] You win the game --> @win
+    [No] Draw back up to 4 cards, then the next player takes a turn --> @turn
+  You win the game @win {rule: objective}
+    [New game] --> @turn
+  Genres @genres {rule: genres}
+    [Red] Destructive, instant: Horror, Detective, True Crime, Tragedy @red {rule: red-destructive}
+    [Green] Addition: Romance, Comedy, Adventure, Self-Help @green {rule: green-addition}
+    [Blue] Movement: Thriller, Action, Travel, Mythology @blue {rule: blue-movement}
+    [Purple] Exceptions: Fantasy, SciFi, Poetry, Graphic Novel @purple {rule: purple-exceptions}
+    [Yellow] Info: Biography, Science, Business, Cooking @yellow {rule: yellow-info}
+    [Black] Chaos: Mystery, Crime, Drama, Picture Book @black {rule: black-chaos}

@@ -1,0 +1,36 @@
+---
+title: "A Little White Die"
+slug: the-luck-legends-roll-a-little-white-die-turn
+format: outline
+start: round
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: dice, bidding, bluffing, guessing, pandaqi
+source: https://pandaqi.com/the-luck-legends/roll/a-little-white-die/
+---
+
+Play a round: the Liar states a number above 1 @round {rule: gameplay}
+  Everyone splits their deck into that many "dice"
+    No single-card dice unless forced; never look inside
+      Shuffle each die and secretly look at the top card
+        Starting from the Liar, take clockwise turns: guess or challenge --> @guess
+  Guess higher or challenge the previous guess? @guess
+    [Guess] Name a number (1-6) and how many appear on all dice
+      At least one number must be higher; the other never lower
+        The next player must guess or challenge --> @guess
+    [Challenge] Reveal every top card of every die @challenge
+      Was the previous guess correct? @correct
+        [Yes] You lose the round --> @lose
+        [No] The player before you loses the round --> @lose
+  The loser discards all cards of one of their dice and becomes the next Liar @lose
+    Is a player out of cards? @end {rule: objective}
+      [No] Start the next round --> @round
+      [Yes] Count the cards left @score
+        [Quick game] The player with the most cards wins
+        [Long game] Keep playing until only one player has cards left; they win
+  Upgrades @upgrades {rule: upgrades}
+    [Wildcards] Wildcards match the number of your guess @wild {rule: wildcards}
+    [Power Cards] Trigger powers and bid on how many Power Cards appear @power {rule: power-cards}

@@ -1,5 +1,6 @@
 import { Bounds, Vector2, convertCanvasToImageMultiple, getMaterialDataForRulebook, shuffle, rand } from "@pandaqi/pq-game-material";
-import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import Card from "../game/card";
 import { getStarterDecks, setNumPacks } from "../game/cardPicker";
 import { CONFIG } from "../shared/config";

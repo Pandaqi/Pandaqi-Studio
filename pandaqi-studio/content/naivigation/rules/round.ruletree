@@ -1,0 +1,43 @@
+---
+title: "Naivigation"
+slug: naivigation-round
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-10
+time: 60
+complexity: light
+tags: chaos, delayed-actions, limited-communication, shared-map, pandaqi
+source: https://pandaqi.com/naivigation/
+---
+
+Take a clockwise turn @turn {rule: gameplay}
+  Play one Vehicle Card facedown into an empty slot @slot
+    Draw back up to 3 cards @draw
+    Is every slot filled? @filled
+      [No] The next player takes a turn --> @turn
+      [Yes] Reveal and execute the instructions left to right @execute
+        The start player makes any choices @decide
+        Did the vehicle take damage? @hurt
+          [Yes] Reveal the top Health card and follow its handicap @health
+            Health deck empty? @dead {rule: objective}
+              [Yes] You immediately lose the game --> @over
+              [No] --> @collect
+          [No] --> @collect
+        Did you visit a Collectible? @collect {rule: objective}
+          [Yes] Collect the tile and replace it from the deck @replace
+            All 5 Collectibles collected? @all
+              [Yes] You immediately win the game --> @over
+              [No] --> @next
+          [No] --> @next
+        Whoever played into slot 1 is the new start player @next
+          Discard the instructions and play the next round --> @turn
+  Playing with 6+ players? Split into two teams @teams {rule: playing-with-6-players}
+    Two vehicles race: 3 Collectibles or wrecking the other wins --> @over
+  Upgrades @upgrades {rule: upgrades}
+    [Action Cards] Public faceup actions or mixed into the deck @actions {rule: action-cards}
+    [GPS Cards] Bonuses and penalties for squares visited @gps {rule: gps-cards}
+    [Time Deck] 20 cards of time pressure; run out and you lose @time {rule: time-deck}
+  Game over @over
+    [New game] --> @turn

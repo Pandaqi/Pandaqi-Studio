@@ -16,6 +16,8 @@ The game **ends** when a player has **fewer than 2 cards left**. Whoever has the
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 From start player, take clockwise turns. On your turn you always **wage war** against another player.
 
 * Pick another player to fight.

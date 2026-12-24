@@ -1,5 +1,6 @@
 import { shuffle, rand } from "@pandaqi/pq-game-material";
-import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { KEEBBLE_TYPES } from "../../../shared/dict";
 
 const printGameState = (o, names, hands) =>

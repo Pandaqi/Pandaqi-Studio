@@ -26,6 +26,8 @@ Each secret egg you collected that matches with your Goal Eggs scores you **+5 p
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Play happens in rounds. 
 
 At the start of each round, the start player plays **2 faceup tiles** (from their hand). This begins the round's offer.

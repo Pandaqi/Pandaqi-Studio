@@ -41,6 +41,8 @@ You win once you've delivered **all trains to their matching stations**. You los
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Skip "Rounds & Turns" if you already know how to play Naivigation. The other section has unique rules for this game.
 
 {{< rules/rules-example id="naivigation-turn" >}}

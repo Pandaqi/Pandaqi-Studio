@@ -21,6 +21,8 @@ The game **ends** when the waterfall **has 20(+) cards** or the **deck is empty*
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 From start player, take clockwise turns until the game ends.
 
 On your turn, you first **play cards** and then **fall down the waterfall**.

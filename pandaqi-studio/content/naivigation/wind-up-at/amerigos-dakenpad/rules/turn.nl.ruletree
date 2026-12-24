@@ -1,0 +1,38 @@
+---
+title: "Amerigo's Dakenpad"
+slug: naivigation-wind-up-at-amerigos-dakenpad-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-8
+time: 30
+complexity: light
+tags: samenwerken, gedeelde-kaart, raden, pandaqi
+source: https://pandaqi.com/naivigation/wind-up-at/amerigos-dakenpad/
+---
+
+Speel samen een ronde @turn {rule: spelverloop}
+  Iedereen speelt tegelijk één geheime kaart; bij 2-3 spelers twee @play
+    Onthul alle kaarten en sorteer ze van laag naar hoog @sort
+      Voer de kaarten één voor één uit @execute
+        Paardkaart: beweeg Amerigo over de route @horse
+          [Van de route gelopen] Je verliest het spel --> @over
+          [Nog op de route] --> @deliver
+        Pakjeskaart: doet niks, maar telt mee voor het scoren @present
+        Staat Amerigo op een huis waarvan de pakjes deze ronde gespeeld zijn? @deliver
+          [Ja] Bezorg de pakjes en draai de huiskaart om @delivered
+            Alle huizen bezorgd? @won {rule: doel}
+              [Ja] Jullie winnen samen --> @over
+              [Nee] --> @remove
+          [Nee] --> @remove
+  Haal een uiterste routekaart weg, links of rechts @remove {rule: spelverloop}
+    [Het was een ongescoord huis] Verplaats het naar het andere uiteinde en haal nog een kaart weg @again
+      --> @remove
+    [Amerigo stond erop] Je verliest het spel --> @over
+    [Anders] Vul de handen aan tot 3 kaarten en speel de volgende ronde --> @turn
+  Uitbreidingen @expansions {rule: uitbreidingen}
+    [Gladde Daken] Speciale routekaarten werken als je de ronde erop eindigt @slippery {rule: uitbreiding-gladde-daken}
+    [Paardensprongen] Getalloze kaarten; pakjes tellen alleen vóór het bezoek @leaps {rule: uitbreiding-paardensprongen}
+  Spel afgelopen @over
+    [Nieuw spel] --> @turn

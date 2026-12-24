@@ -1,4 +1,4 @@
-import { loadRulebook } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { CONFIG } from "../shared/config";
 import { MAP_TILES, STOOM_CARDS } from "../shared/dict";
 

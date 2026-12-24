@@ -1,0 +1,33 @@
+---
+title: "Booksmack"
+slug: swiftsmash-saga-tap-booksmack-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-7
+time: 20
+complexity: light
+tags: simultaneous-turns, fast-paced, high-score, language, pandaqi
+source: https://pandaqi.com/swiftsmash-saga/tap/booksmack/
+---
+
+Play a round: everyone plays at the same time @turn {rule: gameplay}
+  Everyone secretly picks a card from their hand and places it in front of them @pick
+  Reveal all cards at the same time @reveal
+  Find the winning card @win
+    [Word spelled] Tap empty space and say the word out loud --> @take
+    [Letter twice] Tap the uppercase version of the highest letter --> @take
+    [Normal] Tap the highest letter in the alphabet --> @take
+  First to tap the winning card wins all cards into their Library @take
+  Everyone out of hand cards? @over {rule: objective}
+    [Yes] Every card in your Library scores 1 point; highest score wins --> @won
+    [No] Next round --> @turn
+  Highest score wins @won
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Turn-Based Play] Play in turns; letters score their alphabet position ÷ 5 @turnbased {rule: variant-turn-based-play}
+    [Power Punctuation] Punctuation cards with powers @punct {rule: expansion-power-punctuation}
+    [Nifty Numbers] Number cards mix with letters @numbers {rule: expansion-nifty-numbers}
+    [Giggling Glyphs] Uncommon glyphs and symbols @glyphs {rule: expansion-giggling-glyphs}
+    [Cursed Critics] Accented letters rank higher @critics {rule: expansion-cursed-critics}

@@ -19,6 +19,8 @@ The game ends as soon as a player has **scored 10(+) points**. They win!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 {{< rules/rules-example id="turn" >}}
 
 On your turn, 

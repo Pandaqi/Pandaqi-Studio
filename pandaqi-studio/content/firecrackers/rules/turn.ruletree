@@ -1,0 +1,34 @@
+---
+title: "Firecrackers"
+slug: firecrackers-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-10
+time: 60
+complexity: light
+tags: push-your-luck, deck-building, hot-potato, numbers, market, pandaqi
+source: https://pandaqi.com/firecrackers/
+---
+
+Take your turn @turn {rule: gameplay}
+  Deck empty? Shuffle your discard pile into a new deck @shuffle
+    Reveal or stop? @choose
+      [Reveal] Flip the top card of your deck @reveal {rule: reveal}
+        Execute its action, if any --> @sum
+        Revealed cards of one colour sum to 10+? @sum
+          [Yes] You explode and are out of the round --> @round
+          [No] --> @choose
+      [Stop] Say "I stop!" and leave the round @stop {rule: stop}
+        Buy new cards with 1 coin per revealed card; bought cards go to discard --> @round
+  All players done with the round? @round
+    [No] The next player takes a clockwise turn --> @turn
+    [Yes] The last player alive becomes Firemaster; discard all revealed cards --> @over
+  Shop runs out? @over {rule: objective}
+    [Yes] Sum the numbers of all cards in your deck; highest score wins --> @win
+    [No] The Firemaster starts a new round --> @turn
+  Highest score wins @win {rule: objective}
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Scoreworks] Random scoring rule; the last player alive may destroy a card @scoreworks {rule: expansion-scoreworks}

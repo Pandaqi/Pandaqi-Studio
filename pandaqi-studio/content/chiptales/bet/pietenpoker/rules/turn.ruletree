@@ -1,0 +1,44 @@
+---
+title: "Pietenpoker"
+slug: pietenpoker-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-9
+time: 30
+complexity: light
+tags: turn-based, bluffing, set-collection, high-score, pandaqi
+source: https://pandaqi.com/chiptales/bet/pietenpoker/
+---
+
+Play a round in two steps: bidding and scoring @turn {rule: how-a-round-works}
+  Take 3 cards from your scored cards, then draw up to 6 hand cards @prepare {rule: bidding}
+  Bidding: repeat 3 times @bidding {rule: bidding}
+    The Sint reveals the next card to the Pakjeskamer @reveal
+    From the Sint, clockwise, every player still in chooses @choose
+      [Join] Bid at least the current highest bid --> @left
+      [Stop] Keep your hand cards and leave the round --> @left
+    Only one player left? @left
+      [Yes] The round stops immediately --> @score
+      [No] Revealed 3 cards? @third
+        [Yes] --> @score
+        [No] Reveal the next card --> @reveal
+  Scoring: combine your cards with the Pakjeskamer @score {rule: scoring}
+    [Same colour] As many cards of one colour as possible @colour
+      More cards wins; ties: numbers beat colours, then higher number; still tied: nobody wins --> @winner
+    [Same number] As many cards of one number as possible @number
+      More cards wins; ties: numbers beat colours, then higher number; still tied: nobody wins --> @winner
+  Best combination wins all staked cards and becomes the new Sint; everyone still in loses their hand @winner
+  Still enough cards to deal a round? @over {rule: goal}
+    [Yes] Next round --> @turn
+    [No] Highest total of won cards wins --> @won
+  Highest total wins @won
+    [New game] --> @turn
+  Expansions & Variants @variants {rule: expansions--variants}
+    [Surprises!] The round winner picks the next surprise @surprises {rule: surprises}
+    [More Packages] Use multiples of 2 or 4 instead of 3 @packages {rule: more-packages}
+    [Make it Speculaas] Five optional strategic rules @speculaas {rule: variant-make-it-speculaas}
+    [Action Piet] Action cards work when added to your bid @actionpiet {rule: expansion-action-piet}
+    [Pietje Precies] Combinations must use all cards; runs allowed @precies {rule: expansion-pietje-precies}
+    [Who doesn't know him?] Small Sint bids 1 card, Big Sint at least doubles it @bigsint {rule: variant-who-doesnt-know-him}

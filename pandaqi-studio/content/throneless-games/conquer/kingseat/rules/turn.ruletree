@@ -1,0 +1,33 @@
+---
+title: "Kingseat"
+slug: throneless-games-conquer-kingseat-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 4-10
+time: 20
+complexity: medium
+tags: political, hidden-roles, social, pandaqi
+source: https://pandaqi.com/throneless-games/conquer/kingseat/
+---
+
+Play a round simultaneously @turn {rule: gameplay}
+  Give Cards: pass 1 card to your neighbour @give
+    Alternates each round: left neighbour, then right @neighbour
+      --> @vote
+  Vote: secretly pick 1 card from your hand, then reveal @vote
+    Most votes on a Prince wins; ties go clockwise from Kingseat @winner
+      Winning cards go into the Tell --> @losers
+  Handle remaining cards from Kingseat clockwise @losers
+    [Execute] Execute your card's action @action
+      --> @discard
+    [Swap] Swap places with another player and swap 1 Hand card @swap
+      --> @discard
+  Either way, the card goes into the Discard @discard
+    --> @end
+  Everyone out of cards? @end {rule: objective}
+    [Yes] Most-voted Prince in the Tell wins --> @score
+    [No] --> @turn
+  Loyalty matching the winning Prince? You win too @score {rule: objective}
+    [New game] --> @turn

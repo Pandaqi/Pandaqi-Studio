@@ -1,0 +1,30 @@
+---
+title: "I Bid You Not"
+slug: i-bid-you-not-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-6
+time: 45
+complexity: medium
+tags: numbers, bidding, auction, pandaqi
+source: https://pandaqi.com/i-bid-you-not/
+---
+
+Take your turn: add a card or declare an auction @turn {rule: gameplay}
+  [Add a card] Place a higher-numbered card next to the offer @add {rule: add-a-card}
+    Building the offer row from left to right --> @end
+  [Declare an auction] Everyone secretly picks a bid, then reveals @auction {rule: declare-an-auction}
+    Sort from highest to lowest; invert if all bids lie within the offer range @sort
+      Ask in order: do you want this offer? @ask
+        [Take it] The offer goes to your score pile --> @next
+        [Skip it] Discard a random scored card, then add a hand card to the offer --> @ask
+      Last player (worst bid) or unable to pay? You must accept --> @next
+  The lowest bid starts the next offer; other bids are discarded @next
+    --> @end
+  All players out of cards? @end {rule: objective}
+    [Yes] Highest total price of your score pile wins --> @win
+    [No] The next player takes a clockwise turn --> @turn
+  Highest total price wins the game @win {rule: objective}
+    [New game] --> @turn

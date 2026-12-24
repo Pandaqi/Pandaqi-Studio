@@ -1,0 +1,45 @@
+---
+title: "Swerving Spaceships"
+slug: naivigation-visit-swerving-spaceships-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-10
+time: 45
+complexity: light
+tags: chaos, delayed-actions, limited-communication, shared-map, pandaqi
+source: https://pandaqi.com/naivigation/visit/swerving-spaceships/
+---
+
+Take a clockwise turn @turn {rule: rounds--turns}
+  Play one Vehicle Card facedown into an empty slot @play
+    Draw a new card @draw
+    Every slot filled? @filled
+      [No] The next player takes a turn --> @turn
+      [Yes] Reveal and execute instructions left to right @execute
+        The start player makes any choices @decide
+        Move the spaceship @move {rule: moving--visiting}
+          Landed on a planet? @planet
+            [Same orientation as printed] Visit it: replace it with a random tile @visited
+              Visited 5 planets? @won {rule: objective}
+                [Yes] You win the game --> @over
+                [No] --> @wrap
+            [Wrong orientation] Stay put and take 1 damage --> @hurt
+            [No planet] --> @wrap
+          Flew off a side of the map? @wrap
+            [Yes] Reappear on the other side and take 1 damage --> @hurt
+            [No] --> @end
+        Take 1 damage @hurt
+          Reveal the top Health card and follow its handicap @health
+            Health deck empty? @dead {rule: objective}
+              [Yes] You immediately lose the game --> @over
+              [No] --> @end
+        End of round @end {rule: rounds--turns}
+          Whoever played slot 1 starts; play the next round --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Shields & Asteroids] Shield, Thrust+, asteroids and wormholes @shields {rule: shields--asteroids}
+    [Weapons & Aliens] Shoot the first tile in your line of sight @weapons {rule: weapons--aliens}
+    [Trade & Technology] Planets gain collectable and reward properties @trade {rule: trade--technology}
+  Game over @over
+    [New game] --> @turn

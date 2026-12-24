@@ -1,6 +1,7 @@
 
 import { rangeInteger, fromArray, Vector2, createCanvas, rand } from "@pandaqi/pq-game-material";
-import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { CONFIG } from "../shared/config";
 import { CATEGORIES, ELEMENTS } from "../shared/dict";
 

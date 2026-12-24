@@ -1,0 +1,34 @@
+---
+title: "Highrise Homino"
+slug: the-domino-diaries-place-highrise-homino-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 60
+complexity: medium
+tags: domino, matching, market, sorting, map, pandaqi
+source: https://pandaqi.com/the-domino-diaries/place/highrise-homino/
+---
+
+Play a round: clockwise turns, then one Attract phase @turn {rule: gameplay}
+  Take 1 domino from the Market and add it to your map @place {rule: turn}
+    It must connect and not overlap; floors must match, unless a wall or door (never connect a wall to a door)
+      You may destroy tiles, but your map must stay connected --> @attract
+  Attract phase: count every player's floor icons @attract {rule: attract}
+    Sort players from fewest to most icons: that is their floor
+      Ties share a floor; clockwise from the start player --> @pick
+  In floor order, pick 1 Guest whose wishes you fulfill @pick {rule: guests--wishes}
+    Count dominoes of players on your floor as your own
+      Place the Tenant near your map --> @refill
+  Refill the Guests and the Market @refill
+    Tenant Deck or Room Deck empty? @end {rule: objective}
+      [Yes] Sum the value of your Tenants; highest score wins
+      [No] Start the next round --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Room Service] Rooms matter; Construction makes Tenants leave @rooms {rule: room-service}
+    [Wallet Watchers] Tenants who pay, map price and rooms @wallet {rule: wallet-watchers}
+    [Useful Utilities] Power, Water and Wi-Fi up through the building @util {rule: useful-utilities}
+    [Happy Housing] Wandering tenants may leave for someone else @happy {rule: happy-housing}
+    [Living Together] Play fully cooperatively with Goals and Threats @coop {rule: living-together}

@@ -20,6 +20,8 @@ The game ends as soon as a player is **out of cards**. Whoever **has the most ca
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Turns happen simultaneously.
 
 * All players pick one card from their hand. (With <4 players, pick two.) 

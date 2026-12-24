@@ -1,0 +1,39 @@
+---
+title: "Boot op Stoom"
+slug: naivigation-wind-up-at-boot-op-stoom-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-8
+time: 30
+complexity: light
+tags: fixed-order, shared-map, set-collection, high-score, pandaqi
+source: https://pandaqi.com/naivigation/wind-up-at/boot-op-stoom/
+---
+
+Take a turn in clockwise order from the Sint @turn {rule: how-a-round-works}
+  Place one hand card under an empty spot in the Steam Row @play
+    Face-down normally; face-up if the spot has an eye @faceup
+    Is the whole Steam Row filled? @filled
+      [No] The next player takes a turn --> @turn
+      [Yes] The start player reveals and performs the cards left to right @execute
+        Sailing cards move the Steamboat (it cannot leave the board) @sail {rule: cards}
+        Steamboat cards make the Steam Row longer or shorter (shorter if the card does not connect) @row
+        Present cards wait in the Steam Row to be delivered @present
+        Landed on a house with its presents earlier in the Steam Row? @deliver
+          [Yes] Deliver the presents, remove them, and flip the house tile @delivered
+            All presents delivered? @won {rule: goal}
+              [Yes] You win together --> @over
+              [No] --> @calendar
+          [No] --> @calendar
+  End of round: set aside one played card for the Calendar @calendar {rule: how-a-round-works}
+    Calendar deck has 10 cards? @lost
+      [Yes] Pakjesavond is over: you lose the game --> @over
+      [No] Refill hands to 5 cards; the player who played last becomes Sint --> @turn
+  Expansions @expansions {rule: expansions}
+    [Tight Calendar] A 10-card event deck replaces the set-aside cards @tight {rule: tight-calendar}
+    [Wonderful Presents] Special presents (Joker, Double Gift, Telephone) and new cards @wonderful {rule: wonderful-presents}
+    [Rebellious Piets] Sailing cards can move your own Piet instead of the boat @piets {rule: rebellious-piets}
+  Game over @over
+    [New game] --> @turn

@@ -27,6 +27,8 @@ The game ends once all army slots have been used. The player who **owns the most
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns. Each turn has the same three steps: **Move**, **Battle** and **Debrief**. All of these are _optional_.
 
 {{< rules/rules-example id="turn" >}}

@@ -1,0 +1,35 @@
+---
+title: "Queenseat"
+slug: throneless-games-conquer-queenseat-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 4-10
+time: 20
+complexity: light
+tags: political, hidden-roles, social, pandaqi
+source: https://pandaqi.com/throneless-games/conquer/queenseat/
+---
+
+Play a round of Queenseat @turn {rule: gameplay}
+  Vote: secretly pick 1 card from your hand @vote
+    Never the type you see most in your neighbours' hands @restrict
+      (Unless you have no choice) Then reveal all votes --> @winner
+  Most votes on a Princess wins; ties go clockwise from Queenseat @winner
+    Queen takes 1 card of choice as a public card @take
+      Winners choose who receives their card, publicly --> @losers
+  Handle remaining cards from Queenseat clockwise @losers
+    [Execute] Execute the action on your card @action
+      --> @givecard
+    [Swap] Swap places with another player @swap
+      [Anyone but the Queen] Swap seats --> @givecard
+      [The Queen] Only if she has fewer public cards of the winning type than you @queenswap
+        Swap seats --> @givecard
+  The Queen decides who receives your card (public), never herself @givecard
+    --> @end
+  Nobody can vote anymore? @end {rule: objective}
+    [Yes] Whoever is Queen wins --> @score
+    [No] --> @turn
+  You are the Queen and win @score {rule: objective}
+    [New game] --> @turn

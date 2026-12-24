@@ -1,0 +1,36 @@
+---
+title: "Feed the Beast"
+slug: feed-the-beast-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: variable-setup, move-through-all, map-selection, pandaqi
+source: https://pandaqi.com/feed-the-beast/
+---
+
+Take your turn: feed the beast @turn {rule: gameplay}
+  Are all your food tokens forbidden? @skip
+    [Yes] Skip your turn; pay nothing and take no penalty --> @end
+    [No] Place one food token on the beast @pay
+      Higher tiers may substitute for any lower tier --> @menu
+  Does your payment match the Menu? @menu
+    [Yes] Choose: take the reward OR upgrade one of your food tokens @reward
+      Rewards and beast actions apply as written --> @full {rule: beasts--actions}
+    [No] Wrong food: downgrade a food AND draw a new Tier 1 food from the supply @wrong
+  The beast holds 10 or more food tokens? @full
+    [Yes] Swap the Menu for a new one from the market @reset
+      Clear all food back to the supply; refill the market --> @end
+    [No] --> @end
+  Out of food at the end of your turn? @end {rule: objective}
+    [Yes] You win the game --> @win
+    [No] The next player takes a clockwise turn --> @turn
+  You win the game @win {rule: objective}
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Multi-Food Menus] Pay a combination of tokens at once @multi {rule: variant-multi-food-menus}
+    [Advanced Beasts] Beasts gain FURY and FAIL rules @advanced {rule: advanced-beasts}
+    [Save the Princess] Free victims to gain their rules @victims {rule: save-the-princess}

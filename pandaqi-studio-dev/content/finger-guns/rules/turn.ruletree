@@ -1,0 +1,36 @@
+---
+title: "Finger Guns"
+slug: finger-guns-turn
+format: outline
+start: aim
+theme: pandaqi
+direction: down
+players: 2-8
+time: 30
+complexity: light
+tags: party, pandaqi
+source: https://pandaqi.com/finger-guns/
+---
+
+Everyone acts at the same time @aim {rule: gameplay}
+  Count down 3, 2, 1: point a finger gun at another player @gun
+    Count down again: point at a card in front of you or on the table @pick
+      Resolve the round in clockwise order --> @shield
+  Resolve the round in clockwise order @shield
+    Did you pick a Shield card? @is-shield
+      [Yes] Reduce all damage you take by its number; the player you point at can still hit you at full force --> @special
+      [No] Attack card: deal its number as damage to the player you point at --> @special
+  Apply any special card actions @special
+    Everyone removes cards equal to the damage they took --> @remove
+  Remove the lost cards @remove
+    Did you point at a card of your own? @own-card
+      [Yes] That card must be among the cards you remove --> @center
+      [No] --> @center
+  Send the removed cards to the centre @center
+    A card picked from the centre is removed from the game --> @check
+  Check the ending @check {rule: objective}
+    Is anyone dead? @dead
+      [Yes] Most lives left wins (tie: highest possible damage) --> @end
+      [No] The next round starts --> @aim
+  Game over @end
+    [New game] --> @aim

@@ -17,6 +17,8 @@ The game ends when **a player runs out of lives**. The player with the most live
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Play happens in rounds. The Kittyking starts, then take clockwise turns.
 
 {{< rules/rules-example id="turn" >}}

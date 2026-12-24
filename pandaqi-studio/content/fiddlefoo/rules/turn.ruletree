@@ -1,0 +1,30 @@
+---
+title: "Fiddlefoo"
+slug: fiddlefoo-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: shared-map, grid, turn-based, score-and-reset, numbers, pandaqi
+source: https://pandaqi.com/fiddlefoo/
+---
+
+Take your turn: add 1 hand card to the Map @turn {rule: gameplay}
+  Can you place a card? @place
+    [Yes] It must connect, line up with its colour, and not touch it @valid
+    [No] Draw 1 card from the deck --> @end
+  Your new Pair creates a number range and a note difference @pair
+    Others may give you cards inside the range or with that difference @throw
+      Received cards go into your hand --> @end
+  Out of cards at the end of your turn? @end {rule: objective}
+    [Yes] The game ends; you win --> @win
+    [No] The next player takes a clockwise turn --> @turn
+  You win the game @win {rule: objective}
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Safesong] Pairs need distance 3+ to be safe; adjacent colours allowed @safe {rule: variant-safesong}
+    [Wildcard] Purple becomes any colour you want @wild {rule: variant-wildcard}
+    [Cooperative] Everyone wins if every colour pile holds exactly 10 notes @coop {rule: variant-cooperative}

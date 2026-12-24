@@ -24,6 +24,8 @@ The game **ends** as soon as a player's hand is empty. **They win.**
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 From start player, take clockwise turns until done. On your turn, either **PLACE** or **SWAP**. 
 
 {{< rules/rules-example id="turn" >}}

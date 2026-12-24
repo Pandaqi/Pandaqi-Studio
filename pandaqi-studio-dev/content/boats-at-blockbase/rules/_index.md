@@ -18,6 +18,8 @@ The game ends as soon as one player **can't move anymore**. Players calculate th
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns until done. On your turn, draw the current (Tetris) **shape**.
 
 * It can't overlap with any existing shapes.

@@ -39,3 +39,12 @@
     {{ if not hugo.IsDevelopment }}{{ $vendor_rulebook = $vendor_rulebook | fingerprint }}{{ end }}
     <script defer src="{{ $vendor_rulebook.RelPermalink }}"></script>
 {{ end }}
+
+{{/* Only pages whose rulebook bundle reaches for the rules-aid adapter pay for this bundle (~340 KB):
+      a rulebook without a decision tree never mentions PQ_RULES_AID_RULEBOOK, so it never loads it. */}}
+{{ if strings.Contains $content "PQ_RULES_AID_RULEBOOK" }}
+    {{ $vendor_aid_opts := dict "format" "iife" "minify" (not hugo.IsDevelopment) "targetPath" "/lib/vendor/pq-rules-aid.js" "target" "es2019" }}
+    {{ $vendor_aid := resources.Get "/lib/vendor/pq-rules-aid-global.ts" | js.Build $vendor_aid_opts }}
+    {{ if not hugo.IsDevelopment }}{{ $vendor_aid = $vendor_aid | fingerprint }}{{ end }}
+    <script defer src="{{ $vendor_aid.RelPermalink }}"></script>
+{{ end }}

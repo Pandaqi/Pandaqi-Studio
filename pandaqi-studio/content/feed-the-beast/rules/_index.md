@@ -21,6 +21,8 @@ The game ends when a player ends theit turn **without food**. They win!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 From start player, take clockwise turns until the game ends.
 
 On your turn, **feed the beast!**

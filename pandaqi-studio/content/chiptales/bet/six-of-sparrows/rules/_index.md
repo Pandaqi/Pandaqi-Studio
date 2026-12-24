@@ -21,6 +21,8 @@ You can keep playing rounds as long as you like, but a recommended target is **5
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Every round has three simple phases: **preparing**, **dealing** and **scoring**.
 
 {{< rules/rules-example id="turn" >}}

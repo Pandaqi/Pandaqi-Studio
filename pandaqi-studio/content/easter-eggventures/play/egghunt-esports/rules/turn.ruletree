@@ -1,0 +1,35 @@
+---
+title: "Egghunt Esports"
+slug: easter-eggventures-play-egghunt-esports-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-8
+time: 30
+complexity: light
+tags: shared-map, set-collection, movement, pandaqi
+source: https://pandaqi.com/easter-eggventures/play/egghunt-esports/
+---
+
+Take a clockwise turn with 3 actions @turn {rule: gameplay}
+  Move: shift one pawn a step to the next row or column @move
+  Search: peek at the egg under a tile your pawns look at @search
+    Another pawn points there too? @shared
+      [Yes] Reveal the egg to its owner as well --> @actions
+      [No] Keep it to yourself --> @actions
+  Collect: take the egg under your pawns' intersection @collect
+    Negative, or the next valid egg of its type? @legal
+      [Yes] Keep it in a secret pile --> @actions
+      [No] Positive eggs must be collected in order --> @actions
+  Actions left this turn? @actions
+    [Yes] Pick another action --> @turn
+    [No] --> @leave
+  Have 3+ eggs and want to leave the arena? @leave
+    [No] The next player takes a turn --> @turn
+    [Yes] Remove your pawns; Searches stop for everyone --> @over
+  All eggs collected or only one player left? @over {rule: objective}
+    [Yes] Highest scoring eggs wins --> @win
+    [No] --> @turn
+  Highest scoring eggs wins @win {rule: objective}
+    [New game] --> @turn

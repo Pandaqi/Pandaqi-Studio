@@ -28,6 +28,8 @@ The game ends as soon as **2 or fewer Persons remain** (unscored) at the start o
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Play happens in rounds. Rounds have two phases: PLAY and WALK.
 
 _What's the general idea?_ During the game, players create a row of cards in front of them. (They decorate their home.) You need that to attract Persons and ask them to stop at your beautiful front door.

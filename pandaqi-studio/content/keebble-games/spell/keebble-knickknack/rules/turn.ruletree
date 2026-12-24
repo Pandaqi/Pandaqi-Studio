@@ -1,0 +1,37 @@
+---
+title: "Keebble: Knickknack"
+slug: keebble-games-spell-keebble-knickknack-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-5
+time: 60
+complexity: medium
+tags: grid, shared-map, language, pandaqi
+source: https://pandaqi.com/keebble-games/spell/keebble-knickknack/
+---
+
+Pick any option the device shows @turn {rule: gameplay}
+  [Letter] Write the shown letters in empty cells @letter {rule: letter}
+    Mark your icon top left and the value bottom right
+      Question mark is any letter; exclamation overwrites one of your own --> @score
+  [Wall] Mark an empty edge so cells stop being adjacent @wall {rule: wall}
+    --> @score
+  [Start Player] You start the next round @start {rule: start-player}
+    --> @score
+  [Points] Take the shown points @points {rule: points}
+    --> @score
+  New valid words created? @score {rule: scoring}
+    [Yes] Sum letter values; other owners score too @words
+      Negative total? @neg
+        [Yes] Score nothing --> @end
+        [No] Add the points --> @end
+    [No] --> @end
+  Only one option left? @end {rule: gameplay}
+    [Yes] The round ends; did the interface announce the last round? @over {rule: objective}
+      [Yes] Most points wins --> @win
+      [No] The interface starts the next round --> @turn
+    [No] The next player takes a turn --> @turn
+  Most points wins @win
+    [New game] --> @turn

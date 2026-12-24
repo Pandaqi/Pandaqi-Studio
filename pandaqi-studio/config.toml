@@ -25,10 +25,13 @@ enableRobotsTXT = true
 [pagination]
   pagerSize = 5
 
-# The two frameworks this site is built on are npm packages now (@pandaqi/pq-game-material and
-# @pandaqi/pq-rulebook). Hugo can only `resources.Get` / `js.Build` files inside its own component
-# folders, so their published `dist` folders are mounted into assets/lib: the URLs stay
-# `/lib/pq-game-material/...`, while the code itself only exists in node_modules.
+# The frameworks this site is built on are npm packages (@pandaqi/pq-game-material, @pandaqi/pq-rulebook
+# and @pandaqi/pq-rules-aid; the first two bundle @pandaqi/pq-webprint for PDF writing/pagination). Hugo
+# can only `resources.Get` / `js.Build` files inside its own component folders, so their published `dist`
+# folders are mounted into assets/lib: the URLs stay `/lib/pq-game-material/...`, while the code
+# itself only exists in node_modules. pq-rules-aid also ships Hugo partials and shortcodes (the `ruletree`
+# shortcode that turns a `.ruletree` page resource into a <pq-rules-aid> element), so its `dist/hugo`
+# folder is mounted as a layouts component too.
 #
 # The site's own folders are listed explicitly beside the two package mounts rather than leaning on
 # how Hugo merges module.mounts with its defaults, which has changed between versions.
@@ -52,6 +55,12 @@ enableRobotsTXT = true
   [[module.mounts]]
     source = "node_modules/@pandaqi/pq-rulebook/dist"
     target = "assets/lib/pq-rulebook"
+  [[module.mounts]]
+    source = "node_modules/@pandaqi/pq-rules-aid/dist"
+    target = "assets/lib/pq-rules-aid"
+  [[module.mounts]]
+    source = "node_modules/@pandaqi/pq-rules-aid/dist/hugo"
+    target = "layouts"
 
 [outputs]
   home = ["HTML", "RSS", "LLMS"]

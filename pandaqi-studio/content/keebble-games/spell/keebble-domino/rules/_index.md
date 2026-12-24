@@ -34,6 +34,8 @@ Empty cells are just empty, not a wildcard. Regard them as if it's an empty unfi
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns. On your turn, **place**, **score**, and then **refill your hand**.
 
 {{< rules/rules-example id="turn" >}}

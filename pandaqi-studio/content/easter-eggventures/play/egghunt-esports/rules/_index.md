@@ -21,6 +21,8 @@ The game **ends** as soon as all eggs have been collected _or_ one player is lef
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Begin with the start player, then take clockwise turns until done.
 
 On your turn, take **3 actions**. The possible actions are ...

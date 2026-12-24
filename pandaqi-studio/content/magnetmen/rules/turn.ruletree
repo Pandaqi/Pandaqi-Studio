@@ -1,0 +1,31 @@
+---
+title: "Magnetmen"
+slug: magnetmen-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-4
+time: 20
+complexity: light
+tags: set-collection, shared-map, high-score, pandaqi
+source: https://pandaqi.com/magnetmen/
+---
+
+Take a clockwise turn and collect a square @turn {rule: gameplay}
+  Pick an unused square @pick
+    Check the repel rule for that icon @repel
+      [None owned] Any square is fine --> @mark
+      [One owned] Not horizontally next to it --> @mark
+      [Two owned] Not horizontally or vertically next to it --> @mark
+      [Three or more] Not next to it in any direction --> @mark
+  Cross out the square and draw the icon in an empty inventory slot @mark
+    Inventory full or four of one type? You take no more turns
+  Nobody can take a move anymore? @over {rule: objective}
+    [Yes] Sum the values of your collected Magnetmen --> @score
+    [No] The next player takes a turn --> @turn
+  Sum the values of your collected Magnetmen @score
+    Highest score wins
+    [New game] --> @turn
+  Advanced rules: destroy an unused square instead @destroy {rule: advanced-rules}
+    Scratch it out entirely; it is removed and no longer repels

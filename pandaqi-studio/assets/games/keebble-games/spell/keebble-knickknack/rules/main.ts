@@ -1,6 +1,7 @@
 import { KEEBBLE_TYPES } from "games/keebble-games/shared/dict";
 import { OPTIONS } from "../game/dict";
-import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { rand } from "@pandaqi/pq-game-material";
 
 const KEEBBLE_LETTER_VALUES = 

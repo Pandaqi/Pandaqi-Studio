@@ -42,6 +42,8 @@ Count the **secret cards** in the Teller's hand. The animal that appears **most 
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Gameplay happens in rounds, played _simultaneously_. 
 
 Each round,

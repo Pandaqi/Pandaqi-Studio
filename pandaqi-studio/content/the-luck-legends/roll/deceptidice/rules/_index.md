@@ -18,6 +18,8 @@ The game **ends** as soon as somebody has **only 3 cards left**. Rank players ba
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 {{< rules/rules-example id="turn" >}}
 
 Gameplay happens in simultaneous rounds.

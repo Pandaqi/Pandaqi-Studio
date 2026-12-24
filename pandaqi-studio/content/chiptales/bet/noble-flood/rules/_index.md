@@ -18,6 +18,8 @@ Players sum the scores on all their contracts. A faceup contract scores its _plu
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Play happens in rounds. Each round has three simple phases: DEAL, PLAY and SCORE. 
 
 {{< rules/rules-example id="turn" >}}

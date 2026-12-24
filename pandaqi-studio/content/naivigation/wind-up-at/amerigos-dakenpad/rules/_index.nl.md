@@ -31,6 +31,8 @@ Ondanks de insteek van samenwerking mag je **nooit je exacte handkaarten communi
 
 ## Spelverloop
 
+{{< ruletree src="turn.nl.ruletree" >}}
+
 Iedereen speelt **tegelijkertijd één kaart**. Zodra iedereen een geheime kaart heeft gekozen, onthul je ze allemaal.
 
 {{% rules/rules-remark %}}

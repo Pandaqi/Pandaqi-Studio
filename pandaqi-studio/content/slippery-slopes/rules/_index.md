@@ -22,6 +22,8 @@ You can also play **competitively**: split the players into two teams, those wit
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns. Each turn has two simple steps: **change sliders** and **communicate**.
 
 {{% rules/rules-remark %}}

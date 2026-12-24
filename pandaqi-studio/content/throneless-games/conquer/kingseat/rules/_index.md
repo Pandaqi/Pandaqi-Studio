@@ -34,6 +34,8 @@ Reveal the **Tell** and count the votes. The Prince with the most votes wins. Al
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Rounds are played _simultaneously_. They have two simple phases: **Give Cards** and **Vote**.
 
 **Give Cards**: all players give away 1 card to their neighbor. The direction alternates between left neighbor and right neighbor (per round).

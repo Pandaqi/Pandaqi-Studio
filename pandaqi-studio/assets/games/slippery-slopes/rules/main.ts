@@ -1,4 +1,4 @@
-import { loadRulebook } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { ACTIONS } from "../shared/dict";
 
 const CONFIG_RULEBOOK = 

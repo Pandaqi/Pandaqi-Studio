@@ -28,6 +28,8 @@ The game ends when **only one player is left**. They win!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Most treacherous player starts. Take clockwise turns until done.
 
 ### On Your Turn

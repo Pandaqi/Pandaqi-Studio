@@ -1,0 +1,35 @@
+---
+title: "Mapped Out"
+slug: mapped-out-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-5
+time: 30
+complexity: light
+tags: fixed-order, shared-map, grid, turn-based, pandaqi
+source: https://pandaqi.com/mapped-out/
+---
+
+Take a clockwise turn playing a map tile @turn {rule: create-the-map}
+  Add a tile from your hand to the shared map @place
+  Execute the tile's place action on any Movement Cards @action
+    [Reveal] Reveal the Movement Card at the shown position
+    [Swap] Swap the Movement Card at the shown position with another
+    [Study] Secretly look at that many Movement Cards
+  Draw a new map tile into your hand @draw
+  Has someone revealed all their Movement Cards? @phase {rule: create-the-map}
+    [No] The next player plays a tile --> @turn
+    [Yes] --> @walk
+  Walk over the map, following your Movement Cards left to right @walk {rule: walk-over-it}
+    Reveal any cards that are still unrevealed
+    Move your pawn according to each card @move
+  Which fish type did you visit the most? @fish
+    That type scores 1 point per fish on the tiles you visited @scoring
+  Highest score wins @score {rule: objective}
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Muddled Waters] Walk simultaneously and interact; score with a score pile @muddled {rule: muddled-waters}
+    [Lands Unknown] Map tiles with On Play, On Visit and On Score actions @lands {rule: lands-unknown}
+    [Unclear Instructions] Movement Cards that trigger an action when revealed @unclear {rule: unclear-instructions}

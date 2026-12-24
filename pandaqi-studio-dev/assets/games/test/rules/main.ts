@@ -1,4 +1,5 @@
-import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
+import type { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { getMaterialDataForRulebook, Vector2 } from "@pandaqi/pq-game-material";
 
 const DATA =

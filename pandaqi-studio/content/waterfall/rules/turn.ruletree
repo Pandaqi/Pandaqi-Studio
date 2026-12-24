@@ -1,0 +1,32 @@
+---
+title: "Waterfall"
+slug: waterfall-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: shared-map, high-score, fast-paced, movement, pandaqi
+source: https://pandaqi.com/waterfall/
+---
+
+Take a clockwise turn: play cards, then fall @turn {rule: gameplay}
+  PLAY: play as many hand cards as you want @play
+    [No tile in hand] Move 1 space, draw a tile, turn ends --> @end
+    Their numbers sum to the spaces you may fall --> @pick
+  FALL: pick one of the two tiles below you (not another player's tile, unless both are blocked) @pick
+    [Empty] You exited the waterfall; reset to the top, turn over --> @end
+    [Tile] Execute its action @action {rule: actions}
+      [Add] Place 1 hand tile next to an existing tile --> @left
+      [Draw] Draw 3 tiles from the deck --> @left
+      [Score] Score up to 2 hand tiles matching visited gemstones --> @left
+  Spaces left to fall? @left
+    [Yes] Pick the next tile below --> @pick
+    [No] Turn over --> @end
+  Waterfall has 20+ tiles or the deck is empty? @end {rule: objective}
+    [Yes] Sum your scored tiles; highest score wins --> @won
+    [No] The next player takes a turn --> @turn
+  Highest score wins @won
+    [New game] --> @turn

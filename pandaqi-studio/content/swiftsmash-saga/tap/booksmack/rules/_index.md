@@ -14,6 +14,8 @@ The game ends when everyone is **out of (hand) cards**. Every card in your _Libr
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 {{< rules/rules-example id="turn" >}}
 
 Gameplay happens in _rounds_. There are no turns: everyone plays _at the same time_.

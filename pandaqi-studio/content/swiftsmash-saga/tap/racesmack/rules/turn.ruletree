@@ -1,0 +1,38 @@
+---
+title: "Racesmack"
+slug: swiftsmash-saga-tap-racesmack-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: medium
+tags: simultaneous-turns, fast-paced, numbers, contracts, pandaqi
+source: https://pandaqi.com/swiftsmash-saga/tap/racesmack/
+---
+
+Play a simultaneous round @turn {rule: gameplay}
+  Everyone secretly places a card, then reveals at the same time facing away @reveal
+  Find the correct card @correct
+    [Rule Card played] The highest Rule Card sets the rule @rule
+    [No Rule Cards] A card showing the most common symbol is correct; if none: tap your own card @default
+  Everyone taps a card; tapping one already tapped is allowed @tap
+  Once all but one player tapped, the round ends @end
+    [Correct] Win your own card into your Race @win
+    [Incorrect] Lose 1 card from your Race @lose
+    Leftover cards go to the fastest correct tapper @leftover
+  Does your highest Finish Card have its requirements met? @finish {rule: objective}
+    [Yes] You win the game --> @won
+    [No] Deck empty? @deck
+      [Yes] Most cards in your Race wins --> @won
+      [No] Next round --> @turn
+  You win @won
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Noise Canceling] Exactly 1 Rule Card applies; else use default rules @noise {rule: variant-noise-canceling-easier}
+    [Racing Rules] 9 Rule Cards set a new default rule each round @racing {rule: variant-racing-rules}
+    [Time Penalty] Pick a penalty for tapping wrong @penalty {rule: variant-time-penalty}
+    [Tiebreaker] Ties break by most common colour, then most shapes @tie {rule: variant-tiebreaker-harder}
+    [After You] Turn-based: smash once someone reveals a Rule Card @afteryou {rule: variant-after-you}
+    [Shifting Gears] Cards show quantity in different ways @gears {rule: expansion-shifting-gears}

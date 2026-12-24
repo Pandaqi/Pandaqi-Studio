@@ -26,6 +26,8 @@ The game ends when a player has accrued **25 points (or more)**. They win!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 From start player, take clockwise turns. Each turn has three simple phases: _propose_, _vote_ and _collect_.
 
 {{< rules/rules-example id="turn" >}}

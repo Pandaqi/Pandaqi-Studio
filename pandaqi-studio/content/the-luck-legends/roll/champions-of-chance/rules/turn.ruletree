@@ -1,0 +1,31 @@
+---
+title: "Champions of Chance"
+slug: the-luck-legends-roll-champions-of-chance-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-6
+time: 20
+complexity: light
+tags: dice, battle, numbers, fast-paced, pandaqi
+source: https://pandaqi.com/the-luck-legends/roll/champions-of-chance/
+---
+
+Take a clockwise turn and wage one battle @turn {rule: gameplay}
+  Pick any other player as your opponent @opponent
+    They pick a number from 2 to 6 @number
+      Both players select that many cards from their deck as their die
+        Fewer cards than that? Use your entire deck
+          You pick the challenge: highest or lowest --> @challenge
+  Both battlers shuffle their die and reveal one random card @challenge
+    Best result (highest or lowest, as chosen) wins the battle? @battle
+      [One winner] They discard their revealed card; the loser keeps theirs --> @end
+      [Tie] Both discard 1 card of choice and draw a new one from the deck --> @end
+  Is a player out of cards? @end {rule: objective}
+    [Yes] That player wins the game
+    [No] The next player takes a turn --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Variants] Create your die blind, or see it before choosing @variants {rule: variants}
+    [Victory Dice] Collect won cards and score their dice icons @victory {rule: victory-dice}
+    [Wacky Numbers] Cards with special actions trigger after the battle @wacky {rule: wacky-numbers}

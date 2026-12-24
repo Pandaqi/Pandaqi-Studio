@@ -1,0 +1,31 @@
+---
+title: "Sharopoly"
+slug: sharopoly-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 60
+complexity: medium
+tags: economic, pandaqi, property, trading
+source: https://pandaqi.com/sharopoly/
+---
+
+Take your turn @turn {rule: gameplay}
+  At any moment: upgrade a full colour set or trade tangible goods @trade {rule: upgrading--trading}
+  Take your move: your current square gives the number of spaces @move
+    Cross out your icon and draw it in a free movement slot at the destination @land
+      No free movement slot? Skip to the next square until you can land --> @land
+  What kind of square is the destination? @square
+    [Property, owned] Pay the rent to its owner @pay {rule: handling-money}
+      Next player's turn --> @end
+    [Property, unowned] Buy it at the price, or decline @buy {rule: buying-property}
+      [Buy] Pay the price and draw your icon in an owner slot --> @end
+      [Decline] Auction it to the highest bidder (no bids: nothing happens) --> @end
+    [Crossroads] Execute the action in the centre closest to you --> @end
+  End of game? @end
+    [Someone is bankrupt, nobody can move, or a money square is used up] Count money plus rent of owned properties --> @score {rule: objective}
+    [No] The next player takes a turn --> @turn
+  Highest score wins @score
+    [New game] --> @turn

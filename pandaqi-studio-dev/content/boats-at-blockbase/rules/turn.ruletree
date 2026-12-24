@@ -1,0 +1,30 @@
+---
+title: "Boats at Blockbase"
+slug: boats-at-blockbase-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 20
+complexity: light
+tags: drawing, pandaqi, spatial
+source: https://pandaqi.com/boats-at-blockbase/
+---
+
+Take a clockwise turn and draw the current Tetris shape @turn {rule: gameplay}
+  Can you place the shape? @place
+    [Yes] It must connect with a previous shape of yours @connect
+      No overlap, inside the bounds and off the holes @legal
+        Draw the shape --> @end
+    [No] Restart at a new anchor square, if possible @restart
+      [Then] End your turn --> @end
+  End your turn @end
+    Any player unable to move? @over {rule: objective}
+      [Yes] Count the squares you encircled; highest score wins --> @score
+      [No] The next player draws the shape --> @turn
+  Count the squares you encircled @score
+    [New game] --> @turn
+  Upgrades @upgrades
+    [Solo Ships] Everyone plays simultaneously on a separate map @solo {rule: variant-solo-ships}
+    [New Routes] Follow the PATHERS and LIMITERS printed on the paper @routes {rule: expansion-new-routes}

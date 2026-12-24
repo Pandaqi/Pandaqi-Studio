@@ -1,0 +1,44 @@
+---
+title: "Nine Lives: Tricksy Kittens"
+slug: the-outnumbered-series-count-to-nine-lives-tricksy-kittens-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-9
+time: 45
+complexity: medium
+tags: trick-taking, bidding, numbers, pandaqi
+source: https://pandaqi.com/the-outnumbered-series/count-to/nine-lives-tricksy-kittens/
+---
+
+Play a round: bidding, playing, scoring @turn {rule: gameplay}
+  Bid: everyone secretly places one card facedown @bid {rule: bidding}
+    Its number is how many tricks you expect to win @expect
+    Reveal the bids; bidders with the same suit are a team this round @teams
+  Play tricks until everyone is out of cards @tricks {rule: playing}
+    The Kittykeeper leads any card; its suit is the leading suit @lead
+    The suit of the Kittykeeper's bid card is the trump @trump
+    On your turn, match the leading suit if you can @follow
+    Who wins the trick? @resolve
+      [A trump was played] The highest trump wins --> @trickwin
+      [Otherwise] The highest card of the leading suit wins --> @trickwin
+    Cards in the suit of their own bid are ignored; all ignored means the Kittykeeper wins @ignored
+    The winner takes the trick and becomes the new Kittykeeper @trickwin
+      [More cards left] Lead the next trick --> @tricks
+      [No cards left] --> @score
+  Scoring @score {rule: scoring}
+    Won exactly as many tricks as you bid? @hit
+      [Yes] Score your bid card as a life @life
+        --> @team
+      [No] No lives this round @nothing
+        --> @team
+    In a team? Your combined wins must match your combined bids (ignored if everyone is a team) @team
+      [Yes] Team players may score too --> @check
+      [No] Only exact bidders score --> @check
+    Reached 9+ lives? @check {rule: objective}
+      [Yes] The player with the most lives wins @won
+      [No] Play the next round --> @turn
+  After your first game @after {rule: after-your-first-game}
+    [Powers] Pay cards from your row to trigger their power, one per trick @powers {rule: powers}
+    [Black Cat] The crowns suit is wild and swaps highest for lowest @black {rule: black-cat}

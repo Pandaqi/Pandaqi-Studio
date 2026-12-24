@@ -1,0 +1,38 @@
+---
+title: "Chaos Contract"
+slug: the-luck-legends-roll-chaos-contract-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-5
+time: 30
+complexity: medium
+tags: dice, contracts, numbers, high-score, pandaqi
+source: https://pandaqi.com/the-luck-legends/roll/chaos-contract/
+---
+
+Take a turn: pick one Contract from the center @turn {rule: gameplay}
+  Refill the display to 5 Contracts from the deck
+    Ask other players to join as Souls (they accept or refuse)
+      Turnout = the number of Souls entering the contract
+        Execute the challenge written on the contract --> @execute
+  Execute the challenge written on the contract @execute {rule: contracts}
+    Roll in clockwise order, starting from the active player
+      Special powers trigger when rolled, but only if you are not alone
+        Pass the challenge? @pass
+          [Yes] Take the reward listed on the contract --> @reward
+          [No] Take the penalty listed on the contract --> @reward
+  Apply the reward or penalty, multiplied by the Turnout @reward
+    Distribute it over all Souls; with Turnout above 1, no one gets everything
+      [SCORE get] Take Contract cards into your facedown score pile --> @end
+      [SCORE lose] Return a random scored Contract to the deck --> @end
+      [CARD get] Draw a card from the deck into your hand --> @end
+      [CARD lose] Discard any card from your hand --> @end
+  Scored 6(+) Contracts? @end {rule: objective}
+    [Yes] You win the game
+    [No] The next player takes a turn --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Variants] Easier contracts, forced cooperation or star scoring @variants {rule: variants}
+    [Lost Souls] Forced Turnouts and battles against another player @lost {rule: expansion-lost-souls}
+    [Devilish Numbers] Wildcards, Duo cards and special powers @devil {rule: expansion-devilish-numbers}

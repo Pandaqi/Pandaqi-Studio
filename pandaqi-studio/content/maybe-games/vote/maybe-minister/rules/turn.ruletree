@@ -1,0 +1,32 @@
+---
+title: "Maybe Minister"
+slug: maybe-games-vote-maybe-minister-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-6
+time: 60
+complexity: heavy
+tags: voting, income, simultaneous-turns, pandaqi
+source: https://pandaqi.com/maybe-games/vote/maybe-minister/
+---
+
+Take a clockwise turn: propose, vote, collect @turn {rule: gameplay}
+  Propose: place 2-5 cards faceup from your hand @propose {rule: propose}
+    Refill your hand to 5 only when it is empty --> @vote
+  Vote: everyone secretly picks a Vote from their won cards, then reveals @vote {rule: vote}
+    Majority NO? @result
+      [Yes] Rejected: discard law cards; sort voters high to low --> @take
+      [No] Accepted: law cards become rules; sort voters low to high --> @take
+  In that order, everyone takes 1 card each (cycle until all are taken) @take
+    Green side up if accepted, red side up if rejected --> @collect
+  Collect: sum the icons on your support cards @collect {rule: collect}
+    Above 0 draw that many Votes; below 0 lose that many @votes
+      May discard a resource card for +2 Votes; always end with at least 1 Vote @keep
+        Store votes on cards you won, up to their limit --> @end
+  Reached 25 points? @end {rule: objective}
+    [Yes] You win the game --> @win
+    [No] The next player proposes --> @turn
+  You win @win
+    [New game] --> @turn

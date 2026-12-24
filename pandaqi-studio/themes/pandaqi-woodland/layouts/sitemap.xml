@@ -7,7 +7,8 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	{{- range .Pages }}
-		{{- if and (not .Params.noindex) (ne .Type "game") (ne .Type "board") (ne .Kind "404") }}
+		{{- $thin_taxonomy := and (or (eq .Kind "term") (eq .Kind "taxonomy")) (lt (len .Pages) 2) -}}
+		{{- if and (not .Params.noindex) (ne .Type "game") (ne .Type "board") (ne .Kind "404") (not $thin_taxonomy) }}
 	<url>
 		<loc>{{ .Permalink }}</loc>
 			{{- if not .Lastmod.IsZero }}

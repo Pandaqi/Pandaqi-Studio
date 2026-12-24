@@ -1,0 +1,39 @@
+---
+title: "Boot op Stoom"
+slug: naivigation-wind-up-at-boot-op-stoom-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-8
+time: 30
+complexity: light
+tags: samenwerken, gedeelde-kaart, set-collectie, pandaqi
+source: https://pandaqi.com/naivigation/wind-up-at/boot-op-stoom/
+---
+
+Neem een beurt met de klok mee, te beginnen bij de Sint @turn {rule: spelverloop}
+  Plaats één handkaart onder een lege positie van de Stoomrij @play
+    Normaal gedekt; open als de positie een oogje heeft @faceup
+    Is de hele Stoomrij gevuld? @filled
+      [Nee] De volgende speler is aan de beurt --> @turn
+      [Ja] De startspeler onthult en voert de kaarten van links naar rechts uit @execute
+        Vaarkaarten laten de Stoomboot varen (van het bord varen kan niet) @sail {rule: kaarten}
+        Stoombootkaarten maken de Stoomrij langer of korter (korter als de kaart niet aansluit) @row
+        Pakjeskaarten wachten in de Stoomrij om bezorgd te worden @present
+        Geland op een huis met de gewenste pakjes eerder in de Stoomrij? @deliver
+          [Ja] Bezorg de pakjes, haal ze weg en draai de huistegel om @delivered
+            Alle pakjes bezorgd? @won {rule: doel}
+              [Ja] Jullie winnen samen --> @over
+              [Nee] --> @calendar
+          [Nee] --> @calendar
+  Einde ronde: leg één gespeelde kaart opzij voor de Kalender @calendar {rule: spelverloop}
+    Heeft de Kalenderstapel 10 kaarten? @lost
+      [Ja] Pakjesavond is voorbij: je verliest het spel --> @over
+      [Nee] Vul handen aan tot 5 kaarten; wie het laatst speelde wordt Sint --> @turn
+  Uitbreidingen @expansions {rule: uitbreidingen}
+    [Krappe Kalender] Een stapel van 10 gebeurteniskaarten vervangt de opzijgelegde kaarten @tight {rule: krappe-kalender}
+    [Prachtige Pakjes] Bijzondere pakjes (Joker, Dubbelcadeau, Telefoon) en nieuwe kaarten @wonderful {rule: prachtige-pakjes}
+    [Rebelse Pietjes] Vaarkaarten mogen je eigen Piet verplaatsen in plaats van de boot @piets {rule: rebelse-pietjes}
+  Spel afgelopen @over
+    [Nieuw spel] --> @turn

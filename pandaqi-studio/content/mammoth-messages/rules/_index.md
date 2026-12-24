@@ -14,6 +14,8 @@ The game ends after 10 rounds. Collectively score as many points as possible!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 On your turn, 
 * Draw 1 random **Word Tile** and display it for everyone to see. They show **10 words** (numbered and colored).
 * Draw 10 random **Cave Drawings**.

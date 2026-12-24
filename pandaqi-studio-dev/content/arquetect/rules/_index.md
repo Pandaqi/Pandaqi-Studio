@@ -18,6 +18,8 @@ The game ends when all players are "done" (explained below). Calculate your scor
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns until done. On your turn, take **one** of two actions.
 
 * **Gift**: insert one card from your hand anywhere into another player's hand

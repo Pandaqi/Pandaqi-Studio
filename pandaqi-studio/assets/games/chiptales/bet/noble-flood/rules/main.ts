@@ -1,5 +1,6 @@
 import { clamp, lerp, getMaterialDataForRulebook, shuffle, fromArray, rand } from "@pandaqi/pq-game-material";
-import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { CONFIG } from "../shared/config";
 import { CardType } from "../shared/dict";
 import Board from "./board";

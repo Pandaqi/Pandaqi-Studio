@@ -14,6 +14,8 @@ Het spel eindigt zodra je niet meer genoeg kaarten kan uitdelen om een ronde te 
 
 ## Spelverloop
 
+{{< ruletree src="turn.nl.ruletree" >}}
+
 Het spel verloopt in rondes met twee stappen: BIEDEN en SCOREN.
 
 {{< rules/rules-example id="turn" >}}

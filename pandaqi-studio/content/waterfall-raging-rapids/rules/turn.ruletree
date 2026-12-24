@@ -1,0 +1,33 @@
+---
+title: "Waterfall: Raging Rapids"
+slug: waterfall-raging-rapids-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: shared-map, high-score, fast-paced, movement, pandaqi
+source: https://pandaqi.com/waterfall-raging-rapids/
+---
+
+Take a clockwise turn: place your pawn at the top, then fall @turn {rule: gameplay}
+  Fall from tile to tile, following one water path downward @fall
+    Execute the action of each tile you pass @action {rule: actions}
+      [Add] Place a hand tile next to an existing tile with matching water paths --> @next
+      [Draw] Draw 2 cards from the deck --> @next
+      [Score] Score 1 hand tile matching this tile's gemstone --> @next
+    Pick your next tile below @next
+      [Free] Continue falling --> @fall
+      [Occupied] Pick a free path instead; share only if all paths are blocked --> @fall
+  Your turn ends once you exit the waterfall or get stuck @end
+    Waterfall has 20+ tiles or the deck is empty? @over {rule: objective}
+      [Yes] Sum the points on your scored tiles; highest score wins --> @won
+      [No] The next player takes a turn --> @turn
+  Highest score wins @won
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Pyramids] Build the waterfall in a strict pyramid shape @pyramids {rule: variant-pyramids}
+    [Crowdy Currents] Easier rules without resets or blocking @crowdy {rule: variant-crowdy-currents}
+    [Droplets with Demands] Gated tiles require meeting a condition @gates {rule: expansion-droplets-with-demands}

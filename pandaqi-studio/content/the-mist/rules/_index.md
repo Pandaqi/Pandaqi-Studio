@@ -14,6 +14,8 @@ The game ends as soon as **all players are out**. Each player checks the entire 
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 ### Simple Rules
 
 Take clockwise turns. On your turn, always do the same thing: **take one step**. 

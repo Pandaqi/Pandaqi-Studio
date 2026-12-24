@@ -24,6 +24,8 @@ The game ends when the interface says so. (It gives a warning beforehand.) The p
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 The device shows a list of options. On your turn, **pick any option**!
 
 Tap it. Execute the option. If you created new words, [**score them**](#scoring).

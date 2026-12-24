@@ -43,8 +43,7 @@ const createPremadeGame = async (images:HTMLImageElement[]) =>
 		pb.addImage(img);
 	}
 
-	const pdfParams = { customFileName: "[Pirate Drawingbeard] Premade Game" };
-	pb.downloadPDF(pdfParams);
+	await pb.downloadPDF("[Pirate Drawingbeard] Premade Game");
 }
 
 export { downloadHintsZip, createPremadeGame }

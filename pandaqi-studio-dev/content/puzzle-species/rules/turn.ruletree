@@ -1,0 +1,34 @@
+---
+title: "Puzzle Species"
+slug: puzzle-species-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-4
+time: 30
+complexity: medium
+tags: card, puzzle, pandaqi
+source: https://pandaqi.com/puzzle-species/
+---
+
+Take a clockwise turn @turn {rule: gameplay}
+  Play a combo of 2 cards whose puzzle pieces fit together @combo {rule: on-your-turn}
+    [Cannot play or do not want to] Draw 2 cards and end your turn --> @end
+    Place the combo in front of you: it can be attacked later @place
+      Attack another player with the combo --> @attack
+  Attack another player with the combo @attack
+    Is your combo's STRENGTH higher than the HEALTH of one of their combos? @beats
+      [Yes] Their combo disappears --> @loot
+      [No] Nothing is taken --> @end
+  Take one card from the broken combo @loot
+    Place it faceup on top of your Puzzle Pile; discard the other --> @end
+  End your turn @end
+    Does a Puzzle Pile have 10 cards, or is the deck empty? @over {rule: objective}
+      [Yes] Score your Puzzle Pile --> @score
+      [No] The next player takes a turn --> @turn
+  Score your Puzzle Pile @score {rule: scoring}
+    Divide it into pairs from the top @pairs
+      Each pair scores the total CUTENESS it has --> @stop
+  Highest score wins @stop
+    [New game] --> @turn

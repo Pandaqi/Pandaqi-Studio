@@ -1,6 +1,7 @@
 
 import { getMaterialDataForRulebook, shuffle } from "@pandaqi/pq-game-material";
-import { InteractiveExampleSimulator, loadRulebook } from "@pandaqi/pq-rulebook";
+import { InteractiveExampleSimulator } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import Tile from "../game/tile";
 import { CONFIG } from "../shared/config";
 import { ACTIONS, PAWNS } from "../shared/dict";

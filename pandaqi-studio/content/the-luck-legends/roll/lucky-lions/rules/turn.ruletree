@@ -1,0 +1,28 @@
+---
+title: "Lucky Lions"
+slug: the-luck-legends-roll-lucky-lions-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-6
+time: 20
+complexity: light
+tags: dice, battle, fast-paced, high-score, pandaqi
+source: https://pandaqi.com/the-luck-legends/roll/lucky-lions/
+---
+
+Take a clockwise turn: wage one battle @turn {rule: gameplay}
+  Pick one Zoo Card from the display, then refill it
+    Pick any other player as your opponent
+      Both players shuffle their die and reveal one random card --> @cycle
+  Follow the Zoo Card's cycle to see whose animal is most valuable @cycle {rule: zoo-cards}
+    [One winner] They take the Zoo Card faceup in front of them --> @end
+    [Tie] Active player decides who discards 1 card (never their last) and who takes the Zoo Card --> @end
+  Anyone has 10(+) points? @end {rule: objective}
+    [Yes] They win the game
+    [No] The next player takes a turn --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Variants] Smaller dice, no shuffle, or draw cards instead @variants {rule: variants}
+    [Busy Zoo] Zoo Cards where every player battles @busy {rule: busy-zoo}
+    [Wild Animals] Animal cards with their own powers @wild {rule: wild-animals}

@@ -1,0 +1,31 @@
+---
+title: "Hold my Bear"
+slug: hold-my-bear-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-8
+time: 10
+complexity: medium
+tags: numbers, follow, modular, hand-management, pandaqi
+source: https://pandaqi.com/hold-my-bear/
+---
+
+Start of your turn: is the match already yours? @turn {rule: objective}
+  [Yes] You win the game --> @win
+  [No] Out of cards? Steal 4 cards from other players @refill
+    Play a valid move or give away two cards @choose {rule: gameplay}
+      [Valid move] Play up to 5 cards that change the sport or beat its total; remove the old match @move {rule: valid-move}
+        [New sport] Another animal now occurs more often; keep the new cards facing you --> @end
+        [Same sport] Same majority animal with a higher total value; keep the new cards facing you --> @end
+      [Give away] Hand two cards publicly to any players @give {rule: give-away}
+        --> @end
+  End of your turn @end
+    The next player takes a clockwise turn --> @turn
+  You win the game @win {rule: objective}
+    [New game] --> @turn
+  Bears @bears {rule: whats-up-with-bears}
+    They trump any match and count as any animal @trump
+    Cannot win holding a bear: replace the match with it; the next player who can must play @nobear
+    Cannot play non-bear cards with the same number as a bear in your hand @limit

@@ -1,0 +1,34 @@
+---
+title: "Cookie Smasher"
+slug: swiftsmash-saga-tap-cookie-smasher-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-7
+time: 20
+complexity: medium
+tags: simultaneous-turns, fast-paced, numbers, pandaqi
+source: https://pandaqi.com/swiftsmash-saga/tap/cookie-smasher/
+---
+
+Play a simultaneous round @turn {rule: gameplay}
+  Everyone picks a card from their hand (two with 2 or 3 players) @pick
+  Count down and reveal all cards at the same time @reveal
+  Find the poisoned card @poison {rule: finding-the-poison}
+    Evaluate cards from low to high; same number: only the card closest to the king counts @evaluate
+    How many cards are true? @howmany
+      [One] Smash that card --> @win
+      [Multiple] Smash the true card with the highest number --> @win
+      [None] Smash the center of the table --> @win
+  First to smash the right card wins the round @win
+    Winner adds all table cards to their score pile and becomes the new king @take
+    Wrong tap or rules violation? You are out of the game; distribute your cards @foul
+  Everyone out of cards? @over {rule: objective}
+    [Yes] Most points wins --> @won
+    [No] Next round --> @turn
+  Most points wins @won
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Assemble your own deck] Build a deck from any cards and categories @deck {rule: assemble-your-own-deck}
+    [Blind Smashing] Play from facedown decks; last player with cards wins @blind {rule: variant-blind-smashing}

@@ -1,0 +1,35 @@
+---
+title: "Maybe Movies"
+slug: maybe-games-vote-maybe-movies-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-6
+time: 30
+complexity: light
+tags: voting, income, media, pandaqi
+source: https://pandaqi.com/maybe-games/vote/maybe-movies/
+---
+
+Take a clockwise turn and pitch a movie @turn {rule: gameplay}
+  Chain 1 or more cards from the market into a row @pitch
+    Refill the market; total the orange Budget and green Profit @totals
+      --> @vote
+  Everyone simultaneously votes with a secret Vote @vote
+    Sum YES values, subtract NO values @sum
+      Every 2 icons of the same type can act as any one other icon --> @match
+  Votes at least the Budget? @match
+    [Yes] SUCCESS: take Profit Votes (this round first, then pool) and share among YES-voters @share
+      Leftovers go to the active player; all are won faceup @won
+        Place 1 card from the movie in the Movies Made row --> @end
+    [No] Fail: each NO-voter wins their own vote @fail
+      Everyone voted NO? @nobody
+        [Yes] Nobody gets anything back --> @end
+        [No] Each NO-voter keeps their own vote --> @end
+  Discard the remaining Movie Cards; round over @end
+    All players out of Votes? @over {rule: objective}
+      [Yes] Each won Vote scores per matching icon in Movies Made --> @score
+      [No] --> @turn
+  Highest score wins @score {rule: objective}
+    [New game] --> @turn

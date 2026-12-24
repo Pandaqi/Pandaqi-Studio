@@ -1,0 +1,44 @@
+---
+title: "Domino Dynasty"
+slug: the-domino-diaries-place-domino-dynasty-turn
+format: outline
+start: draw
+theme: pandaqi
+direction: down
+players: 2-5
+time: 90
+complexity: heavy
+tags: domino, roles, contracts, networks, map, pandaqi
+source: https://pandaqi.com/the-domino-diaries/place/domino-dynasty/
+---
+
+Play a round: DRAW, PLACE, REPORT @draw {rule: gameplay}
+  Draw 2 dominoes per player faceup as the Domino Market; everyone also takes a new Mission Domino @market {rule: draw}
+    Secret eye on your mission? Keep it secret --> @place
+  Take clockwise turns until the Domino Market is empty @place {rule: place}
+    Pick 1 domino and place it on your Personal or Shared Map @pick
+      [Personal Map] Paths must match, terrain does not --> @icon
+      [Shared Map] Terrain must match, paths do not --> @icon
+    Only the owner of a shown Role icon may handle that domino @icon
+      Attach it to the map, no overlap, at most 8x8
+        Unable to use any remaining domino? You may pass --> @report
+  Check every Mission Domino in role-number order @report {rule: report}
+    Is your Mission fulfilled? @fulfilled
+      [Yes] Place it faceup on the shared Success Pile --> @end
+      [No] Place it facedown before you --> @end
+  Someone has 3 failed Missions? @end {rule: objective}
+    [Yes] They leave the family
+      [Cooperative] The group loses --> @score
+      [Competitive] They score -8; highest strength wins --> @score
+    [No] 3 Missions completed per player? @win
+      [Yes] You win the game --> @score
+      [No] Start the next round --> @draw
+  Score a Role's strength @score {rule: scoring--pathing}
+    Capital icons on your Personal Map, modified by connected paths
+      Multiply by the size of your Province on the Shared Map (cooperative: the weakest player's strength is the final score)
+        [New game] --> @draw
+  Upgrades @upgrades {rule: upgrades}
+    [Goblin Grandma] Corrupter turns People into Goblins; open paths get attacked @goblins {rule: goblin-grandma}
+    [Proximity Papa] Proximity icons plus an Event at the start of each round @prox {rule: proximity-papa}
+    [Directional Daddy] Directional paths stop when they point back @dir {rule: directional-daddy}
+    [Machine Mama] Share strength only when connected on the Shared Map @machine {rule: machine-mama}

@@ -14,6 +14,8 @@ The game ends as soon as a player has **10 points**. They win!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 {{< rules/rules-example id="turn" >}}
 
 First, the active player **creates piles**.

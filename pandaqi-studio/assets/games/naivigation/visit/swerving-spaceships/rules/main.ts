@@ -1,6 +1,6 @@
 
 import { CONFIG } from "../shared/config";
-import { loadRulebook } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { ResourceLoader } from "@pandaqi/pq-game-material";
 import { cardPicker, tilePicker } from "../game/generators";
 import RandomNaivigationSetupGenerator, { TileData } from "games/naivigation/shared/randomNaivigationSetupGenerator";

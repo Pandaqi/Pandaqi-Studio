@@ -1,0 +1,37 @@
+---
+title: "Creature Quellector"
+slug: waitless-games-play-creature-quellector-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 20
+complexity: light
+tags: set-collecting, battle, hidden-score, modular, pandaqi
+source: https://pandaqi.com/waitless-games/play/creature-quellector/
+---
+
+Take a clockwise turn @turn {rule: gameplay}
+  Pick an opponent who is not "done" @opponent
+  Pick a number: 1, 2 or 3 (not more than either hand has) @number
+  Both secretly choose that many cards as your Squad @squad
+  Reveal both squads and resolve the battle @battle {rule: squads}
+    The player with the most actions executes one of them (tie: defender) @actions
+    Each type is worth +1, unless countered by the opponent's element @types
+    Highest score wins; a tie goes to the defender @winner
+  Trade squads; the winner keeps one card they choose @trade
+  Satisfied with your squad? @done
+    [Yes] Say "I'm Done!"; un-spread your hand, no more turns --> @finish
+    [No] Keep playing --> @finish
+  Opponent may also stop after your choice @finish
+  Someone out of cards, or all players done? @over {rule: objective}
+    [Yes] Strongest squad in hand wins; fight your own hand --> @win
+    [No] The next player takes a turn --> @turn
+  Strongest squad wins @win {rule: squads}
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Red] Aggression: attacking and destroying @red {rule: red}
+    [Blue] Change: multitype and fluidity @blue {rule: blue}
+    [Green] Defense: blocking and safety @green {rule: green}
+    [Purple] Reveal: randomness and surprises @purple {rule: purple}

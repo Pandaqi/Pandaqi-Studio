@@ -1,0 +1,35 @@
+---
+title: "Smallseat"
+slug: throneless-games-conquer-smallseat-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 4-10
+time: 20
+complexity: light
+tags: political, follow, social, pandaqi
+source: https://pandaqi.com/throneless-games/conquer/smallseat/
+---
+
+Play a round simultaneously @turn {rule: gameplay}
+  Teller votes first: play 1 faceup Hand card @teller
+  Candidates with 2+ cards pick a secret vote @candidates
+    Same type as the Teller if you can @follow
+      Disobey only by giving away 1 card, after revealing @disobey
+        --> @winner
+  Most votes on an animal wins; ties go clockwise from Smallseat @winner
+    Winning votes go into the Teller's hand, secret @secret
+      --> @losers
+  Handle remaining cards from Smallseat clockwise @losers
+    [Execute] Execute the action on your card @action
+      --> @public
+    [Swap] Swap places with another player @swap
+      --> @public
+  Either way, the card goes into the Teller's hand, public @public
+    --> @end
+  No Candidate can vote anymore? @end {rule: objective}
+    [Yes] Most common animal in the Teller's secret hand wins --> @score
+    [No] --> @turn
+  Called animal wins alone; else owners of matching final cards win @score {rule: objective}
+    [New game] --> @turn

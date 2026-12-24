@@ -1,0 +1,34 @@
+---
+title: "Mammoth Messages"
+slug: mammoth-messages-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-8
+time: 30
+complexity: light
+tags: guessing, language, creative, social, pandaqi
+source: https://pandaqi.com/mammoth-messages/
+---
+
+Take your turn as the communicator @turn {rule: gameplay}
+  Draw 1 Word Tile and 10 Cave Drawings @draw
+  Pick a Choice Tile: its number and color are your two words @choice
+  Start a 60 second timer @timer
+  Reveal up to 5 drawings to communicate both words @reveal
+    Only drawings may communicate; each one set is permanent
+  Did the others guess both words in time? @guess
+    [Yes] Score 10 points minus the drawings you revealed --> @end
+    [No] Score 0 points --> @end
+    [Timer ran out] You lose the round --> @end
+  Round over @end
+    Played 10 rounds? @over {rule: objective}
+      [Yes] Total the points; as high as possible --> @score
+      [No] The next player communicates --> @turn
+  Add up the collective score @score
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Harder] Pick the Choice Tile first, or reveal fewer drawings
+    [Easier] Communicate only one word, or limit the word choices
+    [Competitive] Two teams share the same drawings each round

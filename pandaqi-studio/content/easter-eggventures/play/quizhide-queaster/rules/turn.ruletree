@@ -1,0 +1,39 @@
+---
+title: "Quizhide Queaster"
+slug: easter-eggventures-play-quizhide-queaster-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-8
+time: 60
+complexity: light
+tags: shared-map, creative, limited-communication, pandaqi
+source: https://pandaqi.com/easter-eggventures/play/quizhide-queaster/
+---
+
+Seeker's turn: receive a clue, then act @turn {rule: gameplay}
+  Receive 1 Clue Card from the Hider; they refill to 5 @clue
+  Take 3 actions @act
+    Walk: move your pawn to an adjacent room (not diagonal) @walk
+    Search: take the egg under an obstacle in your room @search
+    Actions left this turn? @actions
+      [Yes] Pick another action --> @act
+      [No] --> @duty
+  For every 3 Clue Cards you receive, you must Search at least once @duty
+    [Search still owed] Search before you may leave --> @act
+    [Up to date] --> @leave
+  Hider says no good eggs remain for you? @leave
+    [Yes] Leave the map: no more turns --> @over
+    [No] The next Seeker takes a turn --> @turn
+  All Seekers left the map? @over {rule: objective}
+    [Yes] Score your eggs with your Score Card --> @score
+    [No] --> @turn
+  Higher score wins @score {rule: objective}
+    [Highest score] You win --> @win
+  You win @win
+    [New game] --> @turn
+  Playing the Hider instead? @hider
+    [Setup] Hide a facedown egg under every covered slot
+    [Each turn] Hand the active Seeker 1 Clue Card; refill to 5 --> @turn
+    [Every 3 Clue Cards each] Check 2 rows or columns --> @turn

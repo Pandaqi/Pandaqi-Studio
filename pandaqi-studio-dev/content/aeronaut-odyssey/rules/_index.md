@@ -28,6 +28,8 @@ The player with the **highest score** wins.
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns. On your turn, pick one action: **Move** or **Claim**.
 
 The rules often mention that somebody is "rewarded". This always means that they pick one balloon of choice _or_ add one space to their inventory.

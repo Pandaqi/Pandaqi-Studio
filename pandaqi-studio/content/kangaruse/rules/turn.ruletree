@@ -1,0 +1,33 @@
+---
+title: "Kangaruse"
+slug: kangaruse-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-5
+time: 20
+complexity: light
+tags: grid, shared-map, point-salad, movement, pandaqi
+source: https://pandaqi.com/kangaruse/
+---
+
+Take your turn: jump @turn {rule: gameplay}
+  [Pick a number] Follow your square's direction command @number
+    Jump 1-4 spaces in that direction --> @target
+  [Pick a direction] Follow your square's number command @direction
+    Jump that many spaces in that direction --> @target
+  Unused square, not on or over trees? @target
+    [Yes] Draw your icon there and cross out your old square --> @special
+    [No] Any valid jump left? @nomove
+      [Yes] Pick another number or direction --> @turn
+      [No] Teleport to an unused non-scoring square? @teleport
+        [Yes] Pay 10 points; jump there instead --> @special
+        [No] You get no more turns --> @end
+  Check the new square's special action @special {rule: special-types}
+    Resolve its icon as written --> @end
+  Nobody can jump anymore? @end {rule: objective}
+    [Yes] Count the points of every square you visited; most points wins --> @win
+    [No] The next player takes a clockwise turn --> @turn
+  Most points wins @win {rule: objective}
+    [New game] --> @turn

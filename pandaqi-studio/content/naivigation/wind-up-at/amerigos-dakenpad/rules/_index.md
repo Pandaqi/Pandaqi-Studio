@@ -31,6 +31,8 @@ Despite the cooperative setup, you may **never communicate your exact hand cards
 
 ## How a round works
 
+{{< ruletree src="turn.ruletree" >}}
+
 Everyone plays **one card at the same time**. As soon as everyone has chosen a secret card, you reveal them all.
 
 {{% rules/rules-remark %}}

@@ -23,6 +23,8 @@ The game **ends** as soon as either the Tenant Deck or Room Deck is **empty**. P
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Gameplay happens in _rounds_. Each round, players take clockwise **Turns**. Once done, execute one **Attract** Phase.
 
 ### Turn

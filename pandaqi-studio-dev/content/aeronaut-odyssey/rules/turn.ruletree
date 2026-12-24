@@ -1,0 +1,35 @@
+---
+title: "Aeronaut Odyssey"
+slug: aeronaut-odyssey-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 45
+complexity: medium
+tags: route-building, pandaqi, strategy
+source: https://pandaqi.com/aeronaut-odyssey/
+---
+
+Take a clockwise turn; pick one action @turn {rule: gameplay}
+  [Move] Travel to a connected city with a free movement slot @move {rule: move}
+    Travel over a claimed route? @move-route
+      [Yes] Its owner is rewarded --> @reward
+      [No] Add two balloons from routes at the destination @move-balloons
+        Picked a type on a claimed route? @move-type
+          [Yes] Its owner is rewarded --> @reward
+          [No] --> @end
+  [Claim] Pay balloons matching the route's type and length @claim {rule: claim}
+    Draw your icon in every space of the route @draw
+      Were you next to the route? @claim-next
+        [Yes] You are rewarded --> @reward
+        [No] --> @end
+  A reward is one balloon of choice or one inventory space @reward
+    [Then] End your turn --> @end
+  End your turn @end
+    All routes claimed or nobody can act? @over
+      [Yes] Highest score wins --> @score
+      [No] The next player takes a turn --> @turn
+  Count points for claimed routes and enclosed areas @score {rule: scoring}
+    [New game] --> @turn

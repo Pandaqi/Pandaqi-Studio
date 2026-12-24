@@ -1,0 +1,4 @@
+{{/* Whether this page rendered a rules-aid tree host (from {{< ruletree >}} or raw <pq-rules-aid> /
+     [data-rules-aid] HTML). Context: the page. Returns a boolean. */}}
+{{- $aid := or (.HasShortcode "ruletree") (strings.Contains .Content "<pq-rules-aid") (strings.Contains .Content "data-rules-aid") -}}
+{{- return $aid -}}

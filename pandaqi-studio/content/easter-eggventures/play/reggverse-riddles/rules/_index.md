@@ -24,6 +24,8 @@ The game **ends** when all egg piles have run out. The player who scored the **m
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Begin with the start player, then take clockwise turns until done.
 
 On your turn, you always **play 1 tile** (from your hand). 

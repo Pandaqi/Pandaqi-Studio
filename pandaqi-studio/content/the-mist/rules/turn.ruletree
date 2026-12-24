@@ -1,0 +1,33 @@
+---
+title: "The Mist"
+slug: the-mist-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: shared-map, movement, pandaqi
+source: https://pandaqi.com/the-mist/
+---
+
+Take your turn: take one step @turn {rule: simple-rules}
+  Pick one icon on your current square and cross out the others @pick
+    Move one step in that direction @move
+  Is the target square free and on the paper? @free
+    [Yes] Draw your icon in the new square --> @score
+    [Off the paper] You are out of the game --> @end
+    [Taken] Out of the game, or (advanced rules) skip to the first free square @adv {rule: advanced-rules}
+      [Free square found] Draw your icon there --> @score
+      [Nothing left] You are out of the game --> @end
+  Read and apply the new square's effect @score {rule: squares}
+    --> @end
+  Out of the game? @end
+    [Yes] You still score at the end --> @over
+    [No] The next player takes a clockwise turn --> @turn
+  All players out? @over {rule: objective}
+    [Yes] Sum the values of all squares you walked; highest score wins --> @win
+    [No] The next player takes a clockwise turn --> @turn
+  Highest score wins @win {rule: objective}
+    [New game] --> @turn

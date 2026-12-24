@@ -9,9 +9,9 @@
 {{- $T := partial "func/i18n.html" $context -}}
 {{- $paginator := .paginator -}}
 {{- if not $paginator -}}
-	{{- $num_pages := 9 -}}
-	{{- $pages := where $context.Pages "Type" "project" -}}
-	{{- $paginator = $context.Paginate $pages $num_pages -}}
+	{{- /* baseof.html already created this paginator for the head's canonical URL,
+	       so reuse it instead of creating a second one. */ -}}
+	{{- $paginator = $context.Store.Get "catalogue_paginator" -}}
 {{- end -}}
 {{- $suppress_navigation := or .suppress_navigation false -}}
 {{- $heading := or .heading "" -}}

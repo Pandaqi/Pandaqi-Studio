@@ -1,0 +1,30 @@
+---
+title: "Risky Biscuits"
+slug: risky-biscuits-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-5
+time: 45
+complexity: medium
+tags: area-control, pandaqi, strategy
+source: https://pandaqi.com/risky-biscuits/
+---
+
+Take your turn @turn {rule: gameplay}
+  Optional: Move your armies @move {rule: move}
+    Each army may move once into a free space
+      Repeat as you like, then continue --> @battle
+  Optional: Start a battle @battle {rule: battle}
+    Players in the contested area may support either side or use an artefact @support
+      Compare both sides' final strength @strength
+        [You win] Wipe out the loser; winners lose the difference and gain 1 free army --> @debrief
+        [You lose] Your side is wiped out; a fully wiped-out player returns with 2 new armies --> @debrief
+  Debrief: count owned areas plus complete continents @debrief {rule: debrief}
+    Place that many new armies in occupied or adjacent empty areas @place
+      All army slots used? @end
+        [Yes] Most owned areas wins (tie: most armies) --> @score {rule: objective}
+        [No] The next player takes a turn --> @turn
+  Game over @score
+    [New game] --> @turn

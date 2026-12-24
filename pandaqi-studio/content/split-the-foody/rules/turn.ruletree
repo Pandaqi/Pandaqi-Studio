@@ -1,0 +1,39 @@
+---
+title: "Split the Foody"
+slug: split-the-foody-turn
+format: outline
+start: round
+theme: pandaqi
+direction: down
+players: 2-7
+time: 30
+complexity: medium
+tags: bidding, bluffing, social, high-score, pandaqi
+source: https://pandaqi.com/split-the-foody/
+---
+
+Play a round @round {rule: gameplay}
+  Start player draws a secret treasure @draw {rule: draw}
+    Hand size or 2 cards, whichever is bigger; place it facedown in the center
+  Clockwise, react to the treasure: pass, bid or play @react {rule: pass-bid-or-play}
+    [Pass] Do nothing for the rest of this round
+    [Bid] Place one or more cards facedown; each is worth 1
+    [Play] Play a card with an action, execute it, add it to the treasure --> @react
+  Have all players passed? @passed
+    [No] The next player reacts --> @react
+    [Yes] Split the treasure --> @split
+  Split the treasure @split {rule: split-treasure}
+    Total bid larger than the treasure (Mutiny)? @mutiny
+      [Yes] Highest bidder takes the treasure; start player gets their bid, others theirs --> @choose
+      [No] Each takes as many cards as they bid, top or bottom; start player gets all bids --> @choose
+  For all cards received: take them all into hand or score them all @choose
+    Hand limit is 8; cards that don't fit must be scored
+  Is the draw pile empty? @over {rule: objective}
+    [Yes] Count only types you have the most of; highest score wins --> @score {rule: scoring}
+    [No] Start player advances clockwise; next round --> @round
+  Highest score wins (tie: most hand cards) @score
+    [New game] --> @round
+  Upgrades @upgrades {rule: upgrades}
+    [Variants] Friendlier rules, strict tie-breaking or a longer game @variants {rule: variants}
+    [Appetite for All] More action cards and the option to strike deals @appetite {rule: appetite-for-all}
+    [Coins for Combos] Cards that score in special ways @combos {rule: coins-for-combos}

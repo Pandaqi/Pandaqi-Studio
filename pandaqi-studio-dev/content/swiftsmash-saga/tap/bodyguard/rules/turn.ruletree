@@ -1,0 +1,31 @@
+---
+title: "Bodyguard"
+slug: bodyguard-turn
+format: outline
+start: pick
+theme: pandaqi
+direction: down
+players: 2-8
+time: 15
+complexity: light
+tags: card, deduction, pandaqi
+source: https://pandaqi.com/swiftsmash-saga/tap/bodyguard/
+---
+
+Play the round at the same time @pick {rule: gameplay}
+  Pick one card from your hand (two cards with fewer than 4 players) @choose
+    Place your card(s) facedown before you @place
+      The Guardian swaps one card for the Emperor @swap
+        Reveal all cards at the same time @reveal
+          Find the card that changes the Emperor's fate if removed @search {rule: attacking}
+            Start at the Emperor and follow the direction cards face @direction
+              Monsters hit the first card they encounter; bystanders can't be hit @hit
+            Smash the first correct card, or the Emperor if none exists @smash
+              [Right] Add one played card to your hand; discard the rest --> @right
+              [Wrong] Remove 3 cards from your hand; discard all played cards --> @wrong
+  The smasher becomes the new Guardian @right
+    The round is over: is anyone out of cards? @check {rule: objective}
+      [Yes] Player with the most cards wins @win
+      [No] The next round starts --> @pick
+  Penalty taken @wrong
+    The smasher becomes the new Guardian --> @check

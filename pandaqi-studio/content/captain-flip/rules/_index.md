@@ -15,6 +15,8 @@ The game ends when the **map is completely cleared**. (There are no more tiles o
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Begin with the start player, then take clockwise turns until done.
 
 ## On your turn

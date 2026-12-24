@@ -29,6 +29,8 @@ Your final score is the strength of the _weakest_ player. Higher is obviously be
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Play happens in rounds. Each round has three steps: DRAW, PLACE, and REPORT.
 
 ### Draw

@@ -5,17 +5,23 @@
      synchronous <head> script placed after the <link> tags: the browser has
      not parsed <body> yet, so a visitor who chose a language sees the version
      they asked for, never a painted page in the other language. */}}
-{{- range .AllTranslations }}
+{{- $page_number := int (or (.Store.Get "catalogue_page_number") 1) -}}
+{{- if eq $page_number 1 -}}
+	{{- range .AllTranslations }}
 	<link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}" data-pq-lang-href="{{ .RelPermalink }}">
-{{- end }}
-{{- if .IsHome }}
-	{{- $known := slice -}}
-	{{- range .AllTranslations -}}{{- $known = $known | append .Lang -}}{{- end -}}
-	{{- range hugo.Sites -}}
-		{{- if not (in $known .Language.Name) }}
+	{{- end }}
+	{{- if .IsHome }}
+		{{- $known := slice -}}
+		{{- range .AllTranslations -}}{{- $known = $known | append .Lang -}}{{- end -}}
+		{{- range hugo.Sites -}}
+			{{- if not (in $known .Language.Name) }}
 	<link rel="alternate" hreflang="{{ .Language.Name }}" href="{{ .Home.Permalink }}" data-pq-lang-href="{{ .Home.RelPermalink }}">
+			{{- end -}}
 		{{- end -}}
-	{{- end -}}
+	{{- end }}
+	{{- $default := . -}}
+	{{- range .AllTranslations }}{{ if eq .Lang hugo.Sites.Default.Language.Name }}{{ $default = . }}{{ end }}{{ end -}}
+	<link rel="alternate" hreflang="x-default" href="{{ $default.Permalink }}">
 {{- end }}
 <script>
 (function () {

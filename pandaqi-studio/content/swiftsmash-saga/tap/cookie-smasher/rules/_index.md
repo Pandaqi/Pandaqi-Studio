@@ -20,6 +20,8 @@ The game ends when everyone is **out of cards**. The player with the **most poin
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Rounds are played simultaneously.
 
 * Everyone picks a card from their hand. (With 2 or 3 players, pick two.)

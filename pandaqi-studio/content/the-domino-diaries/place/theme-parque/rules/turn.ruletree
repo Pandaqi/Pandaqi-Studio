@@ -1,0 +1,39 @@
+---
+title: "Theme Parque"
+slug: the-domino-diaries-place-theme-parque-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: domino, matching, market, ownership, networks, pandaqi
+source: https://pandaqi.com/the-domino-diaries/place/theme-parque/
+---
+
+Take a clockwise turn: PLAY, CLAIM, DRAW @turn {rule: gameplay}
+  Play 2 dominoes, separated from each other @play {rule: play}
+    Connect them to the board; a queue links one regular path to one attraction
+      Can you place both? @both
+        [Yes] Both are played --> @claim
+        [No] Place as many as you can --> @claim
+  Optional: claim one scorable item with a pawn @claim {rule: claim}
+    Attractions and Stalls only; everything can be claimed once
+      Was that your final pawn? @final
+        [Yes] Later turns: play only 1 domino and do not refill --> @draw
+        [No] Continue --> @draw
+  Draw back up to 4 hand tiles and refill the market @draw {rule: draw}
+    Only 1 player has pawns left? @end {rule: objective}
+      [Yes] That player takes the final turn, then everyone scores --> @score
+      [No] Market empty and cannot refill?
+        [Yes] Everyone scores their claimed items --> @score
+        [No] The next player takes a turn --> @turn
+  Score your claimed items @score {rule: scoring}
+    Attraction: longest queue x score factor, if its requirements are met
+      Stall: its printed score, if nearby a regular path
+        [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Shared Spaces] Also claim unfinished queues for half the points @shared {rule: variant-shared-spaces}
+    [Rollercooper] Play the whole game cooperatively @coop {rule: rollercooper}
+    [Raging Rollercoasters] Build looping coasters from multiple parts @coaster {rule: raging-rollercoasters}

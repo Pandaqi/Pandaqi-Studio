@@ -1,0 +1,38 @@
+---
+title: "Amerigo's Dakenpad"
+slug: naivigation-wind-up-at-amerigos-dakenpad-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-8
+time: 30
+complexity: light
+tags: fixed-order, shared-map, guessing, high-score, pandaqi
+source: https://pandaqi.com/naivigation/wind-up-at/amerigos-dakenpad/
+---
+
+Play a round together @turn {rule: how-a-round-works}
+  Everyone secretly plays one card; with 2-3 players, two @play
+    Reveal all cards and sort them low to high @sort
+      Execute the cards one by one @execute
+        Horse card: move Amerigo along the route @horse
+          [Walked off the route] You lose the game --> @over
+          [Still on the route] --> @deliver
+        Present card: does nothing, but counts for scoring @present
+        Landed on a house whose presents were played this round? @deliver
+          [Yes] Deliver the presents and flip the house card @delivered
+            All houses delivered? @won {rule: goal}
+              [Yes] You win together --> @over
+              [No] --> @remove
+          [No] --> @remove
+  Remove one outermost route card, left or right @remove {rule: how-a-round-works}
+    [It was an unscored house] Move it to the other end and remove another card @again
+      --> @remove
+    [Amerigo stood on it] You lose the game --> @over
+    [Otherwise] Refill hands to 3 cards and play the next round --> @turn
+  Expansions @expansions {rule: expansions}
+    [Slippery Roofs] Special route cards trigger when the round ends on them @slippery {rule: expansion-slippery-roofs}
+    [Horse Leaps] Numberless cards; presents only count before the visit @leaps {rule: expansion-horse-leaps}
+  Game over @over
+    [New game] --> @turn

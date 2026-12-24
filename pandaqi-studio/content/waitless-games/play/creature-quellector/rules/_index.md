@@ -14,6 +14,8 @@ The winner is the player with the strongest squad in their hand.
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Youngest player starts. Take clockwise turns. On your turn ...
 
 * Pick an opponent who is not "done".

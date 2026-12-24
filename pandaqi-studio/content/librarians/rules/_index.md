@@ -17,6 +17,8 @@ If you manage to play _all_ the cards, you **win the game**! Otherwise, the game
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Begin with the start player, then take clockwise turns until done.
 
 While playing, it's forbidden to explicitly communicate or reveal what's in your hand. It's up to your group how much communication around that is allowed (such as asking people not to touch a certain part of the library).

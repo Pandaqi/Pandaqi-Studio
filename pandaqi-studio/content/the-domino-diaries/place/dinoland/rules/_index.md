@@ -27,6 +27,8 @@ If playing **cooperative**, higher is better. If playing **competitive**, highes
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 From start player, take clockwise turns until done.
 
 On your turn, simply **play a domino from your hand** (and then refill your hand). You _may_ also **claim**: place a pawn inside any unclaimed Area (see [scoring](#scoring)).

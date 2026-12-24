@@ -12,6 +12,8 @@ The game ends when **everyone is out of cards**. Players count the scores of the
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns from start player until done.
 
 On your turn, **present one card** from your hand and ask who wants to "team" with you. Players may say anything they want to convince you to pick them---or not to pick them.

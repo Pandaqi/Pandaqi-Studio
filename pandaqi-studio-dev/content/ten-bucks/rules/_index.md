@@ -22,6 +22,8 @@ The game ends when a player has claimed **10(+) money** in total. They win!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 From start player, take clockwise turns until done. 
 
 On your turn, you **must play a card**. Add a card from your hand to the table. Group them into "stacks" of the same value: if the number already exists, place your new card on top.

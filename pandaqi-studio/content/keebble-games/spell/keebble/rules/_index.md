@@ -28,6 +28,8 @@ Click the button to see an example turn, or continue reading the rules below.
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Play a word using letters from your hand. Cross out the letters from your area, then draw them on the board.
 
 ### Placement

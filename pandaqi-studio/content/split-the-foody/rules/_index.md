@@ -18,6 +18,8 @@ The game ends after the round when **the draw pile runs out**. All players count
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Each round ...
 * The start player locates a new treasure (*Draw*).
 * Clockwise, players take turns reacting to it: *Pass, Bid, or Play*.

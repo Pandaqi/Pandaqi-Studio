@@ -42,7 +42,9 @@
 
     <!-- Indexing (the rule itself lives in one partial, so every head agrees on it) -->
     <meta name="robots" content="{{ partial "func/get-robots.html" . }}">
-    <link rel="canonical" href="{{ .Permalink }}">
+    {{- $canonical := .Permalink -}}
+    {{- with .Store.Get "catalogue_page_url" }}{{ $canonical = absURL . }}{{ end -}}
+    <link rel="canonical" href="{{ $canonical }}">
 
     {{/* hreflang for every real translation, plus the early redirect for a
          visitor who already chose a language. */}}

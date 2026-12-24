@@ -22,6 +22,8 @@ The game ends once **nobody can Vote anymore**. Whoever **is the Queen** when th
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Gameplay happens in rounds.
 
 Each round,

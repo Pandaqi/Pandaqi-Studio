@@ -1,0 +1,49 @@
+---
+title: "Crashing cars"
+slug: naivigation-visit-crashing-cars-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-10
+time: 60
+complexity: medium
+tags: chaos, delayed-actions, limited-communication, shared-map, pandaqi
+source: https://pandaqi.com/naivigation/visit/crashing-cars/
+---
+
+Take a clockwise turn @turn {rule: rounds--turns}
+  Play one Vehicle Card facedown into an empty slot @play
+    Draw a new card @draw
+    Every slot filled? @filled
+      [No] The next player takes a turn --> @turn
+      [Yes] Reveal and execute instructions left to right @execute
+        The start player makes any choices @decide
+        Properly parked next to a shop? @park {rule: moving--visiting}
+          [Yes] Visit all adjacent shops and replace their tiles @visit
+            Visited with the card in the shop's number slot? @slot
+              [Yes] No damage --> @end
+              [No] Take 1 damage --> @hurt
+          [No] Drive on; did anything go wrong while moving? @wrong {rule: moving--visiting}
+              [Off the road] Take 1 damage at the end of the round --> @hurt
+              [Off the map] Take 1 damage and stay where you are --> @hurt
+              [Construction tile] Take 1 damage --> @hurt
+              [Stop sign] End the round now and reset Gear to 0 --> @end
+              [Earthquake tile] Swap 2 map tiles, or replace 1 from the deck --> @end
+              [Nothing special] --> @end
+        Take 1 damage your way @hurt {rule: moving--visiting}
+          Reveal the top Health card and follow its handicap @health
+            Health deck empty? @dead {rule: objective}
+              [Yes] You immediately lose the game --> @over
+              [No] --> @end
+          Or change the map instead: replace up to 5 crossroads tiles with the top 5 tiles @change
+            --> @end
+        End of round @end {rule: objective}
+          [All shops visited] You win the game --> @over
+          [Not yet] Whoever played slot 1 starts the next round --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Traffic & Police] Breaking traffic rules moves the police closer; colliding loses @traffic {rule: traffic--police}
+    [Fuel & Fear] Fuel drains by your Gear each round; refuel or take damage @fuel {rule: fuel--fear}
+    [Taxis & Cargo] Carry passengers with curses and rewards @cargo {rule: taxis--cargo}
+  Game over @over
+    [New game] --> @turn

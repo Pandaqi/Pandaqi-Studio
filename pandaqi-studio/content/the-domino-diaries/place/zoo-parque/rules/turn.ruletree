@@ -1,0 +1,39 @@
+---
+title: "Zoo Parque"
+slug: the-domino-diaries-place-zoo-parque-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 45
+complexity: light
+tags: domino, matching, ownership, enclosure, educational, pandaqi
+source: https://pandaqi.com/the-domino-diaries/place/zoo-parque/
+---
+
+Take a clockwise turn: PLAY, CLAIM, DRAW @turn {rule: gameplay}
+  Place 1 or 2 dominoes @play {rule: play}
+    [BOTTOM tile] Adjacent to the map, no overlap --> @placed
+    [TOP tile] Overlap an existing domino, never a pawn --> @placed
+    [Can't place anything] Return 2 dominoes from your hand to the deck --> @claim
+  Placing rules: animals go on one of their preferred terrains; never overlap another player's claimed Area @placed
+    --> @claim
+  Optional: claim one Area with a pawn @claim {rule: claim}
+    Empty spaces and paths are not Areas; only the claimer may overlap it --> @draw
+  Draw back up to your hand size and refill the market @draw {rule: draw}
+    Only 1 player has pawns left? @end {rule: objective}
+      [Yes] That player takes the final turn, then everyone scores --> @score
+      [No] Market empty and cannot refill?
+        [Yes] Score the Exhibits you claimed --> @score
+        [No] The next player takes a turn --> @turn
+  Score each claimed Exhibit @score {rule: scoring}
+    Most common terrain spaces x number of animals
+      Doubled when every animal inside is the same type
+        [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Feeding] Feed claimed Exhibits when a new one is finished @feed {rule: upgrade-feeding}
+    [Zooperative] Cooperative campaign with Campaign Cards @coop {rule: zooperative}
+    [Strong Species] Strong animals need strong fences @strong {rule: strong-species}
+    [Wildlife Wishes] Animals that cannot mix, plus objects @wild {rule: wildlife-wishes}
+    [Unnatural Utilities] Stalls, animal powers and extinct animals @util {rule: unnatural-utilities}

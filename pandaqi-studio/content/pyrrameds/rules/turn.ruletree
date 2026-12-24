@@ -1,0 +1,33 @@
+---
+title: "Pyrrameds"
+slug: pyrrameds-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: numbers, patterns, shared-map, networks, pandaqi
+source: https://pandaqi.com/pyrrameds/
+---
+
+Take a clockwise turn: place or swap @turn {rule: gameplay}
+  Choose: place a card or swap two cards? @choice
+    [Place] Put a card into the pyramid, above or below the row @place {rule: place}
+      Between two cards of the previous layer; each layer has one fewer card
+      [Medicine] Higher than all or lower than all supporting cards --> @over
+      [Patient] A forward path through exactly its required medicine
+        For each requirement, pick a player who shows you a hand card --> @over
+    [Swap] Swap two cards already in the pyramid @swap {rule: swap}
+      Reveal a hand card to everyone first
+      [Patient] Only swap cards of types they want --> @over
+      [Medicine] One of the swapped cards must be of that type --> @over
+  Is your hand empty? @over {rule: objective}
+    [Yes] You win the game --> @win
+    [No] The next player takes a turn --> @turn
+  You win @win
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Operations] Special cards that trigger when placed @operations {rule: operations}
+    [Intensive Care] Unique cards, wildcards and a starting row of 8 @intensive {rule: intensive-care}

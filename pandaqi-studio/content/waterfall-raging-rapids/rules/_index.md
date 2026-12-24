@@ -21,6 +21,8 @@ Sum the points on your scored tiles. **Highest score wins!**
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 From start player, take clockwise turns until the game ends.
 
 On your turn, place your pawn at the top of the waterfall and **fall down!**

@@ -28,6 +28,8 @@ You can also play multiple rounds and keep score. Your score for each round is *
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 All players pick one secret card from their hand. When everyone is ready, reveal them all at the same time.
 
 {{% rules/rules-remark %}}

@@ -30,6 +30,8 @@ During the game, you build a row of **Movies Made**. Each Vote Card you've **won
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 {{< rules/rules-image src="gameplay.webp" alt="Example of how to play a round (pitch, vote, handle fail/success)" >}}
 
 From start player, take clockwise turns.

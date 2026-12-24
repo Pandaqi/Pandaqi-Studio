@@ -18,6 +18,8 @@ The game ends when all players are out of tiles. Highest score wins!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns. On your turn, either PLAY or CHANGE, then draw 1 tile from the deck.
 
 ### Play

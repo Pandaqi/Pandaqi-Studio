@@ -177,8 +177,7 @@ export default class BoardGeneration
 			pdfBuilder.addImage(await convertCanvasToImage(img));
 		}
 
-		const pdfParams = { customFileName: "[Pirate Riddlebeard] Premade Game" };
-		pdfBuilder.downloadPDF(pdfParams);
+		await pdfBuilder.downloadPDF("[Pirate Riddlebeard] Premade Game");
 	}
 
 	async visualizeHybridGame()

@@ -1,0 +1,34 @@
+---
+title: "Folly & Fortune"
+slug: the-luck-legends-roll-folly-and-fortune-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: dice, battle, push-your-luck, high-score, pandaqi
+source: https://pandaqi.com/the-luck-legends/roll/folly-and-fortune/
+---
+
+Take a clockwise turn and roll your die @turn {rule: gameplay}
+  Shuffle your hand and reveal one random card @roll
+    Apply the effect of the first card in your row to your number
+      Stop here or reroll? @decide
+        [Stop] Keep this number plus its effect --> @attack
+        [Reroll] Reveal another card and apply the next card in your row @reroll
+          Out of cards? @empty
+            [Yes] You must stop --> @attack
+            [No] Stop or reroll again --> @decide
+  Attack with your final value @attack
+    Pick the victim: another player, or yourself if your damage is negative (use the positive value)
+      Remove cards from their row with combined health equal to the damage
+        You may remove less, never more, and never their final card --> @grow
+  Add the card you stopped on to the left or right of your row @grow
+    Everyone's hand empty? @end {rule: objective}
+      [Yes] Count the health in front of you; most health wins
+      [No] The next player takes a turn --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Variants] Fewer cards, one-card attacks or arrow placement @variants {rule: variants}
+    [Superpowers] Stopped, Passed and Unseen powers plus Shields @super {rule: expansion-superpowers}

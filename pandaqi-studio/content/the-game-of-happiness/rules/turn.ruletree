@@ -1,0 +1,33 @@
+---
+title: "The Game of Happiness"
+slug: the-game-of-happiness-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-8
+time: 45
+complexity: light
+tags: social, emotional, guessing, sorting, pandaqi
+source: https://pandaqi.com/the-game-of-happiness/
+---
+
+Take a clockwise turn @turn {rule: gameplay}
+  Draw 5 random cards from different categories @draw
+  Rank them left to right with Rank Tokens: most unhappy to most happy @rank
+    Place the tokens facedown, matching each card's category icon @place
+  All other players guess your ranking with tokens on the other side @guess
+  Reveal and compare both rows @compare
+    Each token in the right place scores +1 point @points
+    All tokens guessed correctly? @all
+      [Yes] Double the points for this round --> @over
+      [No] --> @over
+  Have all players taken a turn? @over {rule: objective}
+    [Yes] Count the group score; higher is better --> @end
+    [No] The next player takes a turn --> @turn
+  Count the shared score: the perfect score is 10 per turn @end
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Harder or easier] Change how many cards you draw each turn @difficulty
+    [Faceup token] Active player plays one token faceup as help @faceup
+    [Single deck] Draw 5 cards from one deck and rank with number tokens @deck

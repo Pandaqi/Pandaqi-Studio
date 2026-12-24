@@ -1,5 +1,5 @@
 import MaterialNaivigation from "games/naivigation/shared/materialNaivigation";
-import { loadRulebook } from "@pandaqi/pq-rulebook";
+import { loadRulebook } from "@pandaqi/pq-rulebook/rules-aid/global";
 import { ResourceLoader, rand } from "@pandaqi/pq-game-material";
 import RandomNaivigationSetupGenerator from "games/naivigation/shared/randomNaivigationSetupGenerator";
 import RandomNaivigationTurnGenerator from "games/naivigation/shared/randomNaivigationTurnGenerator";

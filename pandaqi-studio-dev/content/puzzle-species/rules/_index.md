@@ -14,6 +14,8 @@ All players count their score from the cards inside their _Puzzlepile_. **Highes
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns from start player until done.
 
 ### On Your Turn

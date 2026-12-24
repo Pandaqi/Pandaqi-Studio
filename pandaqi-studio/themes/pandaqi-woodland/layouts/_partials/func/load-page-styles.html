@@ -30,6 +30,14 @@
 {{ if eq .Type "rules" }}
     {{/* Same file the library embeds, served as a real stylesheet. The library sees the attribute and
          leaves its own copy out, and the advanced print re-reads these rules like any other sheet. */}}
-    {{ $rb_style := resources.Get "/lib/pq-rulebook/theme/style.css" | minify | fingerprint }}
+    {{ $rb_css := resources.Get "/lib/pq-rulebook/theme/style.css" }}
+    {{ $rb_style := $rb_css | minify | fingerprint }}
     <link rel="stylesheet" href="{{ $rb_style.RelPermalink }}" data-rulebook-default-styles>
+
+    {{ if partial "func/has-rules-aid.html" . }}
+        {{/* Styles for the mounted decision tree itself (only pages that carry a tree load it). The
+             button, panel and overlay styles are part of the library stylesheet above. */}}
+        {{ $aid_style := resources.Get "/lib/pq-rules-aid/style.css" | minify | fingerprint }}
+        <link rel="stylesheet" href="{{ $aid_style.RelPermalink }}" data-rules-aid-styles>
+    {{ end }}
 {{ end }}

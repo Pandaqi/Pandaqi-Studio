@@ -13,6 +13,8 @@ The game ends when **a player reaches 9(+) lives**. The player with the most liv
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Play happens in rounds. Each round has three steps: bidding, playing, scoring.
 
 {{< rules/rules-example id="turn" >}}

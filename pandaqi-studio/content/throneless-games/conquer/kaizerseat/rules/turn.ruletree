@@ -1,0 +1,29 @@
+---
+title: "Kaizerseat"
+slug: throneless-games-conquer-kaizerseat-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 4-10
+time: 30
+complexity: medium
+tags: political, hidden-roles, social, pandaqi
+source: https://pandaqi.com/throneless-games/conquer/kaizerseat/
+---
+
+Play a round: vote, then handle the losing cards @turn {rule: gameplay}
+  Draw a Seatcard: its rule holds this round only @seat
+  The Leader picks clockwise or counter-clockwise direction @direction
+  Everyone secretly picks 1 Vote, then reveals @vote
+    Most votes on a Seeker wins; ties go closest to the Leader in the chosen direction @winner
+      Winning cards go into the Tell --> @losers
+  Handle remaining cards from the Kaizerseat in that direction @losers
+    Trigger the card's action @action
+      Did nothing? Swap places with another player @swap
+        Add the card to the Discard --> @end
+  Nobody can vote anymore? @end {rule: objective}
+    [Yes] Most-voted Seeker in the Tell wins --> @score
+    [No] --> @turn
+  Loyalty matching a winning Seeker? You win too @score {rule: objective}
+    [New game] --> @turn

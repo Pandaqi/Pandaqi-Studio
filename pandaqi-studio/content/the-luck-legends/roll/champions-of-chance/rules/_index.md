@@ -19,6 +19,8 @@ The game ends when a player is **out of cards**. That player wins!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 {{< rules/rules-example id="turn" >}}
 
 On your turn, you do a **battle**.

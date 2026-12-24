@@ -32,6 +32,8 @@ Of the cards you collected, only the side pointing _up_ ("away from you") counts
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 {{< rules/rules-example id="turn" >}}
 
 From start player, take clockwise turns.

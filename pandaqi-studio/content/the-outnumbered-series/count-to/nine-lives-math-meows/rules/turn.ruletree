@@ -1,0 +1,41 @@
+---
+title: "Nine Lives: Math Meows"
+slug: the-outnumbered-series-count-to-nine-lives-math-meows-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 40
+complexity: light
+tags: numbers, hand-management, ladder-climbing, pandaqi
+source: https://pandaqi.com/the-outnumbered-series/count-to/nine-lives-math-meows/
+---
+
+Take a clockwise turn from the Kittyking @turn {rule: gameplay}
+  Wager one or more lives? Each wager: place your top Life card faceup and draw 1 card @wager {rule: betting-your-life-on-it}
+    [Yes] Build a stack: add or subtract its cards to a total from 1 to 9 @stack
+      Play the stack left or right of the row @playstack
+        Total must be new; draw 2 cards per card matching its neighbour's suit @drawstack
+          --> @roundend
+    [No] Play a number that isn't on the table yet, left or right of the row @play {rule: on-your-turn}
+      Draw 2 cards if it matches suit with its neighbour @draw
+        --> @roundend
+  How does the round end? @roundend {rule: end-of-round}
+    [You failed to play something] Only you lose a life --> @loseyou
+    [All numbers are on the table] Every player loses a life --> @loseall
+  Lose a life: discard your top Life card and every life wagered this round @loseyou {rule: end-of-round}
+    Everyone else returns their wagered lives to the top of their deck --> @next
+  Everyone loses a life the same way @loseall
+    --> @next
+  Most hand cards becomes the new Kittyking; ties: most lives, then no change @next {rule: end-of-round}
+    --> @check
+  Did a player discard their final Life Card? @check {rule: objective}
+    [Yes] The player with the most lives wins (ties: most hand cards) @won
+    [No] Read the new top Life card aloud; play the next round --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [No repeats] You may not play a number equal to the number of cards on the table @u1
+    [Wager limits] Wager: 1 card OR a stack, not both; never your first or last life @u2
+    [Star suit] The star suit may be played only once per round @u3
+    [Bad suit] Kittyking names a bad suit each round; no singles, only 1 card for matching it @u4
+    [Shuffled lives] Shuffle life decks per cat or across all cats @u5

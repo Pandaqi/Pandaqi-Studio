@@ -1,0 +1,36 @@
+---
+title: "Tossing Tiger, Rolling Dragon"
+slug: the-luck-legends-roll-tossing-tiger-rolling-dragon-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: medium
+tags: dice, battle, auto-battler, hand-management, pandaqi
+source: https://pandaqi.com/the-luck-legends/roll/tossing-tiger-rolling-dragon/
+---
+
+Take a clockwise turn: wage war on another player @turn {rule: gameplay}
+  Pick an opponent and say how many piles both decks become @piles
+    Each pile needs at least 2 cards, if possible; pick a number both can follow
+      Shuffle your piles and pair them up in two rows --> @battle
+  Fight every battle left to right, from the attacker's view @battle
+    Reveal the top cards and handle special actions, attacker first
+      Check who wins: strong against the other, both strong, or nobody
+        Keep going until every battle is fought --> @spoils
+  Grab the spoils once the war is definitely over @spoils
+    Each battle you won: take 1 card from their pile in that battle
+      Won the majority of battles? @war
+        [Yes] Take the whole pile of one battle you won; grabbed cards go to hand or discard --> @end
+        [No] Grabbed cards go to your hand or discard --> @end
+  Does a player have fewer than 2 cards left? @end {rule: objective}
+    [Yes] The player with the most cards wins
+    [No] The next player takes a turn --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Simulwars] Every player wages war at the same time @simul {rule: variant-simulwars}
+    [Highscore] Score the cards in your hand at the end @highscore {rule: variant-highscore}
+    [More Animals] More animals with strengths and powers @animals {rule: expansion-more-animals}
+    [Fight Together] Team battles for any player count @together {rule: expansion-fight-together}
+    [Dawndojo] Rooster cards change the rules of the whole war @dawn {rule: expansion-dawndojo}

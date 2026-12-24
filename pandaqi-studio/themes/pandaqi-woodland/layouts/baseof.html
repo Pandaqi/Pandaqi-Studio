@@ -1,5 +1,14 @@
 <!DOCTYPE html>
 {{- $ui_lang := partial "func/get-ui-lang.html" . -}}
+{{/* The catalogue paginator must exist before <head> is rendered: the canonical
+     URL of /page/2/ and later must name that page, not always the first one.
+     games-list.html reuses this same paginator. */}}
+{{- if or .IsHome (eq .Kind "section") (eq .Kind "term") -}}
+	{{- $paginator := .Paginate (where .Pages "Type" "project") 9 -}}
+	{{- $.Store.Set "catalogue_paginator" $paginator -}}
+	{{- $.Store.Set "catalogue_page_url" $paginator.URL -}}
+	{{- $.Store.Set "catalogue_page_number" $paginator.PageNumber -}}
+{{- end -}}
 <html lang="{{ $ui_lang }}" class="no-js">
     {{ block "head" . }}{{- partial "head.html" . -}}{{ end }}
 

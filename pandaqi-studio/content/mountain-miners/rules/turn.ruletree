@@ -1,0 +1,34 @@
+---
+title: "Mountain Miners"
+slug: mountain-miners-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 15
+complexity: light
+tags: set-collection, shared-map, fixed-order, high-score, pandaqi
+source: https://pandaqi.com/mountain-miners/
+---
+
+Take a clockwise turn @turn {rule: gameplay}
+  Optional: discard an action tile to execute its action @before --> @grab {rule: gemstones--actions}
+  Grab an available tile at the top of the mountain (if possible) @grab
+    Only tiles on the layer closest to the arrow tile --> @arrow
+  Move the arrow tile a quarter turn clockwise @arrow --> @after
+  Optional: discard another action tile to execute its action @after --> @over
+  Any gemstones left on the board? @over {rule: objective}
+    [Yes] The next player takes a turn --> @turn
+    [No] --> @count
+  Score each gemstone type @count {rule: gemstones--actions}
+    [You own the most] Add the value of each tile of that type --> @score
+    [You own the least] Subtract the value of each tile of that type --> @score
+    [Neither] It scores nothing; action tiles score nothing --> @score
+  Highest score wins @score {rule: objective}
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Variants] Starting tile, one action per turn, any map size @variants {rule: variants}
+    [Dark Tunnels] Facedown tiles and gathering information @dark {rule: dark-tunnels}
+    [Gemshards] Grab only the side of the tile that points at the arrow @shards {rule: gemshards}
+    [Golden Actions] More chaotic actions, including the complete list @golden {rule: golden-actions}

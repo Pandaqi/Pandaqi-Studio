@@ -1,0 +1,36 @@
+---
+title: "Deceptidice"
+slug: the-luck-legends-roll-deceptidice-turn
+format: outline
+start: round
+theme: pandaqi
+direction: down
+players: 2-8
+time: 30
+complexity: medium
+tags: dice, bidding, bluffing, patterns, pandaqi
+source: https://pandaqi.com/the-luck-legends/roll/deceptidice/
+---
+
+Play a round: everyone splits their deck into 3 dice @round {rule: gameplay}
+  With 2-3 players: split into 4 dice instead
+    Shuffle every die and secretly look at the top card
+      Starting from the Liar, take clockwise turns: guess or challenge --> @guess
+  Guess higher or challenge the previous guess? @guess
+    [Guess] State how many cards and a number or color as the target
+      You may add "less than" to a number, or "without" to a color
+        Your number of cards must be higher than the previous guess
+          The next player must guess or challenge --> @guess
+    [Challenge] Reveal every top card of every die @challenge
+      Was the previous guess correct? @correct
+        [Yes] You lose the round --> @lose
+        [No] The player before you loses the round --> @lose
+  The loser discards one of their dice faceup and becomes the new Liar @lose
+    Does somebody have only 3 cards left? @end {rule: objective}
+      [Yes] Count your cards left; more cards is better
+      [No] Start the next round --> @round
+  Upgrades @upgrades {rule: upgrades}
+    [Straights] Guess numeric runs instead @straights {rule: variant-straights}
+    [Vague Guesses] Guess "same color" or "same number" @vague {rule: variant-vague-guesses}
+    [Wildcards] Cards that match the current guess @wild {rule: wildcards}
+    [Power Cards] Combo cards you can lie about @power {rule: power-cards}

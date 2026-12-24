@@ -1,0 +1,39 @@
+---
+title: "Death by Digits"
+slug: death-by-digits-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: deduction, detective, memory, numbers, guessing, pandaqi
+source: https://pandaqi.com/death-by-digits/
+---
+
+Take your turn @turn {rule: gameplay}
+  Out of cards? Immediately take any 3 cards from Evidence into your hand @refill
+    Guess a card or play a combo? @choose
+      [Guess] Pick another player; guess their lowest or highest card @guess {rule: guess}
+        [Right] They give that card to you --> @solution
+        [Wrong] Nothing happens --> @solution
+      [Play 1 card] Play it faceup to Evidence; steal 3 random cards from other players @one {rule: play}
+        [Matching "Stop!"] They reveal it and prevent the steal --> @solution
+        [No "Stop!"] Steal the 3 cards --> @solution
+      [Play 2 cards] Play them faceup to Evidence; do they add or subtract to the Midnumber? @two
+        [Matching] Take 2 cards from Evidence --> @solution
+        [Not matching] Nothing happens --> @solution
+      [Play 3 cards] Play them faceup to Evidence; three of a kind? @three
+        [Yes] Look at 1 of the murder cards --> @solution
+        [No] Nothing happens --> @solution
+  End of turn: know the Murder? @solution {rule: objective}
+    [Yes] Name the 3 missing numbers @reveal
+      [Right] You win the game --> @win
+      [Wrong] You are out; the game continues without you --> @turn
+    [No] The next player takes a clockwise turn --> @turn
+  You win the game @win {rule: objective}
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Variant] A combo that does nothing instead flips a card, looks at one, or draws one @variant {rule: variant}
+    [Dastardly Digits] Add the 6 special cards (each once; numbers below 1 or above 18) @dastardly {rule: dastardly-digits}

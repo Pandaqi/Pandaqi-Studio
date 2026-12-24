@@ -1,0 +1,29 @@
+---
+title: "Smackshapes"
+slug: swiftsmash-saga-tap-smackshapes-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 10
+complexity: light
+tags: simultaneous-turns, fast-paced, numbers, high-score, pandaqi
+source: https://pandaqi.com/swiftsmash-saga/tap/smackshapes/
+---
+
+Play a simultaneous round @turn {rule: gameplay}
+  Everyone secretly picks a card, then reveal all cards at the same time @reveal
+  Find the winning card @win
+    Use the shape ranking on the Smackhead's card for this round @ranking
+    The card with the earliest shape in that ranking wins @earliest
+    [Same shape] The one with the most of that shape wins @count
+  First to tap the winning card wins the round @tap
+  Winner collects all played cards into their score pile and becomes the new Smackhead @take
+  Anyone out of hand cards? @over {rule: objective}
+    [Yes] Most won cards wins --> @won
+    [No] Next round --> @turn
+  Highest score wins @won
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Colorcracks] Same colour inverts the ranking; special cards add actions @colorcracks {rule: expansion-colorcracks}

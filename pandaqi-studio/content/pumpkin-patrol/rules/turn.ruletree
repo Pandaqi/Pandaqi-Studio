@@ -1,0 +1,36 @@
+---
+title: "Pumpkin Patrol"
+slug: pumpkin-patrol-turn
+format: outline
+start: round
+theme: pandaqi
+direction: down
+players: 2-7
+time: 60
+complexity: light
+tags: fixed-order, movement, hand-management, high-score, pandaqi
+source: https://pandaqi.com/pumpkin-patrol/
+---
+
+Play a round: first Play, then Walk @round {rule: gameplay}
+  Play phase: take two actions on your turn @play {rule: play}
+    [Add] Place a hand card in any home, chosen side up @add
+      In someone else's home? They rotate it; you steal a matching decoration
+    [Remove] Draw 2 hand cards, then discard 1 card from home or hand @remove
+  Walk phase: all Persons walk clockwise @walk {rule: walk}
+    Each moves to the first player who fulfills their Home wishes
+    Nobody qualifies? They step once and stop between two players
+  In turn order, you may score a Person at your home @scorep
+    Pay their Treat wishes from your hand
+    Place them in your score pile
+    Refill from the center row between you and your left neighbor
+  Start player moves one seat left @next
+    Two or fewer Persons in play? @over {rule: objective}
+      [Yes] Sum the points on your scored Persons; highest score wins --> @win
+      [No] Next round --> @round
+  Highest score wins @win
+    [New game] --> @round
+  Upgrades @upgrades {rule: upgrades}
+    [Beginner Set] Powers and "at most" wishes @beginner {rule: beginner-set}
+    [Advanced Set] Card wishes and set wishes @advanced {rule: advanced-set}
+    [Variants] Easier, less cutthroat or more strategic @variants {rule: variants}

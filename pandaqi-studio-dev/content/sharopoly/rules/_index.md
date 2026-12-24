@@ -22,6 +22,8 @@ Highest score wins!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns. Each turn has one step **move**.
 
 * Your current square tells you _how many spaces_ you can move (see [movement slots](#movement_slots)).

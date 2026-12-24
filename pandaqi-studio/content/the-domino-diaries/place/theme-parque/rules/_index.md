@@ -25,6 +25,8 @@ Everybody scores their claimed attractions. **Highest score wins!**
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 From start player, take clockwise turns until done. 
 
 Each turn has three simple steps (in this order): PLAY, CLAIM, DRAW.

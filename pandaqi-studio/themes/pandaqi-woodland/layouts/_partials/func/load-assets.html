@@ -54,11 +54,17 @@
         {{ warnf "%s has rules-example shortcodes but falls back to the default rulebook (no entry file)" .RelPermalink }}
     {{ end }}
 
-    {{ partial "func/vendor-bundles.html" "PQ_RULEBOOK" }}
-
-    {{ $output_url := "/rulebook-default.js" }}
+    {{/* A default-entry rulebook with a tree gets the with-aid entry: the library's built-in rules-aid
+          UI, wired to the shared adapter bundle and the page's translated labels by the
+          `@pandaqi/pq-rulebook/rules-aid/global` shim. A plain one keeps the tiny entry that only
+          loads the rulebook. Distinct output URLs: in development files are not fingerprinted, so two
+          entries sharing a targetPath would overwrite each other at the same URL. */}}
+    {{ $has_aid := partial "func/has-rules-aid.html" . }}
+    {{ $output_url := cond $has_aid "/rulebook-default-aid.js" "/rulebook-default.js" }}
+    {{ $entry := cond $has_aid "/lib/rulebook-default-aid.ts" "/lib/rulebook-default.ts" }}
     {{ $opts := dict "minify" (not hugo.IsDevelopment) "sourceMap" (cond hugo.IsDevelopment "linked" "") "targetPath" $output_url "shims" $shims "target" "es2019" }}
-    {{ $script_default := resources.Get "/lib/rulebook-default.ts" | js.Build $opts }}
+    {{ $script_default := resources.Get $entry | js.Build $opts }}
+    {{ partial "func/vendor-bundles.html" $script_default.Content }}
     {{ if not hugo.IsDevelopment }}{{ $script_default = $script_default | fingerprint }}{{ end }}
     <script defer src="{{ $script_default.RelPermalink }}"></script>
 {{ end }}

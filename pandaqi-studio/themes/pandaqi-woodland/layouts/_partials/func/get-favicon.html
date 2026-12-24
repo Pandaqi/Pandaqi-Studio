@@ -1,8 +1,16 @@
 {{ $favicon := .Site.Params.favicon | absURL }}
 {{ if eq .Type "project" }}
-    {{ $game_url := .RelPermalink }}
     {{ $game_asset_name := partial "func/get-game-asset-name.html" . }}
     {{ $favicon_name := or .Params.favicon $game_asset_name }}
-    {{ $favicon = printf "%sassets/%s-favicon.webp" $game_url $favicon_name }} 
+    {{/* The resource's own URL is where Hugo publishes the file. A translated page lives under
+         /nl/ but shares the bundle files with its English original, so building the URL from the
+         page's permalink pointed at a /nl/... copy that does not exist. */}}
+    {{ with .Resources.Get (printf "assets/%s-favicon.webp" $favicon_name) }}
+        {{ $favicon = .RelPermalink }}
+    {{ else }}
+        {{/* Collections (chiptales, jam-games) have no artwork of their own: use the site icon, not a
+             URL under the collection that does not exist. */}}
+        {{ $favicon = "theme/webp/favicon.webp" | absURL }}
+    {{ end }}
 {{ end }}
 {{ return $favicon }}

@@ -1,0 +1,34 @@
+---
+title: "Captain Flip"
+slug: captain-flip-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: logic, memory, pandaqi
+source: https://pandaqi.com/captain-flip/
+---
+
+Take your turn @turn {rule: gameplay}
+  Flip one tile on the map @flip {rule: on-your-turn}
+    [Faceup] Take its heart action, if any @heart
+    [Facedown] Take its skull action, if any @skull
+  Does the action say "score"? @score-action
+    [Yes] Take a facedown board tile (not the one you flipped) into your score pile @score
+      Refill the gap with a new tile from the deck, faceup --> @clear
+    [No] Resolve the rest of the action --> @clear
+  Any entire row or column faceup? @clear
+    [Yes] Clear it and refill with facedown tiles from the deck --> @end
+    [No] --> @end
+  End of your turn @end
+    Map completely cleared? @over {rule: objective}
+      [Yes] Sum your scored tiles; highest score wins --> @win
+      [No] The next player takes a clockwise turn --> @turn
+  Highest score wins @win {rule: objective}
+    [New game] --> @turn
+  Expansions @exp {rule: expansions}
+    [Sergeant Pattern] Score 3+ same-color faceup tiles in a row; the most-cleared type turns negative @pattern {rule: sergeant-pattern}
+    [Commander Swap] Hold 3 tiles; each turn flip a tile and swap a hand tile with a board tile @swap {rule: commander-swap}

@@ -15,6 +15,8 @@ The game ends after 5 rounds. Highest score wins!
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 All players simultaneously **create a dilemma**: combine a _positive_ card with a _negative_ card from your hand.
 
 Once done, all dilemmas are revealed in the center of the table.

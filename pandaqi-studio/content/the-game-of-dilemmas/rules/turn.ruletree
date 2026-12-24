@@ -1,0 +1,33 @@
+---
+title: "The Game of Dilemmas"
+slug: the-game-of-dilemmas-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-6
+time: 30
+complexity: light
+tags: social, emotional, guessing, creative, pandaqi
+source: https://pandaqi.com/the-game-of-dilemmas/
+---
+
+Everyone simultaneously creates a dilemma @turn {rule: gameplay}
+  Combine one positive and one negative card from your hand @create
+  Reveal all dilemmas in the centre of the table @reveal
+  Grab yes and no tokens: half the number of dilemmas, rounded up @tokens
+  Vote on every dilemma with a facedown yes or no token @vote
+  Reveal all vote tokens @votereveal
+  Which dilemma wins the round? @winner
+    [Smallest difference] The most controversial; its creator scores its yes tokens --> @round
+    [Tie] Most no tokens wins; still tied, all tied dilemmas win --> @round
+  Everyone draws a new positive and a new negative card @round
+    Played 5 rounds? @over {rule: objective}
+      [Yes] Highest score wins --> @end
+      [No] Next round --> @turn
+  Highest score wins @end
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Neutral cards] Add one neutral card to a dilemma once per game @neutral
+    [Supervotes] Super accept and super reject count as 3 votes @supervotes
+    [Coop dilemmas] Build dilemmas together with your neighbour @coop

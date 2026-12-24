@@ -1,0 +1,44 @@
+---
+title: "Noble Flood"
+slug: chiptales-bet-noble-flood-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: medium
+tags: contracts, shared-map, high-score, pandaqi
+source: https://pandaqi.com/chiptales/bet/noble-flood/
+---
+
+Play a round in three phases: deal, play, score @turn {rule: gameplay}
+  DEAL: lay out contracts, cards and hands @deal {rule: deal}
+    Dealer lays out faceup contracts: twice the number of players @contracts
+    Dealer places 3 facedown cards in a row @facedown
+    Dealer hands everyone 3 cards and calls a wildcard (suit or number) @wildcard
+    Pick contracts in clockwise turns from the Dealer @pick
+      [Pick] At least one for the Dealer; at most one per turn for others --> @pick
+      [Pass] Say "pass"; no more turns this phase --> @play
+  PLAY: keep taking clockwise turns until all hands are empty @play {rule: play}
+    Dealer first flips a facedown card faceup @flip
+    Play a hand card matching suit or number of all adjacent cards @playcard
+      The wildcard can be anything; the map is at most 5 by 5 cards @limits
+      [Can't play] Reveal and discard a hand card --> @empty
+    All hands empty? @empty
+      [Yes] --> @score
+      [No] The next player plays --> @play
+  SCORE: check every contract @score {rule: score}
+    [Met] Place the contract faceup before you --> @next
+    [Not met] Place it facedown before you --> @next
+  The Dealer moves one player clockwise @next
+    Contracts deck empty? @over {rule: objective}
+      [Yes] Sum faceup plus points and facedown minus points; highest score wins --> @won
+      [No] Next round --> @turn
+  Highest score wins @won
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [2 Players] 5 facedown cards, 5 in hand, 6 contracts @two {rule: variant-2-players}
+    [Switchy Suits] Swap for a lower contract by revealing your hand @switchy {rule: variant-switchy-suits}
+    [Full Flood] Action cards trigger abilities @fullflood {rule: full-flood}
+    [Straight (Hand)Shake] Special contracts add options and powers @straight {rule: straight-handshake}

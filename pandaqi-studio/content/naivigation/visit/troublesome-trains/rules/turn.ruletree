@@ -1,0 +1,47 @@
+---
+title: "Troublesome Trains"
+slug: naivigation-visit-troublesome-trains-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-10
+time: 60
+complexity: medium
+tags: chaos, delayed-actions, limited-communication, shared-map, pandaqi
+source: https://pandaqi.com/naivigation/visit/troublesome-trains/
+---
+
+Take a clockwise turn @turn {rule: rounds--turns}
+  Play one Vehicle Card facedown into an empty slot @play
+    Draw a new card @draw
+    Every slot filled? @filled
+      [No] The next player takes a turn --> @turn
+      [Yes] Reveal and execute instructions left to right @execute
+        Whoever played the card makes its choices @decide
+        Move a train using the Switch Tile @move {rule: moving--visiting}
+          [Arrow matches] Move that way; choose if several arrows match --> @arrive
+          [No arrow matches] Go any direction that has track --> @arrive
+        Where did the train end up? @arrive
+          [Matching station] Deliver the train: remove it from the map @deliver
+            All trains delivered? @won {rule: objective}
+              [Yes] You win the game --> @over
+              [No] --> @end
+          [Wrong station] Take 1 damage; you may teleport it to another wrong station --> @hurt
+          [Collision or off the map] Take 1 damage --> @hurt
+          [Plain track] --> @end
+        Take 1 damage your way @hurt
+          Reveal the top Health card and follow its handicap @health
+            Health deck empty? @dead {rule: objective}
+              [Yes] You immediately lose the game --> @over
+              [No] --> @end
+          Or change the map instead: remove up to 5 crossroads tiles and replace them from the deck @change
+            --> @end
+        End of round @end {rule: rounds--turns}
+          Whoever played slot 1 starts; play the next round --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Leaders & Followers] A Leading Train carries attached trains with it @leaders {rule: leaders--followers}
+    [Animals & Crossings] Animals let a train move again; hitting one costs 2 damage @animals {rule: animals--crossings}
+    [Traintwist & Railsteal] Competitive 6x6 variant: finish all your trains first @traintwist {rule: traintwist--railsteal}
+  Game over @over
+    [New game] --> @turn

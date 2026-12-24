@@ -1,0 +1,35 @@
+---
+title: "Maybe Missions"
+slug: maybe-games-vote-maybe-missions-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-6
+time: 45
+complexity: medium
+tags: voting, simultaneous-turns, move-through-all, pandaqi
+source: https://pandaqi.com/maybe-games/vote/maybe-missions/
+---
+
+Take a clockwise turn: prepare a mission @turn {rule: gameplay}
+  Reveal the top Master Card and its rule for this round @master
+  Pick 1 to (number of players) cards from the market @pick
+    Refill the market as needed --> @vote
+  Everyone simultaneously votes secret YES or NO @vote
+    Everyone voted NO? @exceptional
+      [Yes] All collect a mission card (high to low), red side up; no Master Card --> @end
+      [No] Majority NO? @fail
+        [Yes] FAIL: YES-voters collect high to low, red side up --> @masterwin
+        [No] SUCCESS: YES-voters collect low to high, green side up --> @masterwin
+  Active player wins the Master Card @masterwin
+    Green side up on success, red side up on failure --> @end
+  Discard all votes; next round @end
+    Everyone out of votes? @over {rule: objective}
+      [Yes] Score your cards: only the up side counts --> @score
+      [No] --> @turn
+  Each resource 1 point; your most-owned counts double, least-owned zero @score {rule: objective}
+    [Highest score] You win --> @win
+    [New game] --> @turn
+  You win @win
+    [New game] --> @turn

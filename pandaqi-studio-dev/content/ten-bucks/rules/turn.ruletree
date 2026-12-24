@@ -1,0 +1,32 @@
+---
+title: "Ten Bucks"
+slug: ten-bucks-turn
+format: outline
+start: play
+theme: pandaqi
+direction: down
+players: 2-6
+time: 10
+complexity: light
+tags: card, family, pandaqi
+source: https://pandaqi.com/ten-bucks/
+---
+
+Take a clockwise turn @play {rule: gameplay}
+  Play one card from your hand onto the table @playcard
+    [Value already exists] Place it on top of that stack --> @stacks
+    [New value] Start a new stack of that value --> @stacks
+  Check the stacks on the table @stacks
+    Did you create a stack worth 5+? @five
+      [Yes] Force a player who can claim to take that stack --> @claim
+      [No] --> @claim
+  You may claim a stack of bills @claim {rule: gameplay}
+    [Yes] Follow the three laws of claiming @laws
+      Diversity: not a value you claimed before or just played @law-diversity
+        Slow Down: stay at most 1 stack ahead of the player with fewest @law-slowdown
+          Take the whole stack and place it before you @take
+            Reveal all your hand cards of that value @reveal
+              Reached 10+ money in total? @win {rule: objective}
+                [Yes] You win the game @end
+                [No] The next player takes a turn --> @play
+    [No] The next player takes a turn --> @play

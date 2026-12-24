@@ -1,0 +1,42 @@
+---
+title: "Meadowmight"
+slug: meadowmight-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: grid, shared-map, area-control, take-that, pandaqi
+source: https://pandaqi.com/meadowmight/
+---
+
+Take a clockwise turn: play or change, then draw 1 tile @turn {rule: gameplay}
+  Play a tile from your hand, or change the board? @choice
+    [Play] Place a tile faceup on the table @play {rule: play}
+      Next to an existing tile or on a facedown tile; within 8x8; no other player's Sheeple in that meadow
+        Does it connect several meadows? @join1
+          [Yes] Resolve a conflict --> @conflict
+          [No] --> @draw
+    [Change] Discard 2 tiles to rotate an existing tile @change {rule: change}
+      Never a double-fence tile; not once any player is out of tiles
+        Does it connect several meadows? @join2
+          [Yes] Resolve a conflict --> @conflict
+          [No] --> @draw
+  Resolve the conflict: the biggest meadow wins @conflict {rule: conflict}
+    Exclude the tile that caused it; ties count Sheeple @tie
+      [Allowed] Turn all Sheeple in losing meadows facedown (and a wrong-color Sheeple on that tile) --> @draw
+      [Still tied] You cannot take this action; pick another --> @choice
+  Draw 1 tile from the deck @draw --> @over
+  All players out of tiles? @over {rule: objective}
+    [No] The next player takes a turn --> @turn
+    [Yes] --> @score
+  Score each enclosed meadow that holds your Sheeple @score {rule: scoring}
+    1 point per tile and 1 point per neutral sheep inside @points
+      Highest score wins @win
+        [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Fuzzy Fences] Score every Sheeple in your meadows; conflicts count diversity @fuzzy {rule: fuzzy-fences}
+    [Personal Piles] Play from your own deck with a hand limit of 6 @piles {rule: personal-piles}
+    [Wool Wolves] Special tiles: Wolf, Tree, Pond and House @wolves {rule: wool-wolves}

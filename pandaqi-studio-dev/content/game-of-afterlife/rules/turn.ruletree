@@ -1,0 +1,38 @@
+---
+title: "Game of Afterlife"
+slug: game-of-afterlife-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: pandaqi, roll-and-write
+source: https://pandaqi.com/game-of-afterlife/
+---
+
+Take a clockwise turn @turn {rule: gameplay}
+  Pick one available action on your square @choose {rule: actions}
+    Cross it out: it can never be used again @cross
+      Does the action move you? @move
+        [Yes] Cross out your icon and draw it in your new square --> @land
+        [No] Execute the action's effect --> @landed
+  Land on a square @land
+    Reached a finish for the first time? @finish
+      [Yes] Enter the afterlife: keep playing, but walk backwards --> @landed
+      [No] Does the square have a special type (expansion)? @special
+        [Yes] Execute the space's effect --> @landed
+        [No] --> @landed
+  Check what is left @landed
+    No available action on the square? @stuck
+      [Yes] Leap over it (never land on it) or skip your turn --> @check
+      [No] --> @check
+  Check the ending @check {rule: objective}
+    First to complete the afterlife and return to the start? @returned
+      [Yes] You win --> @end
+      [No] Everyone else already reached a finish? @last
+        [Yes] You win as the last player to reach a finish --> @end
+        [No] The next player takes a turn --> @turn
+  Game over @end
+    [New game] --> @turn

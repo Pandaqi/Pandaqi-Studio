@@ -1,0 +1,32 @@
+---
+title: "Reggverse Riddles"
+slug: easter-eggventures-play-reggverse-riddles-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-8
+time: 30
+complexity: medium
+tags: shared-map, movement, logic, pandaqi
+source: https://pandaqi.com/easter-eggventures/play/reggverse-riddles/
+---
+
+Take a clockwise turn and play 1 tile @turn {rule: gameplay}
+  Movement: move your pawn to a green spot on the tile @move
+    Stays on the map and off other pawns? @legal
+      [Yes] Drop any 1 egg at your final location --> @rule
+      [No] That move is not possible --> @rule
+  Rule: put the tile's rule beside or atop a rule tile @rule
+    At most 3 unique rules per egg type @max
+      Never matches none or all tiles --> @end
+  End of turn: check each egg type's rules @end {rule: gameplay}
+    Matches your current tile and not already there? @match
+      [Yes] Collect 1 egg of that type; empty pile: remove its rules --> @refill
+      [No] Collect nothing of that type --> @refill
+  Draw your hand back up to 4 @refill
+    All egg piles empty? @over {rule: objective}
+      [Yes] Most collected eggs wins --> @win
+      [No] The next player takes a turn --> @turn
+  Most collected eggs wins @win {rule: objective}
+    [New game] --> @turn

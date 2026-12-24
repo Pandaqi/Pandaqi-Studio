@@ -1,0 +1,49 @@
+---
+title: "Singing Sails"
+slug: naivigation-visit-singing-sails-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-10
+time: 60
+complexity: light
+tags: chaos, delayed-actions, limited-communication, shared-map, pandaqi
+source: https://pandaqi.com/naivigation/visit/singing-sails/
+---
+
+Take a clockwise turn @turn {rule: rounds--turns}
+  Play one Vehicle Card facedown into an empty slot @play
+    Draw a new card @draw
+    Every slot filled? @filled
+      [No] The next player takes a turn --> @turn
+      [Yes] Reveal and execute instructions left to right @execute
+        The start player makes any choices @decide
+        Sail or explore @move {rule: moving--visiting}
+          [Harbor, ship pointing at it] Collect the harbor tile @harbor
+            All harbors collected? @won {rule: objective}
+              [Yes] You win the game --> @over
+              [No] --> @special
+          [Sail into land, or no tile left to place] Take 1 damage and don't move --> @hurt
+          [Sail off the board] Explore: draw from every compass deck, match terrain, explored side under the ship @explore
+            --> @special
+          [Special tile] Resolve its action when the ship visits it @special {rule: vehicle-cards--map-tiles}
+            Island: add a tile anywhere @island
+              --> @end
+            Lighthouse: the start player may show their hand and play faceup @light
+              --> @end
+            Anchor: end the round now; 1 damage if instructions remain @anchor
+              --> @end
+        Take 1 damage @hurt
+          Reveal the top Health card and follow its handicap @health
+            Health deck empty? @dead {rule: objective}
+              [Yes] You immediately lose the game --> @over
+              [No] --> @end
+        End of round @end {rule: rounds--turns}
+          Whoever played slot 1 starts; play the next round --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Supertiles & Slipstreams] Water currents carry the ship after entering @slip {rule: supertiles--slipstreams}
+    [Windstorms & Weather] Weather cards add a permanent rule in play @weather {rule: windstorms--weather}
+    [Pirates & Cannons] Enemy pawns follow their own instruction token @pirates {rule: pirates--cannons}
+  Game over @over
+    [New game] --> @turn

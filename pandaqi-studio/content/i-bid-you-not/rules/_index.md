@@ -19,6 +19,8 @@ The game ends as soon as **all players are out of cards**. Count the total price
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Begin with the start player, then take clockwise turns until done. On your turn, either **add a card** or **declare an auction.**
 
 {{< rules/rules-example id="turn" >}}

@@ -1,0 +1,31 @@
+---
+title: "Slippery Slopes"
+slug: slippery-slopes-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-10
+time: 20
+complexity: light
+tags: social, guessing, sorting, language, pandaqi
+source: https://pandaqi.com/slippery-slopes/
+---
+
+Take a clockwise turn @turn {rule: gameplay}
+  Draw a word card and secretly pick 1 word @pick {rule: change-sliders}
+  Remove one or more sliders, never all; draw as many new ones @change
+  Start the timer and mark your word on every slider @communicate {rule: communicate}
+    Only sliders may communicate; others may ask and guess
+  Did someone guess the word in time? @guess
+    [Yes] Score 5 points --> @end
+    [No] Score 0 points --> @end
+  Round over @end
+    Played 10 rounds? @over {rule: objective}
+      [Yes] Total the points; in teams, the highest team wins --> @score
+      [No] The next player takes a turn --> @turn
+  Add up the score @score
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Glidy Gifts] Removed sliders grant guessers one-time actions @gifts {rule: glidy-gifts}
+    [Crashery Cliffs] More slider types, 2 to 7 sliders, priority stacks @cliffs {rule: crashery-cliffs}

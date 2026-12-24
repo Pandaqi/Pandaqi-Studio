@@ -21,6 +21,8 @@ If you scored **all houses**, you've beat the game and have proven yourself wort
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns until done. On your turn, take one action: **PLAY** or **SLEIGH**.
 
 The rules below always hold.

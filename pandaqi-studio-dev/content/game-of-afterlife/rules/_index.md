@@ -15,6 +15,8 @@ There are two ways to win.
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Take clockwise turns until done. 
 
 All squares on the board have bubbles around them with icons: your possible actions. **Pick 1 of these options and execute it**! Cross it out; it can never be used again.

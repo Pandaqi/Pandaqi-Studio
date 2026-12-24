@@ -1,0 +1,31 @@
+---
+title: "Chicken Colorout"
+slug: easter-eggventures-play-chicken-colorout-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: shared-map, move-through-all, pandaqi
+source: https://pandaqi.com/easter-eggventures/play/chicken-colorout/
+---
+
+Take a clockwise turn: move, then hide @turn {rule: gameplay}
+  Optional: Move the Seeker in a straight line or rotate @move
+    Move off-board to explore? @explore
+      [Yes] Draw a new tile underneath the Seeker (max 5x5) --> @hide
+      [No] --> @hide
+  Optional: Hide one of your eggs @hide {rule: hiding-slots}
+    Free slot, Seeker not watching, tile requirement met @legal
+      Did you move this turn? @moved
+        [No] Take the new egg's special action --> @end
+        [Yes] --> @end
+    [No legal slot] Skip hiding --> @end
+  End your turn @end
+    Hidden all your eggs? @over {rule: objective}
+      [Yes] You win the game --> @win
+      [No] The next player takes a turn --> @turn
+  You win @win
+    [New game] --> @turn

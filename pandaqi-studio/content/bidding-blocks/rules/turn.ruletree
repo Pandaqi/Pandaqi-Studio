@@ -1,0 +1,39 @@
+---
+title: "Bidding Blocks"
+slug: bidding-blocks-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 3-6
+time: 30
+complexity: medium
+tags: matching, trick-taking, turn-based, high-score, pandaqi
+source: https://pandaqi.com/bidding-blocks/
+---
+
+Take your turn @turn {rule: gameplay}
+  Dealing: give everyone one card per cycle @deal {rule: dealing}
+    Players may bid now: write "BID / CARDS" @bid
+      Everyone at 8 cards with all bids made? @deal-end
+        [No] Deal one more card to everyone --> @deal
+        [Yes] The Dealer starts the first challenge --> @play
+  Playing: the Dealer starts a new challenge @play {rule: playing}
+    Dealer picks "together" or "in-turn" @type
+      [Together] Everyone plays one facedown card; reveal at the same time @together
+        Highest number of the Dealer's type wins the challenge --> @won
+      [In-turn] Dealer plays any card; play clockwise on top: higher type or higher number @inturn
+        [Can't or won't play] The final card wins the challenge --> @won
+  Won the challenge? Keep its cards as a facedown pile @won
+    The winner becomes the next Dealer --> @check
+    Out of cards? You are skipped; the role moves to the next player with cards --> @check
+  Any player still has cards? @check
+    [Yes] The current Dealer starts the next challenge --> @play
+    [No] Score the round --> @score
+  Score: exact bid 100, off by one 50, otherwise 0 @score {rule: scoring}
+    Divide by the cards held when bidding, then round it --> @total
+  Reached the target score (usually 100)? @total {rule: objective}
+    [Yes] You win the game --> @win
+    [No] The Dealer starts a new round --> @turn
+  You win the game @win {rule: objective}
+    [New game] --> @turn

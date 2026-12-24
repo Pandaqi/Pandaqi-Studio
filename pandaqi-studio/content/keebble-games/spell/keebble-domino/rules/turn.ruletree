@@ -1,0 +1,31 @@
+---
+title: "Keebble: Domino"
+slug: keebble-games-spell-keebble-domino-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 40
+complexity: medium
+tags: domino, shared-map, language, pandaqi
+source: https://pandaqi.com/keebble-games/spell/keebble-domino/
+---
+
+Take a clockwise turn: place, score, refill @turn {rule: gameplay}
+  Place: any number of dominoes in a straight line @place {rule: place}
+    Connected to existing dominoes, never fully overlapping @legal
+      Read the letters from your side of the table @read {rule: how-it-works}
+        --> @score
+  Score every new word (2+ letters): 1 point per symbol @score {rule: score}
+    Valid words add points, invalid words subtract points @words
+      Track it as a face-down pile of cards drawn from the deck --> @refill
+  Refill your hand back to 4 @refill {rule: refill-hand}
+    Did you play a domino this turn? @played
+      [Yes] Draw from the deck --> @end
+      [No] Draw 1-4 cards from your own score pile --> @end
+  Anyone out of cards with no refill? @end {rule: objective}
+    [Yes] Most points wins --> @win
+    [No] The next player takes a turn --> @turn
+  Most points wins @win {rule: objective}
+    [New game] --> @turn

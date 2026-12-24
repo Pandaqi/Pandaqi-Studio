@@ -1,0 +1,40 @@
+---
+title: "Sixpack"
+slug: the-outnumbered-series-count-to-sixpack-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 15
+complexity: light
+tags: numbers, simultaneous-turns, stacking, pandaqi
+source: https://pandaqi.com/the-outnumbered-series/count-to/sixpack/
+---
+
+Play a round: everyone picks cards at the same time @turn {rule: gameplay}
+  Pick one secret card from your hand; with 2 players, pick two @pick
+    Reveal them all at the same time @reveal
+      Any duplicate cards are removed @dupes
+        Handle the remaining cards from lowest to highest @order
+          Where does the card go? @place {rule: gameplay}
+            [A pile below it exists] Place it on the pile with the closest number below @below
+              [Extreme card 6] Claim that pile --> @claim
+              [Any other card] It stays on top of that pile --> @more
+            [No pile below it, same number exists] Take the card back into your hand --> @takeback
+            [No pile below it, no same number] Claim any pile you want --> @claim
+          Claiming removes the pile: its hand cards go to your hand @claim
+            Your played card starts a new pile in its place @newpile
+              --> @more
+          Take the card back into your hand @takeback
+            --> @more
+          Cards left to handle? @more
+            [Yes] Handle the next lowest card --> @place
+            [No] --> @check
+        Out of cards? @check {rule: objective}
+          [Yes] The player with the most cards left wins (tied? count hand icons) @won
+          [No] Play the next round --> @turn
+  Packs @packs {rule: packs}
+    [Reverse] An odd number of visible reverse cards reverses the rules @reverse {rule: reverse}
+    [Seethrough] Copies the number and hand below it; hold it facing the others @see {rule: seethrough}
+    [Sheriff] Its number becomes the new extreme for claiming piles @sheriff {rule: sheriff}

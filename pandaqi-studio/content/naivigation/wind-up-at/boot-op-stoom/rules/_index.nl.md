@@ -32,6 +32,8 @@ Ondanks dat het een spel is van samenwerken, mag je **nooit je kaarten communice
 
 ## Spelverloop
 
+{{< ruletree src="turn.nl.ruletree" >}}
+
 Het spel verloopt in _rondes_. Elke ronde begint met de Sint en gaat met de klok mee. 
 
 > Tijdens je beurt, plaats je **één handkaart** onder een lege positie van de Stoomrij.

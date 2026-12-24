@@ -19,6 +19,8 @@ The game **ends** when a player has scored **6(+) contracts**. They win.
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 On your turn, pick one [Contract](#contracts) from the center of the table. (Then refill to 5 from deck.)
 
 Every contract poses a **challenge**. You may decide to go it alone ... but you'll usually want other players to help. You can **ask** as many (or as few) as you like, but it's up to them if they accept or not.

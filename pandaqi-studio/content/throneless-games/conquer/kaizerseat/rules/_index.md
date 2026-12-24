@@ -33,6 +33,8 @@ Check the votes in the Tell. The Seeker with the most votes wins. Any player who
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 Gameplay happens in rounds.
 
 At the start of each round, draw the a **new Seatcard** ( = top card of the deck). Its special rule will be true _for this round only_.

@@ -1,0 +1,29 @@
+---
+title: "Teamturns"
+slug: teamturns-turn
+format: outline
+start: present
+theme: pandaqi
+direction: down
+players: 2-8
+time: 30
+complexity: light
+tags: card, combo, pandaqi, party
+source: https://pandaqi.com/teamturns/
+---
+
+Present one card from your hand and ask who wants to team @present {rule: gameplay}
+  Players try to convince you; pick your teammate @pick
+    Your teammate must play their left-most or right-most card @reply
+  Read the combo: each card's recipe scores the icons on the other card @combo {rule: cards--combos}
+    Does the combo have an action? @action
+      [Rotten: no action] You must take the points; your teammate gets nothing --> @end
+      [One or two actions] The higher-numbered action is the one available @choose
+        Do you want the points or the action? @decide
+          [Points] Place the combo in front of you; your teammate executes the action --> @end
+          [Action] Execute the action now; your teammate takes the points --> @end
+  Everyone out of cards? @end {rule: objective}
+    [Yes] Count your 2-card combos; highest score wins --> @score
+    [No] The next player takes a turn --> @present
+  Highest score wins @score
+    [New game] --> @present

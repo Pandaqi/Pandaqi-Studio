@@ -19,6 +19,8 @@ If your Race has a **Finish Card**, and you satisfy its requirements, you win th
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 {{< rules/rules-example id="turn" >}}
 
 Gameplay happens in **rounds**. There are no turns: everyone plays _at the same time_.

@@ -1,0 +1,38 @@
+---
+title: "Nine Lives"
+slug: the-outnumbered-series-count-to-nine-lives-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: numbers, hand-management, ladder-climbing, pandaqi
+source: https://pandaqi.com/the-outnumbered-series/count-to/nine-lives/
+---
+
+Take a clockwise turn from the Kittyqueen @turn {rule: gameplay}
+  Wager a life? Place your top Life card faceup @wager {rule: on-your-turn}
+    [Yes] Draw as many cards as it shows and execute its power @power {rule: lives}
+      --> @play
+    [No] --> @play
+  Play one card from your hand @play {rule: on-your-turn}
+    No cat may appear more than 9 times in total @limit
+      Did a cat reach exactly 9 appearances? @exact
+        [Yes] You are free from taking turns this round @free
+          --> @roundend
+        [No] --> @roundend
+  How does the round end? @roundend {rule: end-of-round}
+    [Someone must play but can't or won't] Only that player loses a life --> @loseone
+    [Only one player is left taking turns] Only that player loses a life --> @loseone
+    [Every cat appears 9+ times] Every player loses a life --> @loseall
+  Lose a life: discard your top Life card and any wagered ones @loseone {rule: end-of-round}
+    Everyone else puts their wagered lives at the bottom of their deck --> @next
+  Everyone loses a life the same way @loseall
+    --> @next
+  Most hand cards becomes the new Kittyqueen; ties: current one picks @next {rule: end-of-round}
+    --> @check
+  Did a player run out of lives? @check {rule: objective}
+    [Yes] The players with the most lives win @won
+    [No] Play the next round --> @turn

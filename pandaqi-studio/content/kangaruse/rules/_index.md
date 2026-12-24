@@ -23,6 +23,8 @@ Count your score (at the end, by checking all squares you visited). The player w
 
 ## Gameplay
 
+{{< ruletree src="turn.ruletree" >}}
+
 {{< rules/rules-example id="turn" >}}
 
 The best jumper starts, then take clockwise turns until done.

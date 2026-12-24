@@ -14,6 +14,8 @@ The game ends as soon as you can no longer deal enough cards to play a round. Pl
 
 ## How a round works
 
+{{< ruletree src="turn.ruletree" >}}
+
 The game is played in rounds with two steps: BIDDING and SCORING.
 
 {{< rules/rules-example id="turn" >}}

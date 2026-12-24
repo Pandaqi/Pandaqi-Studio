@@ -1,0 +1,37 @@
+---
+title: "Sleighwell"
+slug: sleighwell-turn
+format: outline
+start: turn
+theme: pandaqi
+direction: down
+players: 2-6
+time: 30
+complexity: light
+tags: shared-map, movement, numbers, logic, pandaqi
+source: https://pandaqi.com/sleighwell/
+---
+
+Take a clockwise turn: play or sleigh @turn {rule: gameplay}
+  Choose: PLAY or SLEIGH? @choice
+    [Play] Add a tile from your hand next to an existing tile @play {rule: play}
+      Numbers in rows and columns stay ascending or descending
+    [Sleigh] Move the sleigh in a straight row or column @sleigh {rule: sleigh}
+      Land on a tile or an empty space next to a tile
+      Remove all tiles passed, including the landing tile
+      Landed on a house? @house
+        [Wishes satisfied] Score the house and place it on your score pile --> @draw
+        [No] --> @draw
+  Refill your hand? @draw
+    [Yes] Draw back up to 4 tiles
+    [No action possible] Draw 1 tile and end your turn
+  Scored every house, or nobody can act? @check {rule: objective}
+    [Yes] Sum the stars on your scored houses --> @score
+    [No] The next player takes a turn --> @turn
+  Sum the stars on your scored houses @score
+    Scored all houses? You beat the game!
+    [New game] --> @turn
+  Upgrades @upgrades {rule: upgrades}
+    [Reindeer Way] Move a tile next to a reindeer group @reindeer {rule: reindeer-way}
+    [Tough Trees] Christmas Trees, double numbers and special actions @trees {rule: tough-trees}
+    [Variants] Shorter, harder or solo games @variants {rule: variants}
