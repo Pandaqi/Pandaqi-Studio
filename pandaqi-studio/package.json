@@ -5,6 +5,6 @@
   "dependencies": {
     "@pandaqi/pq-game-material": "^1.0.0",
     "@pandaqi/pq-rulebook": "^1.1.0",
-    "@pandaqi/pq-rules-aid": "^1.0.1"
+    "@pandaqi/pq-rules-aid": "^1.1.0"
   }
 }

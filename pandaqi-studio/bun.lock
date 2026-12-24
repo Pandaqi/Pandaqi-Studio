@@ -7,7 +7,7 @@
       "dependencies": {
         "@pandaqi/pq-game-material": "^1.0.0",
         "@pandaqi/pq-rulebook": "^1.1.0",
-        "@pandaqi/pq-rules-aid": "^1.0.1",
+        "@pandaqi/pq-rules-aid": "^1.1.0",
       },
     },
   },
@@ -16,7 +16,7 @@
 
     "@pandaqi/pq-rulebook": ["@pandaqi/pq-rulebook@1.1.0", "", { "dependencies": { "@pandaqi/pq-rules-aid": "^1.0.1", "@pandaqi/pq-webprint": "^1.0.0" } }, "sha512-IRerWVKNth8OPCLsIcp26laZcJAauuR38T36rneaTHYnxtVZEU8raL5XReQrtMKqm8QxvmPW9nf2bIfiXlaA6Q=="],
 
-    "@pandaqi/pq-rules-aid": ["@pandaqi/pq-rules-aid@1.0.1", "", {}, "sha512-Z4AuWwgyx/IOa2hoKMVrJy/gnrCEpLMZBYo3nY2RQkywG26T/LBcWR7fJtNJqB6VuTfrh4yZyV9aNsV1MEGB/g=="],
+    "@pandaqi/pq-rules-aid": ["@pandaqi/pq-rules-aid@1.1.0", "", {}, "sha512-wZFlKGrxC1zQPJXOFfsB9GIZOmv7R+qcuBAQmbVmHV9qKVAo3xD66Tb5JiN7agnMhXqKkvZ4t3o5RxCmtU1tCg=="],
 
     "@pandaqi/pq-webprint": ["@pandaqi/pq-webprint@1.0.0", "", { "bin": { "pq-webprint": "dist/config/cli.js" } }, "sha512-fYSV9EUR/FjxeFBkRnvKezamxQag9akXTM5y18wRibZsVp6GJvfINMg3CBBLvD6bg91/HnsRE9ABpdoo7fBQSw=="],
   }

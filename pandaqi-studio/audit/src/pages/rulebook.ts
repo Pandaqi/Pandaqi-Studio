@@ -26,9 +26,16 @@ const headingsOf = (html:string) : string[] =>
     const article = html.match(/<article id="rulebook-content">([\s\S]*?)<\/article>/);
     const scope = article ? article[1] : html;
     const out:string[] = [];
-    const re = /<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/g;
+    const re = /<h([1-6])([^>]*)>([\s\S]*?)<\/h\1>/g;
     let m;
-    while((m = re.exec(scope)) !== null) { out.push(norm(m[2])); }
+    while((m = re.exec(scope)) !== null)
+    {
+        // The layout places a visually hidden document-title <h1> inside the article for
+        // screen readers. pq-rulebook treats a lone heading above the content as a title,
+        // not as a section, so it never gets a .rulebook-section-header.
+        if(/style="[^"]*(?:position:\s*absolute|clip:\s*rect)/i.test(m[2])) { continue; }
+        out.push(norm(m[3]));
+    }
     return out.filter(x => x.length > 0);
 }
 

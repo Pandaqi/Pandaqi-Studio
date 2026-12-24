@@ -14,10 +14,20 @@
 	{{- $proj := . -}}
 	{{- $blurb := "" -}}
 	{{- with .Params.blurb -}}{{- $blurb = . | plainify | truncate 140 -}}{{- end -}}
-	{{- /* Only point at artwork that really exists; otherwise use the site mark. */ -}}
+	{{- /* Only point at artwork that really exists; otherwise use the site mark. Use the
+	       resource's own URL: a translated page lives under /nl/ while the bundle file is
+	       published once at its original path. */ -}}
 	{{- $thumb := "/theme/webp/favicon.webp" -}}
 	{{- $thumb_src := index (strings.Split (partial "func/get-game-thumb.html" $proj) ".") 0 -}}
-	{{- with partial "func/get-valid-image-url.html" (dict "context" $proj "src" $thumb_src) -}}{{- $thumb = . -}}{{- end -}}
+	{{- $thumb_found := false -}}
+	{{- range slice "webp" "jpg" "jpeg" "png" -}}
+		{{- if not $thumb_found -}}
+			{{- with $proj.Resources.Get (printf "%s.%s" $thumb_src .) -}}
+				{{- $thumb = .RelPermalink -}}
+				{{- $thumb_found = true -}}
+			{{- end -}}
+		{{- end -}}
+	{{- end -}}
 	{{- $entries = $entries | append (dict
 		"title" .Title
 		"url" .RelPermalink

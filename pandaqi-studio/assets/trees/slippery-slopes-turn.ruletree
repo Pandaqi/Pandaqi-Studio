@@ -1,0 +1,34 @@
+---
+title: "Slippery Slopes"
+slug: slippery-slopes-turn
+format: outline
+start: word
+theme: pandaqi
+direction: down
+players: 2-10
+time: 20
+complexity: light
+tags: guessing, pandaqi, party
+source: https://pandaqi.com/slippery-slopes/
+cover: "https://pandaqi.com/slippery-slopes/assets/slippery-slopes-header.webp"
+---
+
+Draw a secret word @word
+  Replace one or more sliders, never all @sliders
+    Mark where your word ranks with a sideways card @mark
+      Start the timer @timer --> @show
+  Communicate with sliders only @show
+    Anyone may guess or ask questions @guess
+      Correct? @correct
+        [Yes] Score 5 points --> @end
+        [No] Keep guessing until the timer ends --> @guess
+  End the turn @end
+    Correct guess? @scored
+      [Yes] Score 5 points --> @next
+      [No] Score 0 points --> @next
+  Next turn @next
+    Ten rounds played? @score
+      [Yes] Add the table's points --> @stop
+      [No] The next player draws a word --> @word
+  Game over @stop
+    [New game] --> @word

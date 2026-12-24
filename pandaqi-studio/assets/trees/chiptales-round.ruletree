@@ -1,0 +1,42 @@
+---
+title: "Chiptales"
+slug: chiptales-round
+format: outline
+start: choose
+theme: pandaqi
+direction: down
+players: 2-9
+time: 30
+complexity: medium
+tags: betting, card, pandaqi
+source: https://pandaqi.com/chiptales/
+---
+
+Choose a game @choose
+  [Six of Sparrows] Bid on a card pattern --> @sparrows
+  [Noble Flood] Pick contracts and build the map --> @flood
+  [Pietenpoker] Bet on a suit or a number --> @pieten
+  Six of Sparrows @sparrows
+    Receive cards as they arrive @arrive
+      Bid on the final pattern @bid
+        Exact? @exact
+          [Yes] Score the pattern value divided by your bid --> @check
+          [No] Lose 10 points --> @check
+  Noble Flood @flood
+    Choose a contract @contract
+      Build the shared map up to 5 by 5 @build
+        Contract met? @met
+          [Yes] Score plus --> @check
+          [No] Score minus --> @check
+  Pietenpoker @pieten
+    Bet on the same suit or the same number @bet
+      Reveal and compare @reveal
+        The best hand takes the pot --> @check
+  Check the end @check
+    [Six of Sparrows] 500 points reached? --> @end
+    [Noble Flood] Contract deck empty? --> @end
+    [Pietenpoker] Cannot deal enough cards? --> @end
+    [No] Play another round --> @choose
+  Game over @end
+    Highest total wins @stop
+      [New game] --> @choose

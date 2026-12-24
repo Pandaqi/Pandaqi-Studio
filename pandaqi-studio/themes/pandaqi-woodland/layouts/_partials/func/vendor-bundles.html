@@ -37,7 +37,7 @@
     <script defer src="{{ $vendor_rulebook.RelPermalink }}"></script>
 {{ end }}
 
-{{/* Only pages whose rulebook bundle reaches for the rules-aid adapter pay for this bundle (~340 KB):
+{{/* Only pages whose rulebook bundle reaches for the rules-aid adapter pay for this bundle (~200 KB):
       a rulebook without a decision tree never mentions PQ_RULES_AID_RULEBOOK, so it never loads it. */}}
 {{ if strings.Contains $content "PQ_RULES_AID_RULEBOOK" }}
     {{ $vendor_aid_opts := dict "format" "iife" "minify" (not hugo.IsDevelopment) "targetPath" "/lib/vendor/pq-rules-aid.js" "target" "es2019" }}
